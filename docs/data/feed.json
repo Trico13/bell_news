@@ -1,121 +1,129 @@
 {
-  "gerado_em": "2026-11-28T17:56:30.150Z",
+  "gerado_em": "2026-11-29T01:52:14.270Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 24.7,
+    "max": 24.3,
     "min": 16.8,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+      "titulo": "Chuva de 110 mm causa alagamentos em Poços de Caldas, MG",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:46:23 -0000",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/chuva-de-110-mm-causa-alagamentos-em-pocos-de-caldas-mg.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:55:17 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "PF prende Augusto Lima, ex-diretor do Banco Master, por descumprimento de medidas cautelares",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/pf-prende-augusto-lima-ex-diretor-do-banco-master-por-descumprimento-de-medidas-cautelares.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:39:38 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Cabo Frio terá primeira escola cívico-militar da rede municipal",
+      "titulo": "Medalhistas de ouro da Olimpíada Brasileira de Matemática embarcam para intercâmbio na China",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/11/28/cabo-frio-tera-primeira-escola-civico-militar-da-rede-municipal.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:44:41 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/medalhistas-de-ouro-da-olimpiada-brasileira-de-matematica-embarcam-para-intercambio-na-china.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:28:07 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Espanha vai às urnas em eleição antecipada após crise da moradia e onda de protestos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/espanha-vai-as-urnas-em-eleicao-antecipada-apos-crise-da-moradia-e-onda-de-protestos.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:26:24 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Homem sai a pé de carro após batida e morre atropelado na Washington Luís em Rio Preto",
+      "titulo": "Mancha verde de 30 km deixa comunidades indígenas e ribeirinhas sem acesso à água potável no Pará",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/28/homem-sai-a-pe-de-carro-apos-batida-e-morre-atropelado-na-washington-luis-em-rio-preto.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:42:57 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Motociclista de aplicativo é baleado nas costas e passageiro é morto a tiros no Recife",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/11/28/motociclista-de-aplicativo-e-baleado-nas-costas-e-passageiro-e-morto-a-tiros-no-recife.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:41:47 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Ônibus do transporte público cai em vala no bairro Pegorelli em Caraguatatuba",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/28/onibus-do-transporte-publico-cai-em-vala-no-bairro-pegorelli-em-caraguatatuba.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:41:11 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/erika-cheung-a-jovem-que-cresceu-na-pobreza-e-expos-a-fraude-milionaria-de-elizabeth-holmes-na-theranos.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:38:46 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/mancha-verde-de-30-km-deixa-comunidades-indigenas-e-ribeirinhas-sem-acesso-a-agua-potavel-no-para.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:25:12 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Nível do Rio Carangola sobe e se aproxima do estágio de alerta em Porciúncula",
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição deste sábado, 28 de novembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/28/nivel-do-rio-carangola-sobe-e-se-aproxima-do-estagio-de-alerta-em-porciuncula.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:32:11 -0000",
+      "link": "https://g1.globo.com/go/goias/edicao/2026/11/28/videos-jornal-anhanguera-2-edicao-deste-sabado-28-de-novembro-de-2026.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:21:49 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Homem desaparece em praia turística de Florianópolis após grupo ser arrastado no mar",
+      "titulo": "Lula diz que escolheu Trabuco para a Fazenda por relação de confiança e experiência no mercado financeiro",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/28/homem-desaparece-praia-turistica-florianopolis-grupo-arrastado-mar.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:31:13 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Pai de Felipe Araújo percorre gramado de joelhos após Vila Nova garantir acesso à Série A; cantor se emociona com vitória",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/11/28/pai-de-felipe-araujo-percorre-gramado-de-joelhos-apos-vila-nova-garantir-acesso-a-serie-a-cantor-comemorou-ao-lado-da-familia.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:25:54 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal do Acre 1ª Edição deste sábado, 28 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-1-edicao-deste-sabado-28-de-novembro-de-2026.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:18:54 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Após 11 anos, Guarujá terá o retorno dos desfiles competitivos de Carnaval em 2027 ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/28/apos-11-anos-guaruja-tera-o-retorno-dos-desfiles-competitivos-de-carnaval-em-2027.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:16:06 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Caramelo reencontra amigas após resgate em Teresópolis; trio aguarda adoção conjunta",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/28/caramelo-reencontra-amigas-apos-resgate-em-teresopolis-trio-aguarda-adocao-conjunta.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:15:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Relatora da ONU que denunciou genocídio em Gaza é proibida de entrar na Costa Rica",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/relatora-da-onu-que-denunciou-genocidio-em-gaza-e-proibida-de-entrar-na-costa-rica.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:15:18 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:19:50 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "PM é preso suspeito de balear outro policial após discussão em bar de Fortaleza",
+      "titulo": "Golpistas usam inteligência artificial para clonar voz de advogados e enganar clientes; OAB faz alerta",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/pm-e-preso-suspeito-de-balear-outro-policial-apos-discussao-em-bar-de-fortaleza.ghtml",
-      "hora": "Sat, 28 Nov 2026 17:09:18 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/golpistas-usam-inteligencia-artificial-para-clonar-voz-de-advogados-e-enganar-clientes-oab-faz-alerta.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:17:51 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: JL2 de sábado, 28 de novembro de 2028",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/playlist/videos-jl2-de-sabado-28-de-novembro-de-2028.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:06:24 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:04:36 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Após temporal que devastou Tupanciretã, voluntários ajudam na reconstrução de casas e hospital no RS",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml",
+      "hora": "Sun, 29 Nov 2026 00:02:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Amazonas aciona STF e cobra medidas do Pará contra queimadas que espalham fumaça pelo estado",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml",
+      "hora": "Sat, 28 Nov 2026 23:54:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml",
+      "hora": "Sat, 28 Nov 2026 23:48:53 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Corrida de rua interdita trânsito e muda itinerário de ônibus na orla de Santos; veja rotas alternativas ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/28/corrida-de-rua-interdita-transito-e-muda-itinerario-de-onibus-na-orla-de-santos-veja-rotas-alternativas.ghtml",
+      "hora": "Sat, 28 Nov 2026 23:46:33 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sábado, 28 de novembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sabado-28-de-novembro-de-2026.ghtml",
+      "hora": "Sat, 28 Nov 2026 23:33:12 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -240,10 +248,50 @@
       "resumo": null
     },
     {
+      "titulo": "Eleição na Espanha: o que muda para brasileiros se direita radical entrar no governo pela primeira vez?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 18:01:24 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 22:32:15 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 21:18:11 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O jihadismo global falhou ou está apenas mudando de forma?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv1j6nx6l24do?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 20:27:12 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 28 Nov 2026 13:31:27 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Em nova derrota para Milei, corte internacional rejeita pedido para barrar extração de petróleo nas Malvinas",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 19:21:12 GMT",
       "tema": "brasil",
       "resumo": null
     },
@@ -272,51 +320,11 @@
       "resumo": null
     },
     {
-      "titulo": "Sociedade liderada por homens 'é uma grande bênção', diz à BBC pastor americano contra o voto feminino",
+      "titulo": "'O patriarcado está de acordo com a forma como Deus fez o mundo', diz à BBC pastor americano contra o voto feminino",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cq4gnz3epz83o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 14:01:58 GMT",
+      "hora": "Sat, 28 Nov 2026 19:59:39 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "O país cuja revolução de energia solar foi tão bem-sucedida que a rede elétrica está ficando para trás",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm62pn93943no?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 14:13:51 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Os 3 principais problemas que Trabuco terá que enfrentar na Fazenda no quarto mandato de Lula ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c95y12eme1jgo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 16:49:25 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmkgdelx0k1vo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 18:28:53 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Desfigurada aos 15 anos: as vidas devastadas por uma década de conflito em Camarões",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cjlydlky7wl7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 20:51:08 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O imigrante que ganhou US$ 1 milhão na loteria e foi preso pelo ICE: 'A sorte acabou'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw62pn5qz6m3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 10:26:39 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
