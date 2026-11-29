@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-11-29T01:52:14.270Z",
+  "gerado_em": "2026-11-29T18:31:06.040Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 24.3,
-    "min": 16.8,
-    "chuva": 100
+    "max": 25.2,
+    "min": 18.1,
+    "chuva": 89
   },
   "noticias": [
     {
-      "titulo": "Chuva de 110 mm causa alagamentos em Poços de Caldas, MG",
+      "titulo": "VÍDEO: veículo capota em Canindé de São Francisco e deixa um ferido ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/chuva-de-110-mm-causa-alagamentos-em-pocos-de-caldas-mg.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:55:17 -0000",
+      "link": "https://g1.globo.com/se/sergipe/noticia/2026/11/29/video-veiculo-capota-em-caninde-de-sao-francisco-e-deixa-um-ferido.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:22:59 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "PF prende Augusto Lima, ex-diretor do Banco Master, por descumprimento de medidas cautelares",
+      "titulo": "Pluxee cancela cartões virtuais após acesso indevido a dados de usuários; entenda",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/pf-prende-augusto-lima-ex-diretor-do-banco-master-por-descumprimento-de-medidas-cautelares.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:39:38 -0000",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/pluxee-cartoes-virtuais.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:22:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Medalhistas de ouro da Olimpíada Brasileira de Matemática embarcam para intercâmbio na China",
+      "titulo": "Professor morre eletrocutado horas após enterro da mãe no PI",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/medalhistas-de-ouro-da-olimpiada-brasileira-de-matematica-embarcam-para-intercambio-na-china.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:28:07 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Espanha vai às urnas em eleição antecipada após crise da moradia e onda de protestos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/espanha-vai-as-urnas-em-eleicao-antecipada-apos-crise-da-moradia-e-onda-de-protestos.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:26:24 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mancha verde de 30 km deixa comunidades indígenas e ribeirinhas sem acesso à água potável no Pará",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/mancha-verde-de-30-km-deixa-comunidades-indigenas-e-ribeirinhas-sem-acesso-a-agua-potavel-no-para.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:25:12 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição deste sábado, 28 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/11/28/videos-jornal-anhanguera-2-edicao-deste-sabado-28-de-novembro-de-2026.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:21:49 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/11/29/professor-morre-eletrocutado.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:12:05 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Lula diz que escolheu Trabuco para a Fazenda por relação de confiança e experiência no mercado financeiro",
+      "titulo": "Homem se apaixona por uma mágica e troca vida no interior de SP pela rotina no circo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:19:50 -0000",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/29/homem-se-apaixona-por-uma-magica-e-troca-vida-em-franca-sp-pela-rotina-no-circo.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:11:56 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Briga por corte de árvore termina com homem morto a tiros em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/29/briga-por-corte-de-arvore-termina-com-homem-morto-a-tiros-em-mg.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:10:29 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mega-Sena: apostas simples feitas no Paraná pagam R$ 6, acertam quina e levam R$ 40 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/29/resultado-mega-sena-3092.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:10:07 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Golpistas usam inteligência artificial para clonar voz de advogados e enganar clientes; OAB faz alerta",
+      "titulo": "Mega-Sena: aposta feita no Recife ganha prêmio de R$ 40,3 mil na quina",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/golpistas-usam-inteligencia-artificial-para-clonar-voz-de-advogados-e-enganar-clientes-oab-faz-alerta.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:17:51 -0000",
+      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/11/29/mega-sena-aposta-feita-no-recife-ganha-premio-de-mais-de-r-40-mil-na-quina.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:05:50 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Médico descobre câncer de próstata após exame por lesão no judô e entra em remissão um ano depois, na PB: 'Não deve ser tratado como tabu'",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/11/29/medico-descobre-cancer-de-prostata-apos-exame-por-lesao-no-judo-e-entra-em-remissao-um-ano-depois-na-pb-nao-deve-ser-tratado-como-tabu.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:02:16 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: JL2 de sábado, 28 de novembro de 2028",
+      "titulo": "Após inundação, comerciantes recuperam lojas em Poços de Caldas: 'crer em dias melhores, arregaçar a manga e trabalhar'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/playlist/videos-jl2-de-sabado-28-de-novembro-de-2028.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:06:24 -0000",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/29/apos-inundacao-comerciantes-recuperam-lojas-em-pocos-de-caldas-crer-em-dias-melhores-arregacar-a-manga-e-trabalhar.ghtml",
+      "hora": "Sun, 29 Nov 2026 18:01:26 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Policial militar morre aos 29 anos em Rio Branco",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/11/29/policial-militar-morre-aos-29-anos-em-rio-branco.ghtml",
+      "hora": "Sun, 29 Nov 2026 17:59:56 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+      "titulo": "Após previsão de corte de 90% na verba para 2027, governador do AM diz que vai rever orçamento para combate às queimadas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:04:36 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/apos-previsao-de-corte-de-90percent-na-verba-para-2027-governador-do-am-diz-que-vai-rever-orcamento-para-combate-as-queimadas.ghtml",
+      "hora": "Sun, 29 Nov 2026 17:58:49 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Operação apreende 332,5 mil maços de cigarros contrabandeados e prende homem em Pacajus",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/operacao-apreende-3325-mil-macos-de-cigarros-contrabandeados-e-prende-homem-em-pacajus.ghtml",
+      "hora": "Sun, 29 Nov 2026 17:52:06 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Após temporal que devastou Tupanciretã, voluntários ajudam na reconstrução de casas e hospital no RS",
+      "titulo": "PM apreende revólver com numeração suprimida e drogas em Santo Antônio de Pádua",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml",
-      "hora": "Sun, 29 Nov 2026 00:02:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Amazonas aciona STF e cobra medidas do Pará contra queimadas que espalham fumaça pelo estado",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml",
-      "hora": "Sat, 28 Nov 2026 23:54:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml",
-      "hora": "Sat, 28 Nov 2026 23:48:53 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Corrida de rua interdita trânsito e muda itinerário de ônibus na orla de Santos; veja rotas alternativas ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/28/corrida-de-rua-interdita-transito-e-muda-itinerario-de-onibus-na-orla-de-santos-veja-rotas-alternativas.ghtml",
-      "hora": "Sat, 28 Nov 2026 23:46:33 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sábado, 28 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sabado-28-de-novembro-de-2026.ghtml",
-      "hora": "Sat, 28 Nov 2026 23:33:12 -0000",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/29/pm-apreende-revolver-com-numeracao-suprimida-e-drogas-em-santo-antonio-de-padua.ghtml",
+      "hora": "Sun, 29 Nov 2026 17:46:40 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Sete pessoas são retiradas de casa e levadas para hotel após alagamentos causados por chuvas em Campestre",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/29/sete-pessoas-sao-retiradas-de-casa-e-levadas-para-hotel-apos-alagamentos-causados-por-chuvas-em-campestre.ghtml",
+      "hora": "Sun, 29 Nov 2026 17:44:27 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -248,6 +240,30 @@
       "resumo": null
     },
     {
+      "titulo": "Eleição na Espanha tem comparecimento recorde: quem se beneficia?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 18:20:32 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Espanha vai às urnas sob disputa entre visões opostas de país",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 10:15:03 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 12:31:39 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
       "titulo": "Eleição na Espanha: o que muda para brasileiros se direita radical entrar no governo pela primeira vez?",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
@@ -256,11 +272,11 @@
       "resumo": null
     },
     {
-      "titulo": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+      "titulo": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 22:32:15 GMT",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 11:44:18 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -272,10 +288,26 @@
       "resumo": null
     },
     {
-      "titulo": "O jihadismo global falhou ou está apenas mudando de forma?",
+      "titulo": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv1j6nx6l24do?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 20:27:12 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cqx2xrx7p4pko?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 14:29:00 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw987d8plejzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 16:39:04 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "As mensagens desesperadas de mulheres no corredor da morte no Irã: 'Enquanto eu estiver viva, tenho esperança'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg2p80vqjdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 29 Nov 2026 13:51:32 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -288,22 +320,6 @@
       "resumo": null
     },
     {
-      "titulo": "Em nova derrota para Milei, corte internacional rejeita pedido para barrar extração de petróleo nas Malvinas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 19:21:12 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Tragédia da Chapecoense, 10 anos depois: 'Não deixo nada para amanhã. Perdoo hoje, abraço hoje'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 14:44:46 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cwg7ld5z0g8go?at_medium=RSS&at_campaign=rss",
@@ -312,19 +328,11 @@
       "resumo": null
     },
     {
-      "titulo": "Por que os europeus estão comprando cada vez mais minicarros",
+      "titulo": "Tragédia da Chapecoense, 10 anos depois: 'Não deixo nada para amanhã. Perdoo hoje, abraço hoje'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckd718pyyqw7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 16:22:52 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 28 Nov 2026 14:44:46 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'O patriarcado está de acordo com a forma como Deus fez o mundo', diz à BBC pastor americano contra o voto feminino",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq4gnz3epz83o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 19:59:39 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -348,22 +356,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/watch/c64gnqg005zwo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 27 Nov 2026 22:28:55 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Os caminhoneiros que se arriscam e ganham pouco para entregar suas compras na Black Friday",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm4gnjx14j7lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 09:34:55 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "'O Brasil inteiro procurando Belchior e ele na sala da minha casa': como foram os últimos anos do cantor no Rio Grande do Sul",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cvze7ly12z29o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 25 Nov 2026 10:04:46 GMT",
       "tema": "brasil",
       "resumo": null
     }
