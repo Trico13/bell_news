@@ -1,121 +1,113 @@
 {
-  "gerado_em": "2026-11-30T02:26:07.795Z",
+  "gerado_em": "2026-11-30T23:06:47.244Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 25.2,
-    "min": 18.1,
-    "chuva": 88
+    "max": 26.4,
+    "min": 18.7,
+    "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "'Temo pela vida dela', diz mãe de jogadora brasileira presa na Rússia",
+      "titulo": "Servidora pública morre após sofrer acidente durante mudança de unidade do Procon, em Goiás ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/mae-jogadora-brasileira-presa-russia.ghtml",
-      "hora": "Mon, 30 Nov 2026 02:00:48 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Empresa oferece 37 vagas de emprego em São Luís e Barreirinhas; veja como se candidatar",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/11/29/empresa-oferece-vagas-de-emprego-em-sao-luis-e-barreirinhas.ghtml",
-      "hora": "Mon, 30 Nov 2026 01:53:37 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Com 912 anos somados, 10 irmãos da Bahia entram para o Guinness",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/irmaos-bahia-912-anos-guinness.ghtml",
-      "hora": "Mon, 30 Nov 2026 01:30:43 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Sandy e Junior contam bastidores da volta aos palcos, planejada em segredo por quase um ano",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/sandy-junior-volta-aos-palcos-bastidores.ghtml",
-      "hora": "Mon, 30 Nov 2026 01:17:37 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "Mari Fernandez grava álbum ao vivo em show em Brasília com feat com Murilo Huff e versão de música de Beyconé",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/29/mari-fernandez-grava-album-ao-vivo-em-show-em-brasilia-com-feat-com-murilo-huff-e-versao-de-musica-de-beycone.ghtml",
-      "hora": "Mon, 30 Nov 2026 01:14:25 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/endometriose-colicas-jovens-tratamento.ghtml",
-      "hora": "Mon, 30 Nov 2026 01:08:31 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:54:02 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Partos de tailandesas no RJ levam polícia a investigar rede de tráfico de pessoas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/partos-de-tailandesas-no-rj-levam-policia-a-investigar-rede-de-trafico-de-pessoas.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:47:16 -0000",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/11/30/servidora-publica-morre-apos-sofrer-acidente-durante-mudanca-de-unidade-do-procon-em-goias.ghtml",
+      "hora": "Mon, 30 Nov 2026 23:01:42 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Chuva acompanhada de ventos fortes arrasta telhados de barracas e causa estragos em praia de Palmas",
+      "titulo": "Barcos da Caixa e do INSS atendem sete municípios do Marajó em dezembro; veja calendário",
       "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/noticia/2026/11/29/chuva-forte-arrasta-telhados-de-barracas-e-causa-estragos-em-praia-de-palmas.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:43:14 -0000",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/11/30/barcos-da-caixa-e-do-inss-atendem-sete-municipios-do-marajo-em-dezembro-veja-calendario.ghtml",
+      "hora": "Mon, 30 Nov 2026 23:01:17 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Moradores cobram manutenção de barreiras e avaliação de barragem na Posse, em Teresópolis",
+      "titulo": "Centro de Conservação anuncia nascimento de dois saguis ameaçados de extinção no interior de SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/29/moradores-cobram-manutencao-de-barreiras-e-avaliacao-de-barragem-na-posse-em-teresopolis.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:20:04 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/centro-de-conservacao-anuncia-nascimento-de-dois-saguis-ameacados-de-extincao-no-interior-de-sp.ghtml",
+      "hora": "Mon, 30 Nov 2026 23:00:17 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Justiça determina indenização de R$ 10 mil a idoso que teve energia cortada indevidamente na Bahia",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/11/30/justica-determina-indenizacao-a-idoso-na-bahia.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:59:47 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Policial militar se emociona ao receber agradecimento de homem em situação de rua que ajudou a se reencontrar com família: 'Reconhecimento'",
+      "titulo": "VÍDEOS: JL2 de segunda-feira, 30 de novembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/11/29/policial-militar-se-emociona-ao-receber-agradecimento-de-homem-em-situacao-de-rua-que-ajudou-a-se-reencontrar-com-familia-reconhecimento.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:14:49 -0000",
+      "link": "https://g1.globo.com/pa/para/edicao/2026/11/30/videos-jl2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:57:32 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Vassouras suspende aulas da rede municipal de ensino",
+      "titulo": "VÍDEOS: NE2 de segunda-feira, 30 de novembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/vassouras-suspende-aulas-da-rede-municipal-de-ensino.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:13:44 -0000",
+      "link": "https://g1.globo.com/pe/pernambuco/ne2/playlist/videos-ne2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:57:08 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como funciona o centro da Interpol em Singapura que combate crimes na internet",
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de segunda-feira, 30 de novembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/centro-interpol-singapura-crimes-ciberneticos.ghtml",
-      "hora": "Mon, 30 Nov 2026 00:12:44 -0000",
+      "link": "https://g1.globo.com/go/goias/playlist/videos-jornal-anhanguera-2-edicao-de-segunda-feira-30-de-novembro-de-2026.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:56:45 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: GR2 de segunda-feira, 30 de novembro ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:56:06 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Navio Buenavista tem mais uma viagem cancelada e segue sem sair do Porto de Santos; entenda",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/11/30/navio-buenavista-tem-mais-uma-viagem-cancelada-e-segue-sem-sair-do-porto-de-santos-entenda.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:54:26 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Temporal alaga ruas e provoca enxurradas em Sapucaia ",
+      "titulo": "Apesar de chuvas, abastecimento é suspenso pelo segundo dia consecutivo em Uberaba",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/video-temporal-alaga-ruas-e-provoca-enxurradas-em-sapucaia.ghtml",
-      "hora": "Sun, 29 Nov 2026 23:49:24 -0000",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/30/apesar-de-chuvas-abastecimento-e-suspenso-pelo-segundo-dia-consecutivo-em-uberaba.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:52:32 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Pai é preso por violência doméstica após filhos de 7 e 11 anos pedirem ajuda em batalhão da PM no interior de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/30/pai-e-preso-por-violencia-domestica-apos-filhos-de-7-e-11-anos-pedirem-ajuda-em-batalhao-da-pm-no-interior-de-sp.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:48:22 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Assista aos telejornais da TV Liberal",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:48:13 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Telhado de prédio se solta durante chuva, derruba poste e deixa moradores sem luz em Ibirité",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/30/moradores-ficam-sem-luz-apos-forte-chuva-em-ibirite-na-grande-bh.ghtml",
+      "hora": "Mon, 30 Nov 2026 22:47:57 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -240,35 +232,83 @@
       "resumo": null
     },
     {
-      "titulo": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
+      "titulo": "Alckmin na Segurança Pública: o ex-rival que virou aposta de Lula para a área crítica do governo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 00:08:19 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 22:58:33 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem é Santiago Abascal, que levou direita radical ao centro da política espanhola com discurso contra imigração",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckg5r1er73ejo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 15:19:53 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O paradoxo de Alberto Núñez Feijóo, o político moderado que precisa da direita radical para virar primeiro-ministro",
+      "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 23:38:29 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 20:23:09 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 19:48:02 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
+      "titulo": "4 movimentos que você deve evitar para manter sua coluna saudável",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 12:31:39 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cr4gn0l4l226o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 13:53:14 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 16:04:53 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "O que muda para brasileiros se direita radical entrar no governo espanhol pela primeira vez?",
+      "titulo": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 00:18:26 GMT",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 12:40:37 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 20:09:26 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 começa na terça: tudo que você precisa saber",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 11:36:38 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 10:42:49 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -277,46 +317,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 28 Nov 2026 13:31:27 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 21:18:11 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c95y1kn2z2k1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 18:58:14 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 11:44:18 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqx2xrx7p4pko?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 14:29:00 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw987d8plejzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 29 Nov 2026 16:39:04 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -348,14 +348,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/watch/c64gnqg005zwo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 27 Nov 2026 22:28:55 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Os caminhoneiros que se arriscam e ganham pouco para entregar suas compras na Black Friday",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm4gnjx14j7lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 09:34:55 GMT",
       "tema": "brasil",
       "resumo": null
     }
