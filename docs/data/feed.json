@@ -1,114 +1,130 @@
 {
-  "gerado_em": "2026-11-30T23:06:47.244Z",
+  "gerado_em": "2026-12-02T07:32:57.055Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 26.4,
-    "min": 18.7,
-    "chuva": 100
+    "max": 29.6,
+    "min": 20.4,
+    "chuva": 90
   },
   "noticias": [
     {
-      "titulo": "Servidora pública morre após sofrer acidente durante mudança de unidade do Procon, em Goiás ",
+      "titulo": "Kim Jong-un diz a Xi Jinping que a principal tarefa estratégica da Coreia do Norte é fortalecer seus laços, diz agência",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/11/30/servidora-publica-morre-apos-sofrer-acidente-durante-mudanca-de-unidade-do-procon-em-goias.ghtml",
-      "hora": "Mon, 30 Nov 2026 23:01:42 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/kim-jong-un-diz-a-xi-jinping-que-a-principal-tarefa-estrategica-da-coreia-do-norte-e-fortalecer-seus-lacos.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:19:17 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "⁠Endometriose pode não aparecer em exames; nova abordagem permite iniciar tratamento diante da suspeita",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/02/endometriose-pode-nao-aparecer-em-exames-nova-abordagem-permite-iniciar-tratamento-diante-da-suspeita.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Herói baiano da 2ª Guerra ganha biografia; nome do piloto batiza famosa avenida do Bambuzal que dá acesso ao aeroporto de Salvador",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/02/heroi-baiano-que-da-nome-a-avenida-do-bambuzal-ganha-biografia.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ciencia/noticia/2026/12/02/como-impacto-de-meteorito-gigante-ha-200-milhoes-de-anos-criou-maravilha-da-natureza-no-hemisferio-norte.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Processos sigilosos podem estar entre arquivos capturados em ataque hacker ao TJMG, aponta relatório",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/processos-sigilosos-podem-estar-entre-arquivos-capturados-em-ataque-hacker-ao-tjmg-aponta-relatorio.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Barcos da Caixa e do INSS atendem sete municípios do Marajó em dezembro; veja calendário",
+      "titulo": "Pai perde terno comprado para casamento da filha dentro de ônibus no ES e noiva faz apelo; VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/11/30/barcos-da-caixa-e-do-inss-atendem-sete-municipios-do-marajo-em-dezembro-veja-calendario.ghtml",
-      "hora": "Mon, 30 Nov 2026 23:01:17 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/02/pai-perde-terno-comprado-para-casamento-da-filha-dentro-de-onibus-no-es-e-noiva-faz-apelo-video.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Centro de Conservação anuncia nascimento de dois saguis ameaçados de extinção no interior de SP",
+      "titulo": "Criado por amigos para celebrar o Dia do Samba, grupo completa 18 anos em Teresina",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/centro-de-conservacao-anuncia-nascimento-de-dois-saguis-ameacados-de-extincao-no-interior-de-sp.ghtml",
-      "hora": "Mon, 30 Nov 2026 23:00:17 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça determina indenização de R$ 10 mil a idoso que teve energia cortada indevidamente na Bahia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/11/30/justica-determina-indenizacao-a-idoso-na-bahia.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:59:47 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: JL2 de segunda-feira, 30 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/11/30/videos-jl2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:57:32 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: NE2 de segunda-feira, 30 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/ne2/playlist/videos-ne2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:57:08 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de segunda-feira, 30 de novembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/playlist/videos-jornal-anhanguera-2-edicao-de-segunda-feira-30-de-novembro-de-2026.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:56:45 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: GR2 de segunda-feira, 30 de novembro ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-segunda-feira-30-de-novembro-de-2026.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:56:06 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Navio Buenavista tem mais uma viagem cancelada e segue sem sair do Porto de Santos; entenda",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/11/30/navio-buenavista-tem-mais-uma-viagem-cancelada-e-segue-sem-sair-do-porto-de-santos-entenda.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:54:26 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/02/dia-do-samba-no-coreto-teresina.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Apesar de chuvas, abastecimento é suspenso pelo segundo dia consecutivo em Uberaba",
+      "titulo": "Festival gastronômico gratuito com chefs internacionais abre inscrições em BH; veja como participar",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/30/apesar-de-chuvas-abastecimento-e-suspenso-pelo-segundo-dia-consecutivo-em-uberaba.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:52:32 -0000",
+      "link": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/02/festival-gastronomico-gratuito-com-chefs-internacionais-abre-inscricoes-em-bh-veja-como-participar.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Pai é preso por violência doméstica após filhos de 7 e 11 anos pedirem ajuda em batalhão da PM no interior de SP",
+      "titulo": "Paraná tem 94 cidades fora do alerta laranja de tempestade; veja quais e previsão do tempo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/30/pai-e-preso-por-violencia-domestica-apos-filhos-de-7-e-11-anos-pedirem-ajuda-em-batalhao-da-pm-no-interior-de-sp.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:48:22 -0000",
+      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/parana-alerta-laranja-de-tempestade.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "Bombeiros percorreram 3 km a pé para resgatar maquinista preso em trem há 20 horas em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/02/bombeiros-percorreram-3-km-a-pe-para-resgatar-maquinista-preso-em-trem-ha-20-horas-em-mg.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Assista aos telejornais da TV Liberal",
+      "titulo": "‘O final não é uma escolha, mas como viver esse final é’: casal transforma a casa em lar para cães idosos e em fase terminal",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:48:13 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/02/o-final-nao-e-uma-escolha-mas-como-viver-esse-final-e-casal-transforma-a-casa-em-lar-para-caes-idosos-e-em-fase-terminal.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Telhado de prédio se solta durante chuva, derruba poste e deixa moradores sem luz em Ibirité",
+      "titulo": "Nova idade mínima, alíquota, déficit bilionário: o que está em jogo na proposta de reforma da Previdência de Piracicaba",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/30/moradores-ficam-sem-luz-apos-forte-chuva-em-ibirite-na-grande-bh.ghtml",
-      "hora": "Mon, 30 Nov 2026 22:47:57 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/02/nova-idade-minima-aliquota-deficit-bilionario-o-que-esta-em-jogo-na-proposta-de-reforma-da-previdencia-de-piracicaba.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Emprego: confira as 79 vagas em Petrolina e Salgueiro ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/02/emprego-confira-as-79-vagas-em-petrolina-e-salgueiro.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Gases e barriga estufada: estudo aponta que sintomas afetam 65,6% das mulheres ao longo da menopausa",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/02/gases-e-barriga-estufada-estudo-aponta-que-sintomas-afetam-656percent-das-mulheres-ao-longo-da-menopausa.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "João Gomes, Lauana Prado, Flávio Venturine, cinema infantil, samba, orquestra e festival: veja agenda da semana ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/guia/guia-bh/noticia/2026/12/02/joao-gomes-lauana-prado-flavio-venturine-cinema-infantil-samba-orquestra-e-festival-veja-agenda-da-semana.ghtml",
+      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -232,42 +248,82 @@
       "resumo": null
     },
     {
-      "titulo": "Alckmin na Segurança Pública: o ex-rival que virou aposta de Lula para a área crítica do governo",
+      "titulo": "A pesquisadora da USP que testa modelo pioneiro para prever rota de tempestades e ajudar Defesa Civil",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 22:58:33 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Quem é Santiago Abascal, que levou direita radical ao centro da política espanhola com discurso contra imigração",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckg5r1er73ejo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 15:19:53 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 22:41:33 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
+      "titulo": "Warren Buffett, 'sábio' dos investimentos e magnata de hábitos modestos, morre aos 96 anos",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 20:23:09 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cr1ew469x1pyo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 02 Dec 2026 01:54:13 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
+      "titulo": "Morre Michael Caine, o filho de faxineira que conquistou dois Oscars sem perder o sotaque",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 19:48:02 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm4gnexwv2p9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 20:35:40 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmze7ljkw45do?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 09:42:50 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "4 movimentos que você deve evitar para manter sua coluna saudável",
+      "titulo": "A menina de 6 anos que parece idosa de 80 e sonha em ser médica",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr4gn0l4l226o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 13:53:14 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ck792xdqnj1yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 20:13:22 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg28rpzkd2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 14:48:10 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Pela 1ª vez em uma década, mais venezuelanos voltam ao seu país do que saem ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmx27e8eljleo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 21:17:58 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As falhas na tecnologia de criptografia 'padrão ouro' da segurança digital que empresa de IA diz ter descoberto",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 17:58:07 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c9kgmzg7e8jzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 18:51:41 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 começa hoje: tudo que você precisa saber",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 17:02:15 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -280,34 +336,10 @@
       "resumo": null
     },
     {
-      "titulo": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
+      "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é despedida de personagens do tipo: 'Com minha filha entendi que não quero mais'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 12:40:37 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 20:09:26 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 começa na terça: tudo que você precisa saber",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 11:36:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 10:42:49 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 20:23:09 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -320,35 +352,19 @@
       "resumo": null
     },
     {
+      "titulo": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros no RS",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 30 Nov 2026 10:42:49 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Tragédia da Chapecoense, 10 anos depois: 'Não deixo nada para amanhã. Perdoo hoje, abraço hoje'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 28 Nov 2026 14:44:46 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 13:53:59 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "A reação da imprensa internacional à indicação de Trabuco para o Ministério da Fazenda",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw20x68drd43o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 10:21:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Ajuste fiscal: por que ele desagrada muita gente e divide economistas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/c64gnqg005zwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 27 Nov 2026 22:28:55 GMT",
-      "tema": "brasil",
       "resumo": null
     }
   ]
