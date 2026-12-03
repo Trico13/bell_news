@@ -1,130 +1,126 @@
 {
-  "gerado_em": "2026-12-02T07:32:57.055Z",
+  "gerado_em": "2026-12-03T12:16:47.055Z",
   "modo": "palavras-chave",
-  "clima": {
-    "max": 29.6,
-    "min": 20.4,
-    "chuva": 90
-  },
+  "clima": null,
   "noticias": [
     {
-      "titulo": "Kim Jong-un diz a Xi Jinping que a principal tarefa estratégica da Coreia do Norte é fortalecer seus laços, diz agência",
+      "titulo": "Saiba quem é influenciadora baiana que passou por cirurgia em SP após denunciar o marido por agressão",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/kim-jong-un-diz-a-xi-jinping-que-a-principal-tarefa-estrategica-da-coreia-do-norte-e-fortalecer-seus-lacos.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:19:17 -0000",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/saiba-quem-e-influenciadora-baiana-que-passou-por-cirurgia-em-sp-apos-denunciar-o-marido-por-agressao.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:06:54 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEO: Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/03/video-imagens-mostram-torcedores-do-santos-e-botafogo-em-confusao-na-rodovia-dos-imigrantes.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:06:37 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Comércio de Campina Grande passa a funcionar até as 18h aos sábados a partir deste fim de semana",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/03/comercio-de-campina-grande-passa-a-funcionar-ate-as-18h-aos-sabados-a-partir-deste-fim-de-semana.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:06:13 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Polícia prende dois suspeitos de furtar apartamento da deputada federal Ana Paula Leão em Uberlândia",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/policia-prende-dois-suspeitos-de-furtar-apartamento-da-deputada-federal-ana-paula-leao-em-uberlandia.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:05:06 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Greve de ônibus em Belém: rodoviários de duas empresas paralisam atividades nesta quinta, 3",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/03/greve-de-onibus-em-belem-rodoviarios-de-duas-empresas-paralisam-atividades-nesta-quinta-3.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:04:59 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "⁠Endometriose pode não aparecer em exames; nova abordagem permite iniciar tratamento diante da suspeita",
+      "titulo": "Mulher de 37 anos é atingida por trem no Mariano Procópio, em Juiz de Fora; trânsito está bloqueado",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/02/endometriose-pode-nao-aparecer-em-exames-nova-abordagem-permite-iniciar-tratamento-diante-da-suspeita.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Herói baiano da 2ª Guerra ganha biografia; nome do piloto batiza famosa avenida do Bambuzal que dá acesso ao aeroporto de Salvador",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/02/heroi-baiano-que-da-nome-a-avenida-do-bambuzal-ganha-biografia.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ciencia/noticia/2026/12/02/como-impacto-de-meteorito-gigante-ha-200-milhoes-de-anos-criou-maravilha-da-natureza-no-hemisferio-norte.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Processos sigilosos podem estar entre arquivos capturados em ataque hacker ao TJMG, aponta relatório",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/processos-sigilosos-podem-estar-entre-arquivos-capturados-em-ataque-hacker-ao-tjmg-aponta-relatorio.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Pai perde terno comprado para casamento da filha dentro de ônibus no ES e noiva faz apelo; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/02/pai-perde-terno-comprado-para-casamento-da-filha-dentro-de-onibus-no-es-e-noiva-faz-apelo-video.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Criado por amigos para celebrar o Dia do Samba, grupo completa 18 anos em Teresina",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/02/dia-do-samba-no-coreto-teresina.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Festival gastronômico gratuito com chefs internacionais abre inscrições em BH; veja como participar",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/02/festival-gastronomico-gratuito-com-chefs-internacionais-abre-inscricoes-em-bh-veja-como-participar.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Paraná tem 94 cidades fora do alerta laranja de tempestade; veja quais e previsão do tempo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/parana-alerta-laranja-de-tempestade.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "Bombeiros percorreram 3 km a pé para resgatar maquinista preso em trem há 20 horas em MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/02/bombeiros-percorreram-3-km-a-pe-para-resgatar-maquinista-preso-em-trem-ha-20-horas-em-mg.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/03/mulher-de-37-anos-e-atingida-por-trem-no-mariano-procopio-em-juiz-de-fora-transito-esta-bloqueado.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:04:45 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "‘O final não é uma escolha, mas como viver esse final é’: casal transforma a casa em lar para cães idosos e em fase terminal",
+      "titulo": "Cadu Xavier anuncia Odon Júnior como secretário da Educação do RN",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/02/o-final-nao-e-uma-escolha-mas-como-viver-esse-final-e-casal-transforma-a-casa-em-lar-para-caes-idosos-e-em-fase-terminal.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/03/cadu-xavier-odon-junior-secretario-educacao-rn.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:04:35 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Surto de sarna humana é investigado após 380 notificações no interior de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/03/surto-de-sarna-humana-e-investigado-apos-380-notificacoes-no-interior-de-sp.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:01:11 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Nova idade mínima, alíquota, déficit bilionário: o que está em jogo na proposta de reforma da Previdência de Piracicaba",
+      "titulo": "VÍDEOS: Bom Dia Cidade Sul de Minas de quinta-feira, 3 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/02/nova-idade-minima-aliquota-deficit-bilionario-o-que-esta-em-jogo-na-proposta-de-reforma-da-previdencia-de-piracicaba.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/03/videosbom-dia-cidade-sul-de-minas-de-quinta-feira-3-de-dezembro-de-2026.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:01:10 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "PM prende dois suspeitos de assalto a idoso e procura neto apontado como mentor do crime em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/pm-prende-dois-suspeitos-de-assalto-a-idoso-e-procura-neto-apontado-como-mentor-do-crime-em-mg.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:00:52 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Emprego: confira as 79 vagas em Petrolina e Salgueiro ",
+      "titulo": "Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/02/emprego-confira-as-79-vagas-em-petrolina-e-salgueiro.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/03/policiais-nos-eua-acham-cobra-tartaruga-gigante-e-filhotes-de-raposa-em-carro-de-homem-desmaiado-video.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:00:12 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Dólar abre com mercado de olho na produção industrial brasileira e nos dados de emprego dos EUA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:00:01 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml",
+      "hora": "Thu, 03 Dec 2026 12:00:00 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/03/corrida-com-lama-que-teve-casos-suspeitos-de-leptospirose-cobrava-ate-r-439-e-exigia-que-atletas-assinassem-termo-sobre-riscos-desconhecidos.ghtml",
+      "hora": "Thu, 03 Dec 2026 11:59:16 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Gases e barriga estufada: estudo aponta que sintomas afetam 65,6% das mulheres ao longo da menopausa",
+      "titulo": "Atentado a tiros deixa uma criança de 11 anos e um jovem feridos em Maceió; câmera registra crime",
       "fonte": "G1",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/02/gases-e-barriga-estufada-estudo-aponta-que-sintomas-afetam-656percent-das-mulheres-ao-longo-da-menopausa.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "João Gomes, Lauana Prado, Flávio Venturine, cinema infantil, samba, orquestra e festival: veja agenda da semana ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/guia/guia-bh/noticia/2026/12/02/joao-gomes-lauana-prado-flavio-venturine-cinema-infantil-samba-orquestra-e-festival-veja-agenda-da-semana.ghtml",
-      "hora": "Wed, 02 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/03/atentado-a-tiros-deixa-uma-crianca-de-11-anos-e-um-jovem-feridos-em-maceio-camera-registra-crime.ghtml",
+      "hora": "Thu, 03 Dec 2026 11:59:01 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,42 +244,82 @@
       "resumo": null
     },
     {
-      "titulo": "A pesquisadora da USP que testa modelo pioneiro para prever rota de tempestades e ajudar Defesa Civil",
+      "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 22:41:33 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Warren Buffett, 'sábio' dos investimentos e magnata de hábitos modestos, morre aos 96 anos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr1ew469x1pyo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 02 Dec 2026 01:54:13 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Morre Michael Caine, o filho de faxineira que conquistou dois Oscars sem perder o sotaque",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm4gnexwv2p9o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 20:35:40 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmze7ljkw45do?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 09:42:50 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 09:56:05 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "A menina de 6 anos que parece idosa de 80 e sonha em ser médica",
+      "titulo": "A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck792xdqnj1yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 20:13:22 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ck4gnvw19e4go?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 10:31:06 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem escreveu a Bíblia? Senado aprova projeto que proíbe alteração do livro sagrado",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 11:52:47 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw3dg10er42lo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 11:06:40 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mulheres são tratadas como 'segunda divisão' no debate sobre indicações de Lula ao STF, diz advogada Dora Cavalcanti",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 09:57:56 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Luis Salomão: filhos de cotado para o STF atuaram para Daniel Vorcaro, do Master; o que mostram mensagens",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c9gkle23z35eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 02 Dec 2026 21:19:03 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Google é multado em R$ 2 mi por canais com falsos médicos de IA, expostos pela BBC News Brasil",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckd686n19dx2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 01:15:11 GMT",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Spotify Wrapped: o que os campeões (e surpresas) dos rankings de streamings revelam sobre nosso gosto musical",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmkgdk4z48pxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 02 Dec 2026 22:39:45 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 02 Dec 2026 12:09:28 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Warren Buffett deixou fortuna de R$ 877 bilhões, mas só 1% ficará com os filhos. Por quê?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c820qg2vw4ryo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 10:15:50 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -296,34 +332,10 @@
       "resumo": null
     },
     {
-      "titulo": "Pela 1ª vez em uma década, mais venezuelanos voltam ao seu país do que saem ",
+      "titulo": "A pesquisadora da USP que testa modelo pioneiro para prever rota de tempestades e ajudar Defesa Civil",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmx27e8eljleo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 21:17:58 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "As falhas na tecnologia de criptografia 'padrão ouro' da segurança digital que empresa de IA diz ter descoberto",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 17:58:07 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c9kgmzg7e8jzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 18:51:41 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 começa hoje: tudo que você precisa saber",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 17:02:15 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 22:41:33 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -344,27 +356,11 @@
       "resumo": null
     },
     {
-      "titulo": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
+      "titulo": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 13:31:27 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 01 Dec 2026 02:34:41 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros no RS",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 10:42:49 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Tragédia da Chapecoense, 10 anos depois: 'Não deixo nada para amanhã. Perdoo hoje, abraço hoje'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 28 Nov 2026 14:44:46 GMT",
-      "tema": "mundo",
       "resumo": null
     }
   ]
