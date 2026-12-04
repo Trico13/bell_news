@@ -1,126 +1,122 @@
 {
-  "gerado_em": "2026-12-03T12:16:47.055Z",
+  "gerado_em": "2026-12-04T08:42:56.906Z",
   "modo": "palavras-chave",
-  "clima": null,
+  "clima": {
+    "max": 22.3,
+    "min": 15.2,
+    "chuva": 16
+  },
   "noticias": [
     {
-      "titulo": "Saiba quem é influenciadora baiana que passou por cirurgia em SP após denunciar o marido por agressão",
+      "titulo": "Torcedores de Santos e Botafogo estavam armados com barras de ferro em briga que terminou com morte",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/saiba-quem-e-influenciadora-baiana-que-passou-por-cirurgia-em-sp-apos-denunciar-o-marido-por-agressao.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:06:54 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/torcedores-de-santos-e-botafogo-estavam-armados-com-barras-de-ferro-em-briga-que-terminou-com-morte.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:12:14 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes",
+      "titulo": "Homem flagrado agredindo mulher em apartamento será investigado mesmo sem denúncia da vítima; entenda ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/03/video-imagens-mostram-torcedores-do-santos-e-botafogo-em-confusao-na-rodovia-dos-imigrantes.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:06:37 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/homem-flagrado-agredindo-mulher-em-apartamento-sera-investigado-mesmo-sem-denuncia-da-vitima-entenda.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:11:41 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem é e como trabalha pesquisador que 'caça' imagens sacras furtadas em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/quem-e-e-como-trabalha-pesquisador-que-caca-imagens-sacras-furtadas-em-mg.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Comércio de Campina Grande passa a funcionar até as 18h aos sábados a partir deste fim de semana",
+      "titulo": "Polícia Militar da Bahia define novas regras para concursos e estabelece seis provas no TAF",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/03/comercio-de-campina-grande-passa-a-funcionar-ate-as-18h-aos-sabados-a-partir-deste-fim-de-semana.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:06:13 -0000",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/policia-militar-da-bahia-define-novas-regras-para-concursos.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:02 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Polícia prende dois suspeitos de furtar apartamento da deputada federal Ana Paula Leão em Uberlândia",
+      "titulo": "Estudantes criam robôs para evitar contaminação da água e monitorar riscos de deslizamentos no RJ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/policia-prende-dois-suspeitos-de-furtar-apartamento-da-deputada-federal-ana-paula-leao-em-uberlandia.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:05:06 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/estudantes-criam-robos-no-rj.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Peixe arranca parte do dedo do pé de homem que nadava em lagoa no interior de MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/04/peixe-arranca-parte-do-dedo-do-pe-de-homem-que-nadava-em-lagoa-no-interior-de-mg.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Greve de ônibus em Belém: rodoviários de duas empresas paralisam atividades nesta quinta, 3",
+      "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/03/greve-de-onibus-em-belem-rodoviarios-de-duas-empresas-paralisam-atividades-nesta-quinta-3.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:04:59 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mulher de 37 anos é atingida por trem no Mariano Procópio, em Juiz de Fora; trânsito está bloqueado",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/03/mulher-de-37-anos-e-atingida-por-trem-no-mariano-procopio-em-juiz-de-fora-transito-esta-bloqueado.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:04:45 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Cadu Xavier anuncia Odon Júnior como secretário da Educação do RN",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/03/cadu-xavier-odon-junior-secretario-educacao-rn.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:04:35 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Surto de sarna humana é investigado após 380 notificações no interior de SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/03/surto-de-sarna-humana-e-investigado-apos-380-notificacoes-no-interior-de-sp.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:01:11 -0000",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/pcc-avanca-no-exterior-monta-operacao-na-africa-pela-1a-vez-e-esta-presente-em-36-paises.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Bom Dia Cidade Sul de Minas de quinta-feira, 3 de dezembro de 2026",
+      "titulo": "Fumaça das queimadas provoca mais de 300 casos de intoxicação, suspende aulas e cancela Caminhada de Fé com Maria em Santarém",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/03/videosbom-dia-cidade-sul-de-minas-de-quinta-feira-3-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:01:10 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "PM prende dois suspeitos de assalto a idoso e procura neto apontado como mentor do crime em MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/03/pm-prende-dois-suspeitos-de-assalto-a-idoso-e-procura-neto-apontado-como-mentor-do-crime-em-mg.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:00:52 -0000",
+      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/fumaca-das-queimadas-provoca-mais-de-300-casos-de-intoxicacao-suspende-aulas-e-cancela-caminhada-de-fe-com-maria-em-santarem.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO",
+      "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/03/policiais-nos-eua-acham-cobra-tartaruga-gigante-e-filhotes-de-raposa-em-carro-de-homem-desmaiado-video.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:00:12 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/como-misterio-envolvendo-marinheiro-pode-mudar-o-numero-oficial-de-vitimas-do-titanic.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Dólar abre com mercado de olho na produção industrial brasileira e nos dados de emprego dos EUA",
+      "titulo": "Nando Reis, Moacyr Franco, Eduardo Moscovis e Chris MC: veja o que curtir em Juiz de Fora e região no fim de semana",
       "fonte": "G1",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:00:01 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml",
-      "hora": "Thu, 03 Dec 2026 12:00:00 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/03/corrida-com-lama-que-teve-casos-suspeitos-de-leptospirose-cobrava-ate-r-439-e-exigia-que-atletas-assinassem-termo-sobre-riscos-desconhecidos.ghtml",
-      "hora": "Thu, 03 Dec 2026 11:59:16 -0000",
+      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/nando-reis-moacyr-franco-eduardo-moscovis-e-chris-mc-veja-o-que-curtir-em-juiz-de-fora-e-regiao-no-fim-de-semana.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Atentado a tiros deixa uma criança de 11 anos e um jovem feridos em Maceió; câmera registra crime",
+      "titulo": "Baleado no olho, motorista de aplicativo relata medo de morrer durante sequestro no AC; VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/03/atentado-a-tiros-deixa-uma-crianca-de-11-anos-e-um-jovem-feridos-em-maceio-camera-registra-crime.ghtml",
-      "hora": "Thu, 03 Dec 2026 11:59:01 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/04/baleado-no-olho-motorista-de-aplicativo-relata-medo-de-morrer-durante-sequestro-no-ac-video.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Golpe milionário na Caixa: gerente aprovava empréstimos de até R$ 250 mil para falsas construtoras no Ceará",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/golpe-milionario-na-caixa-gerente-aprovava-emprestimos-de-ate-r-250-mil-para-falsas-construtoras-no-ceara.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/04/casos-de-mpox-em-criancas-como-diferenciar-sintomas-dos-de-catapora-herpes-e-doenca-mao-pe-boca.ghtml",
+      "hora": "Fri, 04 Dec 2026 08:00:00 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -244,6 +240,30 @@
       "resumo": null
     },
     {
+      "titulo": "Modelo de segurança pública do Brasil  facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 21:15:45 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 19:34:41 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Diretor encara tabu da vida sexual de pessoas com deficiência em livro e filme: 'Masturbação foi uma libertação'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c680815593r9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 20:47:53 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
       "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
@@ -252,19 +272,43 @@
       "resumo": null
     },
     {
+      "titulo": "De 'Digger' a 'Supergirl': 10 dos maiores fracassos do cinema de 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqwy0x688851o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 18:26:26 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "El Niño bate recordes e eleva temperatura global a nível sem precedentes: o que esperar no Brasil nos próximos meses",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 16:12:41 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O que acontece no cérebro quando recebemos anestesia geral",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cmg46eeqz7zxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 02:34:03 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Empresas de tecnologia pedem medidas urgentes para reforçar a segurança diante da ameaça da IA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm5y12d2y90yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 13:39:49 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/ck4gnvw19e4go?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 03 Dec 2026 10:31:06 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Quem escreveu a Bíblia? Senado aprova projeto que proíbe alteração do livro sagrado",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 11:52:47 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -279,32 +323,8 @@
       "titulo": "Mulheres são tratadas como 'segunda divisão' no debate sobre indicações de Lula ao STF, diz advogada Dora Cavalcanti",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 09:57:56 GMT",
+      "hora": "Thu, 03 Dec 2026 17:04:41 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Luis Salomão: filhos de cotado para o STF atuaram para Daniel Vorcaro, do Master; o que mostram mensagens",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c9gkle23z35eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 02 Dec 2026 21:19:03 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Google é multado em R$ 2 mi por canais com falsos médicos de IA, expostos pela BBC News Brasil",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckd686n19dx2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 01:15:11 GMT",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Spotify Wrapped: o que os campeões (e surpresas) dos rankings de streamings revelam sobre nosso gosto musical",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmkgdk4z48pxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 02 Dec 2026 22:39:45 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -316,11 +336,11 @@
       "resumo": null
     },
     {
-      "titulo": "Warren Buffett deixou fortuna de R$ 877 bilhões, mas só 1% ficará com os filhos. Por quê?",
+      "titulo": "Quem escreveu a Bíblia? Senado aprova projeto que proíbe alteração do livro sagrado do cristianismo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c820qg2vw4ryo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 10:15:50 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 11:52:47 GMT",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -337,30 +357,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 01 Dec 2026 22:41:33 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 16:04:53 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é despedida de personagens do tipo: 'Com minha filha entendi que não quero mais'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 30 Nov 2026 20:23:09 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 02:34:41 GMT",
-      "tema": "brasil",
       "resumo": null
     }
   ]
