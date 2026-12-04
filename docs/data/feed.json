@@ -1,121 +1,121 @@
 {
-  "gerado_em": "2026-12-04T08:42:56.906Z",
+  "gerado_em": "2026-12-04T18:43:10.719Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 22.3,
-    "min": 15.2,
-    "chuva": 16
+    "max": 23,
+    "min": 15.1,
+    "chuva": 1
   },
   "noticias": [
     {
-      "titulo": "Torcedores de Santos e Botafogo estavam armados com barras de ferro em briga que terminou com morte",
+      "titulo": "Ex-assessor de Trump, John Bolton é condenado a 6 meses de prisão",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/torcedores-de-santos-e-botafogo-estavam-armados-com-barras-de-ferro-em-briga-que-terminou-com-morte.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:12:14 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem flagrado agredindo mulher em apartamento será investigado mesmo sem denúncia da vítima; entenda ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/homem-flagrado-agredindo-mulher-em-apartamento-sera-investigado-mesmo-sem-denuncia-da-vitima-entenda.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:11:41 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Quem é e como trabalha pesquisador que 'caça' imagens sacras furtadas em MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/quem-e-e-como-trabalha-pesquisador-que-caca-imagens-sacras-furtadas-em-mg.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:07 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/ex-assessor-de-trump-john-bolton-e-condenado-a-6-meses-de-prisao.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:31:05 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Polícia Militar da Bahia define novas regras para concursos e estabelece seis provas no TAF",
+      "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/policia-militar-da-bahia-define-novas-regras-para-concursos.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:02 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Estudantes criam robôs para evitar contaminação da água e monitorar riscos de deslizamentos no RJ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/estudantes-criam-robos-no-rj.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Peixe arranca parte do dedo do pé de homem que nadava em lagoa no interior de MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/04/peixe-arranca-parte-do-dedo-do-pe-de-homem-que-nadava-em-lagoa-no-interior-de-mg.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/pcc-avanca-no-exterior-monta-operacao-na-africa-pela-1a-vez-e-esta-presente-em-36-paises.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Fumaça das queimadas provoca mais de 300 casos de intoxicação, suspende aulas e cancela Caminhada de Fé com Maria em Santarém",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/fumaca-das-queimadas-provoca-mais-de-300-casos-de-intoxicacao-suspende-aulas-e-cancela-caminhada-de-fe-com-maria-em-santarem.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:26:09 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
+      "titulo": "Polícia Militar reforça policiamento nos 139 municípios do TO durante festas de fim de ano",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/como-misterio-envolvendo-marinheiro-pode-mudar-o-numero-oficial-de-vitimas-do-titanic.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/04/policia-militar-reforca-policiamento-nos-139-municipios-do-to-durante-festas-de-fim-de-ano.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:23:40 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Nando Reis, Moacyr Franco, Eduardo Moscovis e Chris MC: veja o que curtir em Juiz de Fora e região no fim de semana",
+      "titulo": "Santos FC lamenta morte de torcedor e quer colocar 'ponto final' na violência entre torcidas ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/nando-reis-moacyr-franco-eduardo-moscovis-e-chris-mc-veja-o-que-curtir-em-juiz-de-fora-e-regiao-no-fim-de-semana.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/santos-fc-lamenta-morte-de-torcedor-e-quer-colocar-ponto-final-na-violencia-entre-torcidas.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:22:04 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Baleado no olho, motorista de aplicativo relata medo de morrer durante sequestro no AC; VÍDEO",
+      "titulo": "Santarém tem previsão de chuva para domingo e segunda, mas fumaça ainda pode afetar qualidade do ar, diz meteorologista ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/04/baleado-no-olho-motorista-de-aplicativo-relata-medo-de-morrer-durante-sequestro-no-ac-video.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
+      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/santarem-tem-previsao-de-chuva-para-domingo-e-segunda-mas-fumaca-ainda-pode-afetar-qualidade-do-ar-diz-meteorologista.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:19:23 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "É #FAKE mensagem de WhatsApp que imita aparência do Assaí, sugere link e promete cartão de Natal no valor de R$ 1 mil; trata-se de golpe",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-mensagem-de-whatsapp-que-imita-aparencia-do-assai-sugere-link-e-promete-cartao-de-natal-no-valor-de-r-1-mil-trata-se-de-golpe.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:19:02 -0000",
+      "tema": "checagem",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição-TO de sexta-feira, 4 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-de-sexta-feira-4-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:18:50 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Cadu Xavier anuncia equipe de Segurança Pública do RN; veja nomes",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/cadu-xavier-anuncia-equipe-de-seguranca-publica-do-rn-veja-nomes.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:18:04 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Prefeitura de Campo Grande suspende emissão de guias do IPTU 2027; confira previsão de retorno",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/prefeitura-de-campo-grande-suspende-emissao-de-guias-do-iptu-2027-confira-previsao-de-retorno.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:17:27 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Santa Casa de Barra do Piraí alerta para golpe contra familiares de pacientes",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/04/santa-casa-de-barra-do-pirai-alerta-para-golpe-contra-familiares-de-pacientes.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:17:24 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Caminhão do Departamento de Água e Esgoto é 'engolido' por buraco durante obras em avenida de Bauru",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/04/caminhao-do-departamento-de-agua-e-esgoto-e-engolido-por-buraco-durante-obras-em-avenida-de-bauru.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:15:19 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Ministério dos Povos Indígenas cobra investigação de reintegração de posse que deixou 66 indígenas desabrigados no Paraná",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/04/ministerio-dos-povos-indigenas-cobra-investigacao-de-reintegracao-de-posse.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:15:03 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Casarão histórico de Santa Teresa que pertenceu ao Barão de Mauá e Djanira desaba ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/casarao-historico-de-santa-teresa-que-pertenceu-ao-barao-de-maua-e-djanira-desaba.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:11:13 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Golpe milionário na Caixa: gerente aprovava empréstimos de até R$ 250 mil para falsas construtoras no Ceará",
+      "titulo": "Tarifa zero aos fins de semana pode estimular comércio e facilitar acesso ao emprego em Maceió",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/golpe-milionario-na-caixa-gerente-aprovava-emprestimos-de-ate-r-250-mil-para-falsas-construtoras-no-ceara.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:01 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/04/casos-de-mpox-em-criancas-como-diferenciar-sintomas-dos-de-catapora-herpes-e-doenca-mao-pe-boca.ghtml",
-      "hora": "Fri, 04 Dec 2026 08:00:00 -0000",
+      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/04/tarifa-zero-aos-fins-de-semana-pode-estimular-comercio-e-facilitar-acesso-ao-emprego-em-maceio.ghtml",
+      "hora": "Fri, 04 Dec 2026 18:10:28 -0000",
       "tema": "cultura",
       "resumo": null
     },
@@ -240,35 +240,59 @@
       "resumo": null
     },
     {
-      "titulo": "Modelo de segurança pública do Brasil  facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
+      "titulo": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 21:15:45 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 18:00:45 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'?",
+      "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 19:34:41 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 17:16:33 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que quase nada mudou 6 meses após classificação do PCC e CV como terroristas pelos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 08:45:24 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg2plxwnzzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 12:13:48 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A nova punição do Vaticano a grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 11:09:02 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Diretor encara tabu da vida sexual de pessoas com deficiência em livro e filme: 'Masturbação foi uma libertação'",
+      "titulo": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c680815593r9o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 20:47:53 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 17:11:45 GMT",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+      "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 09:56:05 GMT",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 09:32:56 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -280,18 +304,10 @@
       "resumo": null
     },
     {
-      "titulo": "El Niño bate recordes e eleva temperatura global a nível sem precedentes: o que esperar no Brasil nos próximos meses",
+      "titulo": "A redescoberta do sexo após deficiência física: 'Masturbação foi uma libertação'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 16:12:41 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O que acontece no cérebro quando recebemos anestesia geral",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cmg46eeqz7zxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 02:34:03 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c680815593r9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 04 Dec 2026 13:00:50 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -304,19 +320,27 @@
       "resumo": null
     },
     {
-      "titulo": "A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz",
+      "titulo": "Modelo de segurança pública do Brasil  facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck4gnvw19e4go?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 10:31:06 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 21:15:45 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo",
+      "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw3dg10er42lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 11:06:40 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 09:56:05 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 03 Dec 2026 19:34:41 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -332,30 +356,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 02 Dec 2026 12:09:28 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Quem escreveu a Bíblia? Senado aprova projeto que proíbe alteração do livro sagrado do cristianismo",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 11:52:47 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6vg28rpzkd2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 14:48:10 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "A pesquisadora da USP que testa modelo pioneiro para prever rota de tempestades e ajudar Defesa Civil",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 01 Dec 2026 22:41:33 GMT",
       "tema": "mundo",
       "resumo": null
     }
