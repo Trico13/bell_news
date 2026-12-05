@@ -1,121 +1,121 @@
 {
-  "gerado_em": "2026-12-05T02:45:28.426Z",
+  "gerado_em": "2026-12-05T18:37:18.944Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 22.1,
-    "min": 15.1,
-    "chuva": 24
+    "max": 23.1,
+    "min": 16.2,
+    "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Incêndio dentro de túnel deixa 22 mortos na China",
+      "titulo": "Famílias indígenas venezuelanas recebem cestas básicas em Cuiabá",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/incendio-dentro-de-tunel-deixa-22-mortos-na-china.ghtml",
-      "hora": "Sat, 05 Dec 2026 02:18:18 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cúpula do Mercosul termina sem acordo sobre impasse comercial, e Lula faz defesa firme sobre união do bloco",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/cupula-do-mercosul-termina-sem-acordo-sobre-impasse-comercial-e-lula-faz-defesa-firme-sobre-uniao-do-bloco.ghtml",
-      "hora": "Sat, 05 Dec 2026 02:13:17 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Prefeitura de Manaus abre inscrições para treinamento gratuito de vendas e planejamento financeiro",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/prefeitura-de-manaus-abre-inscricoes-para-treinamento-gratuito-de-vendas-e-planejamento-financeiro.ghtml",
-      "hora": "Sat, 05 Dec 2026 02:10:32 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/05/familias-indigenas-venezuelanas-recebem-cestas-basicas-em-cuiaba.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:30:45 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Potássio do Brasil ainda busca financiamento e prevê concluir estudos para projeto em Autazes em 2027",
+      "titulo": "Flagrantes de queimadas e prisão de homem com gasolina ampliam investigações em meio à pior crise de incêndios do Amapá",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/potassio-do-brasil-ainda-busca-financiamento-e-preve-concluir-estudos-para-projeto-em-autazes-em-2027.ghtml",
-      "hora": "Sat, 05 Dec 2026 02:06:57 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Aliados da Ucrânia pretendem transformar necessidade da Rússia de importar combustível em instrumento de pressão",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/aliados-da-ucrania-pretendem-transformar-necessidade-da-russia-de-importar-combustivel-em-instrumento-de-pressao.ghtml",
-      "hora": "Sat, 05 Dec 2026 02:00:02 -0000",
-      "tema": "checagem",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:58:54 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Eleitores de 7 cidades vão voltar às urnas para eleger novos prefeitos no domingo (6)",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/eleitores-de-7-cidades-vao-voltar-as-urnas-para-eleger-novos-prefeitos-no-domingo-6.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:52:58 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Espetáculo de drones ilumina céu sobre o Teatro Amazonas, em Manaus; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/04/espetaculo-de-drones-ilumina-ceu-sobre-o-teatro-amazonas-em-manaus-video.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:50:58 -0000",
+      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/05/flagrantes-de-queimadas-e-prisao-de-homem-com-gasolina-ampliam-investigacoes-em-meio-a-pior-crise-de-incendios-do-amapa.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:25:45 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Quatro ministros do Supremo validam lei que pode reduzir penas de condenados por atos golpistas, incluindo a de Jair Bolsonaro",
+      "titulo": "Dono de vaca que causou acidente com morte de motociclista é indiciado por homicídio culposo no PI",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:43:45 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/04/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:40:49 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Joalheria, padaria, loja de rações e franquia de sorvetes são usadas para esconder a origem do dinheiro do Comando Vermelho",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/joalheria-padaria-loja-de-racoes-e-franquia-de-sorvetes-sao-usadas-para-esconder-a-origem-do-dinheiro-do-comando-vermelho.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:30:14 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Presidente do FGC é afastado após divulgação de mensagens que mostram a proximidade entre ele e Daniel Vorcaro",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/presidente-do-fgc-e-afastado-apos-divulgacao-de-mensagens-que-mostram-a-proximidade-entre-ele-e-daniel-vorcaro.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:12:26 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Lotofácil 3846: seis apostas de MT acertam 14 números e ganham até R$ 3,6 mil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml",
-      "hora": "Sat, 05 Dec 2026 01:09:18 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/acidente-com-morte-indiciado.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:18:57 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "PGR apresenta primeira denúncia contra 20 acusados de participarem do esquema de descontos ilegais no INSS",
+      "titulo": "Suspeitos são presos após furtar 630 kg de fios avaliados em quase R$ 22 mil em Pederneiras",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/pgr-apresenta-primeira-denuncia-contra-20-acusados-de-participarem-do-esquema-de-descontos-ilegais-no-inss.ghtml",
-      "hora": "Sat, 05 Dec 2026 00:57:38 -0000",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/05/suspeitos-sao-presos-apos-furtar-630-kg-de-fios-avaliados-em-quase-r-22-mil-em-pederneiras.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:11:27 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Filha de tenente da PM morre com tiro acidental da arma do pai em apartamento no Acre",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/05/filha-de-tenente-da-pm-morre-com-tiro-acidental-da-arma-do-pai-em-apartamento-no-acre.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:10:50 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:09:29 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/aparelhos-de-academia-operacao.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:07:12 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Ibama embarga mil hectares de soja transgênica em terra indígena de MS",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/05/ibama-embarga-mil-hectares-de-soja-transgenica-em-terra-indigena-de-ms.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:00:45 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Hélio De La Peña apresenta 'Preto de Neve' em Manaus neste sábado (5)",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/05/helio-de-la-pena-apresenta-preto-de-neve-em-manaus-neste-sabado-5.ghtml",
+      "hora": "Sat, 05 Dec 2026 18:00:36 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Carro capota após colisão com carreta e atinge motociclista no litoral de SP; VÍDEO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/05/carro-capota-apos-colisao-com-carreta-e-atinge-motociclista-no-litoral-de-sp-video.ghtml",
+      "hora": "Sat, 05 Dec 2026 17:53:39 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Polícia prende integrante da ‘Gangue do Ouro’ em São Gonçalo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/policia-prende-integrante-da-gangue-do-ouro-em-sao-goncalo.ghtml",
+      "hora": "Sat, 05 Dec 2026 17:51:29 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+      "hora": "Sat, 05 Dec 2026 17:51:06 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal do Amazonas 1ª edição de sábado, 5 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-de-sabado-5-de-dezembro-de-2026.ghtml",
+      "hora": "Sat, 05 Dec 2026 17:49:25 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Comerciante é morto a tiros na porta de casa em Montes Claros",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/05/comerciante-e-morto-a-tiros-na-porta-de-casa-em-montes-claros.ghtml",
+      "hora": "Sat, 05 Dec 2026 17:48:06 -0000",
       "tema": "brasil",
       "resumo": null
     },
@@ -240,11 +240,67 @@
       "resumo": null
     },
     {
-      "titulo": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 17:47:07 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O experimento que tentou criar um 'supercão' — e por que fracassou",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 18:18:08 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 10:33:02 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 17:33:31 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 13:55:43 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 15:08:29 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como você pode desenvolver alergias depois de adulto",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwm25jv1r3vdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 16:33:12 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Cofundador do Skype e investidor da Anthropic alerta para risco de extinção pela IA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqevr7z7wpdmo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 16:00:41 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -252,30 +308,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqr7gjk5gnvvo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 04 Dec 2026 19:42:20 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 21:15:53 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 17:16:33 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6vg2plxwnzzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 23:13:51 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -288,35 +320,11 @@
       "resumo": null
     },
     {
-      "titulo": "Jensen Huang admite que chips de IA da Nvidia podem ter entrado ilegalmente na China",
+      "titulo": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c3n0lylvxqqjo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 19:00:44 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A nova punição do Vaticano a grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 11:09:02 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 17:11:45 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 04 Dec 2026 09:32:56 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
@@ -348,14 +356,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 03 Dec 2026 19:34:41 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Mulheres são tratadas como 'segunda divisão' no debate sobre indicações de Lula ao STF, diz advogada Dora Cavalcanti",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 17:04:41 GMT",
       "tema": "brasil",
       "resumo": null
     }
