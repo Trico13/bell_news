@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-06T02:03:18.583Z",
+  "gerado_em": "2026-12-06T18:31:25.380Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 19.7,
-    "min": 16.2,
+    "max": 22.7,
+    "min": 15.7,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Polvo minúsculo usa lixo no litoral brasileiro como abrigo e até berçário",
+      "titulo": "VÍDEO: Motorista bate em carro estacionado e foge em Volta Redonda",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/polvo-usa-lixo-abrigo.ghtml",
-      "hora": "Sun, 06 Dec 2026 01:51:27 -0000",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/06/video-motorista-bate-em-carro-estacionado-e-foge-em-volta-redonda.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:22:44 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Motociclista avança sinal vermelho e bate em entregador e estudante em cruzamento de Boa Vista",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/motociclista-avanca-sinal-vermelho-e-bate-em-entregador-e-estudante-em-cruzamento-de-boa-vista.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:16:42 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem é preso após roubar corrente de ouro de idosa de 80 anos e esconder joia na boca em Mogi",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/06/homem-e-preso-apos-roubar-corrente-de-ouro-de-idosa-de-80-anos-e-esconder-joia-na-boca-em-mogi.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:13:21 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'O vento destruiu mais de 50 tendas', relata diretor da Fórmula Truck; evento foi cancelado e 5 ficaram feridos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/temporal-deixa-5-feridos-e-cancela-etapa-da-formula-truck-em-santa-cruz-do-sul.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:09:14 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Concursos e seleções em PE têm mais de 2,9 mil vagas e salários de até R$  13,5 mil; saiba como se inscrever",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/06/concursos-e-selecoes-em-pe-tem-mais-de-29-mil-vagas-e-salarios-de-ate-r-135-mil-saiba-como-se-inscrever.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:08:11 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEO: Jovem 'surfa' rio em tronco de madeira em município isolado no Acre",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/06/video-jovem-e-flagrado-navegando-rio-em-tronco-de-madeira-em-municipio-isolado-no-acre.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:06:32 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Cão é salvo por bombeiros após cair em galeria de 5 metros de profundidade em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/06/cao-e-salvo-por-bombeiros-apos-cair-em-galeria-de-5-metros-de-profundidade-em-mg.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:06:27 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem é preso com armas e munições durante operação contra crimes ambientais em Alenquer",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/06/homem-e-preso-com-armas-e-municoes-durante-operacao-contra-crimes-ambientais-em-alenquer.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:04:20 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Cachorrinho que nadou desesperado em enchente estava em avenida ao lado de córrego que transbordou rapidamente; vídeo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/06/cachorrinho-que-nadou-desesperado-em-enchente-estava-em-avenida-ao-lado-de-corrego-que-transbordou-rapidamente-video.ghtml",
+      "hora": "Sun, 06 Dec 2026 18:03:21 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Redação da Fuvest 2027 propõe reflexão sobre mortalidade e narrativa inspirada em Clarice Lispector",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fuvest-2027-veja-os-temas-das-duas-propostas-de-redacao-da-2a-fase.ghtml",
+      "hora": "Sun, 06 Dec 2026 17:57:43 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "João Paulo Faria reage a rumores de saída do Garantido e faz desabafo: 'estão tentando me tirar'",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/06/joao-paulo-faria-reage-a-rumores-de-saida-do-garantido-e-faz-desabafo-estao-tentando-me-tirar.ghtml",
+      "hora": "Sun, 06 Dec 2026 17:54:41 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Deputado federal José Rocha se perdeu durante trilha de quadriciclo no oeste da Bahia, diz assessoria",
+      "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
-      "hora": "Sun, 06 Dec 2026 01:50:23 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
+      "hora": "Sun, 06 Dec 2026 17:52:48 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "\nBrasil bate recorde na abertura de pequenos negócios em 2026: quase 5 milhões de novas empresas",
+      "titulo": "Jovem morre após carro sair da pista e bater em árvore na TO-110",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/brasil-recorde-na-abertura-de-pequenos-negocios.ghtml",
-      "hora": "Sun, 06 Dec 2026 01:29:20 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Anatel cria regra que permite usar sinal de outra operadora em áreas sem cobertura",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/anatel-celular-sinal.ghtml",
-      "hora": "Sun, 06 Dec 2026 01:09:38 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Ônibus desgovernado invade e destrói casa no interior do RS ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/onibus-quinze-novembro-casa.ghtml",
-      "hora": "Sun, 06 Dec 2026 01:05:06 -0000",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/jovem-morre-apos-carro-sair-da-pista-e-bater-em-arvore-na-to-110.ghtml",
+      "hora": "Sun, 06 Dec 2026 17:52:28 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Pix vai ter novas ferramentas de segurança e facilitar a devolução de dinheiro",
+      "titulo": "Motorista é preso em flagrante por embriaguez ao volante após atropelar mulher em Jarinu",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/pix-novas-ferramentas-de-seguranca.ghtml",
-      "hora": "Sun, 06 Dec 2026 00:36:10 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: JA 2ª Edição - TO de sábado, 5 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/playlist/videos-ja-2-edicao-to-de-sabado-5-de-dezembro-de-2026.ghtml",
-      "hora": "Sun, 06 Dec 2026 00:26:12 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/06/motorista-e-preso-em-flagrante-por-embriaguez-ao-volante-apos-atropelar-mulher-em-jarinu.ghtml",
+      "hora": "Sun, 06 Dec 2026 17:51:53 -0000",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Influenciadora revela que fez cirurgia no nariz por causa de bullying: 'Sofri até agressão física por conta da aparência' ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/05/influenciadora-revela-que-fez-cirurgia-no-nariz-por-causa-de-bullying-sofri-ate-agressao-fisica-por-conta-da-aparencia.ghtml",
-      "hora": "Sun, 06 Dec 2026 00:13:52 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "\nCNJ determina novas regras para registro de mortes em ações policiais\n",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/cnj-registro-de-mortes-em-acoes-policiais.ghtml",
-      "hora": "Sun, 06 Dec 2026 00:13:20 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Sul de Minas tem alerta de perigo extremo para tempestades neste domingo; veja a previsão",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/05/sul-de-minas-tem-alerta-de-perigo-extremo-para-mais-tempestades-neste-domingo-veja-a-previsao.ghtml",
-      "hora": "Sun, 06 Dec 2026 00:11:47 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Queimadas no Pará: Santarém registra 434 atendimentos por intoxicação pela fumaça",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/queimadas-no-para.ghtml",
-      "hora": "Sat, 05 Dec 2026 23:58:37 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: JL2 de sábado, 5 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/playlist/videos-jl2-de-sabado-5-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 05 Dec 2026 23:54:51 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Pesquisa identifica mais de 500 pinturas rupestres em sítios arqueológicos no Sertão da Paraíba",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/05/pesquisa-identifica-mais-de-500-pinturas-rupestres-em-sitios-arqueologicos-no-sertao-da-paraiba.ghtml",
-      "hora": "Sat, 05 Dec 2026 23:53:11 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal do Amazonas 2ª edição de sábado, 5 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-2-edicao-de-sabado-5-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 05 Dec 2026 23:36:43 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Bombeiros e equipamentos reforçam combate a incêndios em comunidade do Amazonas e no Pará",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/05/bombeiros-e-equipamentos-reforcam-combate-a-incendios-em-comunidade-do-amazonas-e-no-para.ghtml",
-      "hora": "Sat, 05 Dec 2026 23:29:48 -0000",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -248,6 +240,62 @@
       "resumo": null
     },
     {
+      "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que uma 'mentalidade de fluxo' seria a chave para a felicidade — e como destravá-la",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c5n4ed7ddw7lo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 18:27:41 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Deixei um agente de IA organizar minha vida, e ele ficou estranhamente protetor comigo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cj04wxlp4rddo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 17:38:18 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que não existe uma palavra para 'por favor' nas línguas nórdicas",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6ewv717pd5wo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 16:48:45 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 11:00:38 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 12:11:57 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 12:35:25 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
@@ -264,14 +312,6 @@
       "resumo": null
     },
     {
-      "titulo": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cx4gn883j4qno?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 00:31:46 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
@@ -284,54 +324,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 05 Dec 2026 10:33:02 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como o desaparecimento de Agatha Christie se tornou seu maior mistério",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6n4k285ez35o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 19:01:41 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 17:33:31 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O experimento que tentou criar um 'supercão' — e por que fracassou",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 18:18:08 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 15:08:29 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como você pode desenvolver alergias depois de adulto",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwm25jv1r3vdo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 16:33:12 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
       "tema": "brasil",
       "resumo": null
     },
