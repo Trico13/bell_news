@@ -1,122 +1,130 @@
 {
-  "gerado_em": "2026-12-06T18:31:25.380Z",
+  "gerado_em": "2026-12-07T02:15:09.032Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 22.7,
+    "max": 23.1,
     "min": 15.7,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "VÍDEO: Motorista bate em carro estacionado e foge em Volta Redonda",
+      "titulo": "'Os ucranianos querem acabar com a guerra', diz Zelensky sobre possível encontro com Putin organizado por Lula",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/06/video-motorista-bate-em-carro-estacionado-e-foge-em-volta-redonda.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:22:44 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Motociclista avança sinal vermelho e bate em entregador e estudante em cruzamento de Boa Vista",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/motociclista-avanca-sinal-vermelho-e-bate-em-entregador-e-estudante-em-cruzamento-de-boa-vista.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:16:42 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/os-ucranianos-querem-acabar-com-a-guerra-diz-zelensky-sobre-possivel-encontro-com-putin-organizado-por-lula.ghtml",
+      "hora": "Mon, 07 Dec 2026 02:08:35 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Homem é preso após roubar corrente de ouro de idosa de 80 anos e esconder joia na boca em Mogi",
+      "titulo": "Câmeras mostram tiroteio de 15 minutos entre Bope e PM que matou policial no Rio",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/06/homem-e-preso-apos-roubar-corrente-de-ouro-de-idosa-de-80-anos-e-esconder-joia-na-boca-em-mogi.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:13:21 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'O vento destruiu mais de 50 tendas', relata diretor da Fórmula Truck; evento foi cancelado e 5 ficaram feridos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/temporal-deixa-5-feridos-e-cancela-etapa-da-formula-truck-em-santa-cruz-do-sul.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:09:14 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cameras-mostram-tiroteio-de-15-minutos-entre-bope-e-pm-que-matou-policial-no-rio.ghtml",
+      "hora": "Mon, 07 Dec 2026 01:57:17 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Concursos e seleções em PE têm mais de 2,9 mil vagas e salários de até R$  13,5 mil; saiba como se inscrever",
+      "titulo": "Astronauta da Artemis 2 conta como foi chegar à Lua e revela perrengue com banheiro no espaço",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/06/concursos-e-selecoes-em-pe-tem-mais-de-29-mil-vagas-e-salarios-de-ate-r-135-mil-saiba-como-se-inscrever.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:08:11 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Jovem 'surfa' rio em tronco de madeira em município isolado no Acre",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/06/video-jovem-e-flagrado-navegando-rio-em-tronco-de-madeira-em-municipio-isolado-no-acre.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:06:32 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/astronauta-da-artemis-2-conta-como-foi-chegar-a-lua-e-revela-perrengue-com-banheiro-no-espaco.ghtml",
+      "hora": "Mon, 07 Dec 2026 01:20:42 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Cão é salvo por bombeiros após cair em galeria de 5 metros de profundidade em MG",
+      "titulo": "'Tem um menino aqui de sete meses, tá sem leite': o drama de migrantes na travessia aos EUA",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/06/cao-e-salvo-por-bombeiros-apos-cair-em-galeria-de-5-metros-de-profundidade-em-mg.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:06:27 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/tem-um-menino-aqui-de-sete-meses-ta-sem-leite-o-drama-de-migrantes-na-travessia-aos-eua.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:59:52 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Homem é preso com armas e munições durante operação contra crimes ambientais em Alenquer",
+      "titulo": "Uruguaio procurado pela Interpol é preso em ação da Polícia Federal em Búzios, no RJ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/06/homem-e-preso-com-armas-e-municoes-durante-operacao-contra-crimes-ambientais-em-alenquer.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:04:20 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cachorrinho que nadou desesperado em enchente estava em avenida ao lado de córrego que transbordou rapidamente; vídeo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/06/cachorrinho-que-nadou-desesperado-em-enchente-estava-em-avenida-ao-lado-de-corrego-que-transbordou-rapidamente-video.ghtml",
-      "hora": "Sun, 06 Dec 2026 18:03:21 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Redação da Fuvest 2027 propõe reflexão sobre mortalidade e narrativa inspirada em Clarice Lispector",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fuvest-2027-veja-os-temas-das-duas-propostas-de-redacao-da-2a-fase.ghtml",
-      "hora": "Sun, 06 Dec 2026 17:57:43 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "João Paulo Faria reage a rumores de saída do Garantido e faz desabafo: 'estão tentando me tirar'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/06/joao-paulo-faria-reage-a-rumores-de-saida-do-garantido-e-faz-desabafo-estao-tentando-me-tirar.ghtml",
-      "hora": "Sun, 06 Dec 2026 17:54:41 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
-      "hora": "Sun, 06 Dec 2026 17:52:48 -0000",
+      "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:59:25 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Jovem morre após carro sair da pista e bater em árvore na TO-110",
+      "titulo": "Fogo vira arma de criminosos para ocupar terras na Amazônia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/jovem-morre-apos-carro-sair-da-pista-e-bater-em-arvore-na-to-110.ghtml",
-      "hora": "Sun, 06 Dec 2026 17:52:28 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/fogo-vira-arma-de-criminosos-para-ocupar-terras-na-amazonia.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:33:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Montanhas de Avatar, ponte de vidro e tofu fedido: Fantástico explora parque na China com guia de 9 anos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/montanhas-de-avatar-ponte-de-vidro-e-tofu-fedido-fantastico-explora-parque-na-china-com-guia-de-9-anos.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:24:57 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mega-Sena: aposta de Palmas acerta cinco dezenas e leva R$ 38 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/mega-sena-aposta-de-palmas-acerta-cinco-dezenas-e-leva-r-38-mil.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:24:04 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Aeroporto Internacional de SP monta árvore de Natal gigante no meio de pista de pousos e decolagens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/aeroporto-internacional-de-sp-monta-arvore-de-natal-gigante-no-meio-de-pista-de-pousos-e-decolagens.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:20:56 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "'Instinto de mãe': mulher protege filha de 2 anos durante queda em buraco em SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/instinto-de-mae-mulher-protege-filha-de-2-anos-durante-queda-em-buraco-em-sp.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:20:21 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Motorista é preso em flagrante por embriaguez ao volante após atropelar mulher em Jarinu",
+      "titulo": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/06/motorista-e-preso-em-flagrante-por-embriaguez-ao-volante-apos-atropelar-mulher-em-jarinu.ghtml",
-      "hora": "Sun, 06 Dec 2026 17:51:53 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:15:11 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Paulo Dantas renuncia ao governo de Alagoas um mês antes do fim do mandato",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/06/governador-de-alagoas-renuncia.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:08:52 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Acidente com carreta carregada de peixes deixa dois mortos na RJ-186, em Santo Antônio de Pádua",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/06/acidente-com-carreta-carregada-de-peixes-deixa-dois-mortos-na-rj-186-em-santo-antonio-de-padua.ghtml",
+      "hora": "Mon, 07 Dec 2026 00:07:11 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Carro fica preso no fundo de carreta após batida na BA e motorista sobrevive; veículo ficou irreconhecível",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/06/acidente-com-ferido-na-bahia.ghtml",
+      "hora": "Sun, 06 Dec 2026 23:54:27 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso em eleição suplementar",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/06/jean-dos-morros-e-eleito-prefeito-de-sao-miguel-do-gostoso-em-eleicao-suplementar.ghtml",
+      "hora": "Sun, 06 Dec 2026 23:50:43 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -240,11 +248,43 @@
       "resumo": null
     },
     {
+      "titulo": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 22:07:43 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 19:48:20 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "9 momentos da cultura pop que definiram 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq5y1w51exn9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 07 Dec 2026 00:28:03 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Horrenda': a polêmica em torno da pintura mais chocante de Picasso",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck9d79j91pj8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 19:00:25 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -272,14 +312,6 @@
       "resumo": null
     },
     {
-      "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 11:00:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
@@ -288,34 +320,10 @@
       "resumo": null
     },
     {
-      "titulo": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
+      "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 12:35:25 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 17:47:07 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 22:22:56 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 19:46:10 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 06 Dec 2026 11:00:38 GMT",
       "tema": "mundo",
       "resumo": null
     },
