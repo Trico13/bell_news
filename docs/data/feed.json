@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-07T23:35:25.003Z",
+  "gerado_em": "2026-12-08T21:45:02.528Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 25.5,
+    "max": 27.8,
     "min": 18.6,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "VÍDEOS: JL2 de segunda-feira, 7 de dezembro de 2026",
+      "titulo": "Deputados do Paraná aprovam reforma administrativa que reduz de 24 para 20 o número de secretarias estaduais",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/07/videos-jl2-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:28:14 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Saiba o que abre e o que fecha em Santarém no feriado de Nossa Senhora da Conceição",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/saiba-o-que-abre-e-o-que-fecha-em-santarem-no-feriado-de-nossa-senhora-da-conceicao.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:24:08 -0000",
+      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/08/deputados-do-parana-aprovam-reforma-administrativa-que-reduz-de-24-para-20-o-numero-de-secretarias-estaduais.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:37:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Homem é preso após dar soco em menina de 1 ano em shopping de Nova York",
+      "titulo": "VÍDEO: motorista fica ferido após bater carro contra poste e veículo pegar fogo em MT",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/homem-e-preso-apos-dar-soco-em-menina-de-1-ano-em-shopping-de-nova-york.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:23:57 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/08/video-motorista-fica-ferido-apos-bater-carro-contra-poste-e-veiculo-pegar-fogo-em-mt.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:36:54 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Crânio e restos mortais são encontrados enterrados próximo a cajueiro no litoral do PI",
+      "titulo": "Santos libera trecho da orla para carros e motos e mantém restrição a ônibus e caminhões",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/cadaver-encontrado-luis-correia.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:23:42 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/santos-liberacao-trecho-orla-carros-motos.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:34:46 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Homem tem prejuízo de R$ 5 mil após assalto no bairro Portinho, em Cabo Frio",
+      "titulo": "EPTV 2 Campinas ao vivo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/07/homem-tem-prejuizo-de-r-5-mil-apos-assalto-no-bairro-portinho-em-cabo-frio.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:22:06 -0000",
+      "link": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:29:43 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Boeing da American Airlines é rebocado após falha técnica no\nAeroporto Internacional de SP, em Guarulhos",
+      "titulo": "Irmãos de 25 e 15 anos são mortos a tiros na casa da mãe em Teresina",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/boeing-da-american-airlines-e-rebocado-apos-falha-tecnica-no-aeroporto-internacional-de-sp-em-guarulhos.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:21:56 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/irmaos-mortos-tiros-casa.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:29:37 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "EPTV 2 Piracicaba ao vivo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:29:14 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Parte de prédio desaba sobre quatro carros e uma moto em estacionamento no Centro de Campos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/08/parte-de-predio-desaba-sobre-quatro-carros-e-uma-moto-em-estacionamento-no-centro-de-campos.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:28:34 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Siga o EPTV 2 Ribeirão e Franca",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:28:12 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "ÁUDIO revela falha relatada por piloto antes de avião da Azul ser rebocado em aeroporto em Navegantes",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/audio-revela-falha-relatada-por-piloto-antes-de-aviao-da-azul-ser-rebocado-em-aeroporto-em-navegantes.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:27:35 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Justiça dá 72h para CHS corrigir falhas após denúncia de paciente que está internado em maca quebrada",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/08/prazo-justica-paciente-internado-chs.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:27:22 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Mutirão de empregos oferece mais de 1,3 mil vagas em Fortaleza; veja como participar",
+      "titulo": "Prefeitura de Petrolina inpara seleção de agricultores familiares no PAA Municipal",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/07/mutirao-de-empregos-oferece-mil-vagas-em-fortaleza-veja-como-participar.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:19:50 -0000",
+      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/08/prefeitura-de-petrolina-inscreve-para-selecao-de-agricultores-familiares-no-paa-municipal.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:27:05 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: NSC Notícias de segunda-feira, 7 de dezembro de 2026",
+      "titulo": "Carros e motos zero km são liberados de vistoria do primeiro emplacamento no Ceará",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/07/videos-nsc-noticias-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:17:10 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/08/carros-e-motos-zero-km-sao-liberados-de-vistoria-do-primeiro-emplacamento-no-ceara.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:26:30 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de segunda-feira, 7 de dezembro de 2026",
+      "titulo": "Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/12/07/videos-jornal-anhanguera-2-edicao-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:15:09 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Pássaro pousa no ombro de repórter durante entrada ao vivo e tenta 'roubar' colar no litoral de SP; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/07/passaro-pousa-no-ombro-de-reporter-durante-entrada-ao-vivo-e-tenta-roubar-colar-no-litoral-de-sp-video.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:15:09 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Chuva continua na região de Piracicaba até sexta-feira após enchentes; veja previsão",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/07/chuva-continua-na-regiao-de-piracicaba-ate-sexta-feira-apos-enchentes-veja-previsao.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:14:51 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: GR2 de segunda-feira, 7 de dezembro ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:12:54 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Brasileira morre atropelada quando ia ao trabalho na Irlanda, diz prima",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/07/brasileira-morre-atropelada-quando-ia-ao-trabalho-na-irlanda-diz-prima.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:11:13 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:25:22 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Autorização da estátua da Havan em São Luís depende de avaliação técnica da prefeitura",
+      "titulo": "Foragido da Justiça é preso após pular muros de casas em Volta Redonda",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/07/autorizacao-da-estatua-da-havan-em-sao-luis-depende-de-avaliacao-tecnica-da-prefeitura.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:09:54 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Ruivinha de Marte impressiona ao mostrar antes e depois de transformação no corpo: 'achava que minha genética era ruim'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/07/ruivinha-de-marte-impressiona-ao-mostrar-antes-e-depois-de-transformacao-no-corpo-achava-que-minha-genetica-era-ruim.ghtml",
-      "hora": "Mon, 07 Dec 2026 23:08:15 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/foragido-da-justica-e-preso-apos-pular-muros-de-casas-em-volta-redonda.ghtml",
+      "hora": "Tue, 08 Dec 2026 21:18:42 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,19 +240,67 @@
       "resumo": null
     },
     {
-      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
+      "titulo": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 22:24:45 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 21:09:14 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 17:38:56 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Por que a Tesla e a SpaceX, de Elon Musk, desistiram da maior fusão da história",
+      "titulo": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 17:58:33 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 19:35:57 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O avião de combate que pode ser o último modelo ainda pilotado por humanos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm3wg2pllpzgo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 19:06:24 GMT",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Emocionante': Nasa divulga primeiras imagens do Universo captadas por novo telescópio espacial",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmd71px5zyeeo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 13:53:43 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Direita radical da Alemanha chega ao poder em um Estado pela 1ª vez desde a derrota dos nazistas na 2ª Guerra",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 14:57:07 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq1k9lx22wd7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 09:30:47 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 00:44:22 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -277,54 +317,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cm62plg3p969o?at_medium=RSS&at_campaign=rss",
       "hora": "Mon, 07 Dec 2026 16:52:37 GMT",
       "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqn708el1r0yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 14:19:56 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Exagerou na bebida das festas de fim de ano? O que comer para ajudar a combater a ressaca",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cvrlg128jd6jo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 20:37:13 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv98xkn042e4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 11:13:58 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "3 dicas para gastar menos em dezembro",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv5y1w9pxnlwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 12:04:09 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 22:07:43 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Deixei um agente de IA organizar minha vida, e ele ficou estranhamente protetor comigo",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cj04wxlp4rddo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 17:38:18 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
