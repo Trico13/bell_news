@@ -1,122 +1,130 @@
 {
-  "gerado_em": "2026-12-08T21:45:02.528Z",
+  "gerado_em": "2026-12-10T00:35:51.088Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 27.8,
-    "min": 18.6,
+    "max": 30.3,
+    "min": 18.5,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Deputados do Paraná aprovam reforma administrativa que reduz de 24 para 20 o número de secretarias estaduais",
+      "titulo": "Réveillon em Cuiabá terá shows de gospel e pagode no Parque das Águas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/08/deputados-do-parana-aprovam-reforma-administrativa-que-reduz-de-24-para-20-o-numero-de-secretarias-estaduais.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:37:27 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/reveillon-em-cuiaba-tera-shows-de-gospel-e-pagode-no-parque-das-aguas.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:32:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: motorista fica ferido após bater carro contra poste e veículo pegar fogo em MT",
+      "titulo": "Resumão diário do JN: RJ tem 3 execuções em menos de 24 horas; Copom mantém taxa básica de juros em 13,75%; Senado aprova alíquota de 10,5% para o CBS",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/08/video-motorista-fica-ferido-apos-bater-carro-contra-poste-e-veiculo-pegar-fogo-em-mt.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:36:54 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Santos libera trecho da orla para carros e motos e mantém restrição a ônibus e caminhões",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/santos-liberacao-trecho-orla-carros-motos.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:34:46 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "EPTV 2 Campinas ao vivo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:29:43 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Irmãos de 25 e 15 anos são mortos a tiros na casa da mãe em Teresina",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/08/irmaos-mortos-tiros-casa.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:29:37 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "EPTV 2 Piracicaba ao vivo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:29:14 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Parte de prédio desaba sobre quatro carros e uma moto em estacionamento no Centro de Campos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/08/parte-de-predio-desaba-sobre-quatro-carros-e-uma-moto-em-estacionamento-no-centro-de-campos.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:28:34 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Siga o EPTV 2 Ribeirão e Franca",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:28:12 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "ÁUDIO revela falha relatada por piloto antes de avião da Azul ser rebocado em aeroporto em Navegantes",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/audio-revela-falha-relatada-por-piloto-antes-de-aviao-da-azul-ser-rebocado-em-aeroporto-em-navegantes.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:27:35 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça dá 72h para CHS corrigir falhas após denúncia de paciente que está internado em maca quebrada",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/08/prazo-justica-paciente-internado-chs.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:27:22 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Prefeitura de Petrolina inpara seleção de agricultores familiares no PAA Municipal",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/08/prefeitura-de-petrolina-inscreve-para-selecao-de-agricultores-familiares-no-paa-municipal.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:27:05 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Carros e motos zero km são liberados de vistoria do primeiro emplacamento no Ceará",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/08/carros-e-motos-zero-km-sao-liberados-de-vistoria-do-primeiro-emplacamento-no-ceara.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:26:30 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/resumao-diario-do-jn-rj-tem-3-execucoes-em-menos-de-24-horas-copom-mantem-taxa-basica-de-juros-em-1375percent-senado-aprova-aliquota-de-105percent-para-o-cbs.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:30:59 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias",
+      "titulo": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:25:22 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:26:28 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Senado dos EUA rejeita pacote para evitar paralisação do governo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/09/senado-dos-eua-rejeita-pacote-para-evitar-paralisacao-do-governo.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:23:28 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Foragido da Justiça é preso após pular muros de casas em Volta Redonda",
+      "titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/foragido-da-justica-e-preso-apos-pular-muros-de-casas-em-volta-redonda.ghtml",
-      "hora": "Tue, 08 Dec 2026 21:18:42 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-camilo-santana-reduz-de-30percent-para-10percent-corte-previsto-em-emendas-parlamentares.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:21:46 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Prefeito, policial militar e bicheiro são mortos a tiros no RJ em menos de 24 horas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/prefeito-policial-militar-e-bicheiro-sao-mortos-a-tiros-no-rj-em-menos-de-24-horas.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:20:25 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Chuva provoca queda de árvores, alagamentos e deixa moradores sem energia no Sul de MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/chuva-provoca-queda-de-arvores-alagamentos-e-deixa-moradores-sem-energia-no-sul-de-mg.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:13:55 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:13:05 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Vestido da vingança de Lady Di é arrematado por R$ 33 milhões em leilão e se torna o mais caro da história",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/vestido-da-vinganca-de-lady-di-e-arrematado-por-r-33-milhoes-em-leilao-e-se-torna-o-mais-caro-da-historia.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:07:39 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: GR2 de quarta-feira, 9 de dezembro ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:04:46 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "CIA compartilha informações secretas sobre a China com gigantes de IA dos EUA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/cia-compartilha-informacoes-secretas-sobre-a-china-com-gigantes-de-ia-dos-eua.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:04:45 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Roraima tem maior perda de superfície de água do Brasil em 2026, aponta MapBiomas ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/roraima-tem-maior-perda-de-superficie-de-agua-do-brasil-em-2026-aponta-mapbiomas.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:01:12 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Amigos fazem homenagem a adolescente de 17 anos que morreu ao bater em elevado no AC; VÍDEO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/09/amigos-fazem-homenagem-a-adolescente-de-17-anos-que-morreu-ao-bater-em-elevado-no-ac-video.ghtml",
+      "hora": "Thu, 10 Dec 2026 00:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de quarta-feira, 9 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+      "hora": "Wed, 09 Dec 2026 23:55:02 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": " Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "hora": "Wed, 09 Dec 2026 23:53:34 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -240,11 +248,83 @@
       "resumo": null
     },
     {
-      "titulo": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário",
+      "titulo": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 21:09:14 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 18:19:02 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 08:37:36 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 21:43:42 GMT",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O brutal assassinato de chef chinês no metrô de Nova York",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqj9mpxnvggro?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 19:31:53 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que lésbicas puxam o recorde de casamentos do mesmo sexo? Demógrafa explica o padrão que se repete do Brasil à Europa",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c98r7853eldzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 13:31:09 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6x2912551w8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 23:16:13 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como mortes de jovens por overdose e suicídio acendem alerta de médicos sobre o uso de IA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw30g2rvyqlvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 11:21:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Quase enlouqueci': o impacto oculto do barulho feito pelos vizinhos — de festas a sons de sexo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck4gn8el3x02o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 10:10:18 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6zjr2nv7j9po?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 09 Dec 2026 14:50:38 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Sabemos que a fidelidade é 'custosa' para nossa vida sexual, diz psicanalista autor de livro com 'apologia da traição'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 08 Dec 2026 19:35:57 GMT",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -256,67 +336,11 @@
       "resumo": null
     },
     {
-      "titulo": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 19:35:57 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O avião de combate que pode ser o último modelo ainda pilotado por humanos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm3wg2pllpzgo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 19:06:24 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Emocionante': Nasa divulga primeiras imagens do Universo captadas por novo telescópio espacial",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmd71px5zyeeo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 13:53:43 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Direita radical da Alemanha chega ao poder em um Estado pela 1ª vez desde a derrota dos nazistas na 2ª Guerra",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 14:57:07 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq1k9lx22wd7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 09:30:47 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 08 Dec 2026 00:44:22 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm879wr9n88wo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 18:47:58 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Indicados ao Globo de Ouro 2027: confira a lista completa dos concorrentes",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm62plg3p969o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 16:52:37 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -340,22 +364,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 10:33:02 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 03 Dec 2026 19:34:41 GMT",
       "tema": "brasil",
       "resumo": null
     }
