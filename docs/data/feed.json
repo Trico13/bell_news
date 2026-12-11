@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-10T00:35:51.088Z",
+  "gerado_em": "2026-12-11T03:01:39.159Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 30.3,
-    "min": 18.5,
-    "chuva": 100
+    "max": 29.3,
+    "min": 20.3,
+    "chuva": 88
   },
   "noticias": [
     {
-      "titulo": "Réveillon em Cuiabá terá shows de gospel e pagode no Parque das Águas",
+      "titulo": "PEC do ajuste fiscal: Câmara dos Deputados aprova texto-base em primeiro turno: como votaram os deputados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/reveillon-em-cuiaba-tera-shows-de-gospel-e-pagode-no-parque-das-aguas.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:32:27 -0000",
+      "link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:49:05 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Resumão diário do JN: RJ tem 3 execuções em menos de 24 horas; Copom mantém taxa básica de juros em 13,75%; Senado aprova alíquota de 10,5% para o CBS",
+      "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 1° turno; Motta abre a votação do PL",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/resumao-diario-do-jn-rj-tem-3-execucoes-em-menos-de-24-horas-copom-mantem-taxa-basica-de-juros-em-1375percent-senado-aprova-aliquota-de-105percent-para-o-cbs.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:30:59 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:26:28 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Senado dos EUA rejeita pacote para evitar paralisação do governo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/09/senado-dos-eua-rejeita-pacote-para-evitar-paralisacao-do-governo.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:23:28 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-camilo-santana-reduz-de-30percent-para-10percent-corte-previsto-em-emendas-parlamentares.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:21:46 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Prefeito, policial militar e bicheiro são mortos a tiros no RJ em menos de 24 horas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/prefeito-policial-militar-e-bicheiro-sao-mortos-a-tiros-no-rj-em-menos-de-24-horas.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:20:25 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Chuva provoca queda de árvores, alagamentos e deixa moradores sem energia no Sul de MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/chuva-provoca-queda-de-arvores-alagamentos-e-deixa-moradores-sem-energia-no-sul-de-mg.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:13:55 -0000",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:37:48 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém",
+      "titulo": "Como o Brasil ficou tão dependente do potássio importado e o que Autazes pode mudar",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:13:05 -0000",
+      "link": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/10/como-o-brasil-ficou-tao-dependente-do-potassio-importado-e-o-que-autazes-pode-mudar.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:34:48 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Vestido da vingança de Lady Di é arrematado por R$ 33 milhões em leilão e se torna o mais caro da história",
+      "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/vestido-da-vinganca-de-lady-di-e-arrematado-por-r-33-milhoes-em-leilao-e-se-torna-o-mais-caro-da-historia.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:07:39 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: GR2 de quarta-feira, 9 de dezembro ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:04:46 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "CIA compartilha informações secretas sobre a China com gigantes de IA dos EUA",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/cia-compartilha-informacoes-secretas-sobre-a-china-com-gigantes-de-ia-dos-eua.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:04:45 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:28:54 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Roraima tem maior perda de superfície de água do Brasil em 2026, aponta MapBiomas ",
+      "titulo": "Veja o que fazer em Belém: Festival Psica, shows de K-pop, Nosso Tom e exposição de Michelangelo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/roraima-tem-maior-perda-de-superficie-de-agua-do-brasil-em-2026-aponta-mapbiomas.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:01:12 -0000",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/10/veja-o-que-fazer-em-belem-festival-psica-shows-de-k-pop-nosso-tom-e-exposicao-de-michelangelo.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:20:49 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Centrão articula liberação de financiamento de campanha por empresas sem limites",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
+      "hora": "Fri, 11 Dec 2026 02:12:14 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Amigos fazem homenagem a adolescente de 17 anos que morreu ao bater em elevado no AC; VÍDEO",
+      "titulo": "Contratos de R$ 118 milhões sem licitação são parcialmente liberados pelo TCE-AM, mas seguem sob investigação",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/09/amigos-fazem-homenagem-a-adolescente-de-17-anos-que-morreu-ao-bater-em-elevado-no-ac-video.ghtml",
-      "hora": "Thu, 10 Dec 2026 00:00:00 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/contratos-de-r-118-milhoes-sem-licitacao-sao-parcialmente-liberados-pelo-tce-am-mas-seguem-sob-investigacao.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:42:21 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de quarta-feira, 9 de dezembro de 2026",
+      "titulo": "Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões",
       "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-      "hora": "Wed, 09 Dec 2026 23:55:02 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:41:49 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:34:24 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/10/helicoptero-que-caiu-em-nova-york-se-desintegrou-apos-bater-em-aves-6-pessoas-morreram.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:24:13 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 10 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:14:48 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": " Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "titulo": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "hora": "Wed, 09 Dec 2026 23:53:34 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
+      "hora": "Fri, 11 Dec 2026 01:00:14 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem morre após acidente entre três carros na BR-393, em Volta Redonda",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
+      "hora": "Fri, 11 Dec 2026 00:48:42 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
+      "hora": "Fri, 11 Dec 2026 00:47:39 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,6 +240,94 @@
       "resumo": null
     },
     {
+      "titulo": "Como Israel pode mudar com novo primeiro-ministro",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 23:28:34 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que muda para você",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6e3d7nj09xvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 17:12:54 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Matemáticos em choque: IA vai levá-los à extinção?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq5y1lz8805ro?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 17:42:59 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A previsão que mostra 2027 como o ano 'mais quente' da história do planeta, segundo meteorologistas",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 16:17:21 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A menina colombiana que sobreviveu 40 dias na selva com os três irmãos mais novos: 'Nunca contei a eles que nossa mãe tinha morrido' ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c5742yk1297wo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 16:16:48 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c3dx17q1zyxlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 20:33:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 20:47:54 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Protagonista de 'Show de Truman da vida real' diz que farsa televisiva o deixou furioso e envergonhado",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck4gnyj83pv7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 20:45:54 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O Nobel 'brasileiro' que tornou possível os transplantes",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6wy0kky29r4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 14:31:48 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que Jesus pode ter nascido 'antes de Cristo'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqj3k83g8yk5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 14:44:33 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 12:09:35 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
       "titulo": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
@@ -256,74 +336,10 @@
       "resumo": null
     },
     {
-      "titulo": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
+      "titulo": "Por que o envelhecimento da população é oportunidade para o Brasil crescer",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 09 Dec 2026 08:37:36 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 21:43:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O brutal assassinato de chef chinês no metrô de Nova York",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqj9mpxnvggro?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 19:31:53 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que lésbicas puxam o recorde de casamentos do mesmo sexo? Demógrafa explica o padrão que se repete do Brasil à Europa",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c98r7853eldzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 13:31:09 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6x2912551w8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 23:16:13 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como mortes de jovens por overdose e suicídio acendem alerta de médicos sobre o uso de IA",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw30g2rvyqlvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 11:21:04 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Quase enlouqueci': o impacto oculto do barulho feito pelos vizinhos — de festas a sons de sexo",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck4gn8el3x02o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 10:10:18 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6zjr2nv7j9po?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 14:50:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Sabemos que a fidelidade é 'custosa' para nossa vida sexual, diz psicanalista autor de livro com 'apologia da traição'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6kgd17xx0v2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 19:35:57 GMT",
       "tema": "cultura",
       "resumo": null
     },
@@ -336,34 +352,10 @@
       "resumo": null
     },
     {
-      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
+      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste de Lula?",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 08 Dec 2026 00:44:22 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "O que pensa hoje o pai de jovem morta por Champinha sobre a redução da maioridade penal",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq702r7rd11eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 07 Dec 2026 11:07:41 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 06 Dec 2026 12:11:57 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 05 Dec 2026 01:49:33 GMT",
       "tema": "brasil",
       "resumo": null
     }
