@@ -1,121 +1,129 @@
 {
-  "gerado_em": "2026-12-11T03:01:39.159Z",
+  "gerado_em": "2026-12-12T03:01:32.253Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 29.3,
-    "min": 20.3,
-    "chuva": 88
+    "max": 26.5,
+    "min": 19.7,
+    "chuva": 99
   },
   "noticias": [
     {
-      "titulo": "PEC do ajuste fiscal: Câmara dos Deputados aprova texto-base em primeiro turno: como votaram os deputados",
+      "titulo": "Dia de Sorte hoje: resultado do concurso 1370 e números sorteados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:49:05 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 1° turno; Motta abre a votação do PL",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:37:48 -0000",
+      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/11/dia-de-sorte-hoje-resultado-do-concurso-1370-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:31:08 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como o Brasil ficou tão dependente do potássio importado e o que Autazes pode mudar",
+      "titulo": "+Milionária hoje: resultado do concurso 415 e números sorteados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/10/como-o-brasil-ficou-tao-dependente-do-potassio-importado-e-o-que-autazes-pode-mudar.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:34:48 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:28:54 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Veja o que fazer em Belém: Festival Psica, shows de K-pop, Nosso Tom e exposição de Michelangelo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/10/veja-o-que-fazer-em-belem-festival-psica-shows-de-k-pop-nosso-tom-e-exposicao-de-michelangelo.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:20:49 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Centrão articula liberação de financiamento de campanha por empresas sem limites",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
-      "hora": "Fri, 11 Dec 2026 02:12:14 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Contratos de R$ 118 milhões sem licitação são parcialmente liberados pelo TCE-AM, mas seguem sob investigação",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/contratos-de-r-118-milhoes-sem-licitacao-sao-parcialmente-liberados-pelo-tce-am-mas-seguem-sob-investigacao.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:42:21 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:41:49 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:34:24 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/10/helicoptero-que-caiu-em-nova-york-se-desintegrou-apos-bater-em-aves-6-pessoas-morreram.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:24:13 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 10 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:14:48 -0000",
+      "link": "https://g1.globo.com/loterias/milionaria/noticia/2026/12/11/milionaria-hoje-resultado-do-concurso-415-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:31:00 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
+      "titulo": "Super Sete hoje: resultado do concurso 933 e números sorteados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
-      "hora": "Fri, 11 Dec 2026 01:00:14 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem morre após acidente entre três carros na BR-393, em Volta Redonda",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
-      "hora": "Fri, 11 Dec 2026 00:48:42 -0000",
+      "link": "https://g1.globo.com/loterias/super-sete/noticia/2026/12/11/super-sete-hoje-resultado-do-concurso-933-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:30:54 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
+      "titulo": "Lotomania hoje: resultado do concurso 3010 e números sorteados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
-      "hora": "Fri, 11 Dec 2026 00:47:39 -0000",
+      "link": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/11/lotomania-hoje-resultado-do-concurso-3010-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:30:47 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Dupla Sena hoje: resultado do concurso 3043 e números sorteados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/dupla-sena/noticia/2026/12/11/dupla-sena-hoje-resultado-do-concurso-3043-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:30:45 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lotofácil hoje: resultado do concurso 3852 e números sorteados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/11/lotofacil-hoje-resultado-do-concurso-3852-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:30:37 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quina hoje: resultado do concurso 7184 e números sorteados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/quina/noticia/2026/12/11/quina-hoje-resultado-do-concurso-7184-e-numeros-sorteados.ghtml",
+      "hora": "Sat, 12 Dec 2026 02:30:23 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quina 7184: aposta única de MT acerta quatro números e ganha R$ 6,2 mil ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/quina-7184-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-62-mil.ghtml",
+      "hora": "Sat, 12 Dec 2026 01:03:13 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Duas pessoas morrem em batida na Rodovia Miguel Melhado, em Vinhedo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/duas-pessoas-morrem-em-batida-na-rodovia-miguel-melhado-em-vinhedo.ghtml",
+      "hora": "Sat, 12 Dec 2026 01:01:03 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Médico é indiciado por venda e aplicação de medicamentos emagrecedores sem registro",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/medico-e-indiciado-na-ba.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:59:28 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Lotofácil 3852 : oito apostas de MT acertam 14 números e ganham R$ 2,4 mil cada",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/lotofacil-3852-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-24-mil-cada.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:51:38 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Boi Garantido anuncia tema para 60ª edição do Festival de Parintins: ‘Garantido 2027 - A Cara do Brasil Ancestral’",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:45:49 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Resultados das Loterias Caixa",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:43:29 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Justiça determina mínimo de 60% dos trabalhadores em greve de ônibus em BH e prevê multa de R$ 35 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/justica-determina-minimo-de-60percent-dos-trabalhadores-em-greve-de-onibus-em-bh-e-preve-multa-de-r-35-mil.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:42:42 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Governador eleito de Roraima anuncia advogado para comandar Secretaria de Trabalho e Bem-Estar Social",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/governador-eleito-de-roraima-anuncia-advogado-para-comandar-secretaria-de-trabalho-e-bem-estar-social.ghtml",
+      "hora": "Sat, 12 Dec 2026 00:42:00 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -240,10 +248,98 @@
       "resumo": null
     },
     {
-      "titulo": "Como Israel pode mudar com novo primeiro-ministro",
+      "titulo": "Margareth Menezes quer rever cachês milionários pagos por prefeituras por shows de música: 'Deve haver uma regulação'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 23:28:34 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ckm2md2rdly6o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 19:19:50 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Ministra da Cultuta responde às críticas de artistas: 'Sou aberta ao diálogo, não ao desrespeito'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cvze7k39r9wwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 12 Dec 2026 01:52:32 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Congresso barra mais imposto para produtores rurais ricos e veta cortes em emendas parlamentares: como fica pacote fiscal de Lula",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckqx51xllq2po?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 20:14:04 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 16:36:39 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Copa do Mundo Feminina: sorteio define adversários do Brasil - veja quem são e o que esperar",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cme87kx7431go?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 18:03:12 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 18:05:40 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 20:04:23 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Duna: Parte 3': último filme da trilogia é sucesso de bilheteria 'sombrio' e 'superficial', diz crítico da BBC",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm0qjyjkzkvwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 17:40:59 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 10:04:38 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 10:53:38 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 12:09:35 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Reportagens da BBC News Brasil estão entre indicadas a prêmio internacional da BBC",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6y80dg41401o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 11 Dec 2026 11:41:00 GMT",
       "tema": "brasil",
       "resumo": null
     },
@@ -256,78 +352,6 @@
       "resumo": null
     },
     {
-      "titulo": "Matemáticos em choque: IA vai levá-los à extinção?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq5y1lz8805ro?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 17:42:59 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A previsão que mostra 2027 como o ano 'mais quente' da história do planeta, segundo meteorologistas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 16:17:21 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A menina colombiana que sobreviveu 40 dias na selva com os três irmãos mais novos: 'Nunca contei a eles que nossa mãe tinha morrido' ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c5742yk1297wo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 16:16:48 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c3dx17q1zyxlo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 20:33:04 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 20:47:54 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Protagonista de 'Show de Truman da vida real' diz que farsa televisiva o deixou furioso e envergonhado",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck4gnyj83pv7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 20:45:54 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O Nobel 'brasileiro' que tornou possível os transplantes",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6wy0kky29r4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 14:31:48 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que Jesus pode ter nascido 'antes de Cristo'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqj3k83g8yk5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 14:44:33 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 12:09:35 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
@@ -336,27 +360,11 @@
       "resumo": null
     },
     {
-      "titulo": "Por que o envelhecimento da população é oportunidade para o Brasil crescer",
+      "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 08:37:36 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 17:38:56 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste de Lula?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 08 Dec 2026 00:44:22 GMT",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 10 Dec 2026 11:37:34 GMT",
+      "tema": "mundo",
       "resumo": null
     }
   ]
