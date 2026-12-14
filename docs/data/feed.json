@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-13T01:47:47.745Z",
+  "gerado_em": "2026-12-14T01:33:05.389Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 28.2,
-    "min": 20,
-    "chuva": 98
+    "max": 30.4,
+    "min": 19.5,
+    "chuva": 90
   },
   "noticias": [
     {
-      "titulo": "Tradicional objeto da cultura nordestina movimenta economia do Ceará e faz parte da decoração de Natal de Fortaleza",
+      "titulo": "Terceirizado da PF ajudou criminosos a obter licenças para comprar fuzis no RJ, diz investigação",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tradicional-objeto-da-cultura-nordestina-movimenta-economia-do-ceara-e-faz-parte-da-decoracao-de-natal-de-fortaleza.ghtml",
-      "hora": "Sun, 13 Dec 2026 01:37:54 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/terceirizado-da-pf-ajudou-criminosos-a-obter-licencas-para-comprar-fuzis-no-rj-diz-investigacao.ghtml",
+      "hora": "Mon, 14 Dec 2026 01:19:13 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Exposição em São Paulo mistura arte e inteligência artificial",
+      "titulo": "Golpe das bolsas de luxo: casal é investigado por captar até R$ 50 milhões com promessa de lucros de 300%",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/exposicao-em-sao-paulo-mistura-arte-e-inteligencia-artificial.ghtml",
-      "hora": "Sun, 13 Dec 2026 01:25:52 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/golpe-das-bolsas-de-luxo.ghtml",
+      "hora": "Mon, 14 Dec 2026 01:05:56 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+      "titulo": "Terremoto deixa 14 mortos na China, diz agência ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
-      "hora": "Sun, 13 Dec 2026 01:19:27 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+      "hora": "Mon, 14 Dec 2026 01:00:59 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Acidente mata homem e parte carro ao meio em Goiás; fotos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/transito/noticia/2026/12/13/acidente-mata-homem-e-parte-carro-ao-meio-em-goias-fotos.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:57:26 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Holambra é premiada pela ONU como uma das melhores vilas turísticas do mundo",
+      "titulo": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/holambra-e-premiada-pela-onu-como-uma-das-melhores-vilas-turisticas-do-mundo.ghtml",
-      "hora": "Sun, 13 Dec 2026 01:13:50 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:43:18 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Problemas estruturais em ponte no Tocantins dificultam escoamento da soja e causam prejuízos",
+      "titulo": "Tati Machado e marido falam sobre chegada de Rafael após perda do primeiro filho: 'O sonho acontecendo'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/problemas-estruturais-em-ponte-no-tocantins-dificultam-escoamento-da-soja-e-causam-prejuizos.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:59:32 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "União Europeia adia decisão sobre retomada das importações de frango e mel do Brasil; impasse preocupa produtores",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/uniao-europeia-adia-decisao-sobre-retomada-das-importacoes-de-frango-e-mel-do-brasil-impasse-preocupa-produtores.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:49:49 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:37:51 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: NE2 de sábado, 12 de dezembro de 2025",
+      "titulo": "\nEnfraquecido, Trump abre cúpula do G20 em busca de holofotes\n",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-12-de-dezembro-de-2025.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:43:06 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:36:30 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Enxurrada arrasta carro e família \nfica presa em correnteza no meio da BR-163; veja vídeo ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/enxurrada-arrasta-carro-e-familia-fica-presa-em-correnteza-na-br-163-veja-video.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:30:33 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Vídeo inédito flagra fio elétrico se romper e atingir mulher com descarga de quase 14 mil volts; ela sobreviveu",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/video-fio-eletrico-mulher-descarga-14-mil-volts.ghtml",
+      "hora": "Mon, 14 Dec 2026 00:06:36 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:55:57 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Imagens inéditas mostram os últimos momentos do bicheiro Vinícius Drumond antes de ser executado no Rio",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/imagens-ineditas-mostram-os-ultimos-momentos-do-bicheiro-vinicius-drumond-antes-de-ser-executado-no-rio.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:45:32 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Isso é Fantástico — Tati Machado e a emoção de ser mãe, um ano e meio depois de perder o Rael",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/13/isso-e-fantastico-tati-machado-e-a-emocao-de-ser-mae-um-ano-e-meio-depois-de-perder-o-rael.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:42:13 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Motociclista perde o controle da direção e atropela sete pessoas da mesma família na Orla de Aracaju",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/acidente-orla-aracaju.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:40:50 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Brasil tem mais de 20 milhões de superendividados",
+      "titulo": "Três homens são presos após invadirem mosteiro e renderem 20 monges por 2 horas na Gávea",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/brasil-tem-mais-de-20-milhoes-de-superendividados.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:38:24 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:25:17 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Acidente entre caminhão e quatro carros mata motorista em rodovia de Caldas Novas",
+      "titulo": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/12/acidente-entre-caminhao-e-quatro-carros-mata-motorista-em-rodovia-de-caldas-novas.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:26:19 -0000",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
+      "hora": "Sun, 13 Dec 2026 23:16:28 -0000",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mudanças climáticas e guerra na Ucrânia levam governos de países europeus a preparar população para situações de emergência",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/mudancas-climaticas-e-guerra-na-ucrania-levam-governos-de-paises-europeus-a-preparar-populacao-para-situacoes-de-emergencia.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:25:58 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cavalgadas do Bem mobilizam 150 grupos em 94 cidades gaúchas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:21:27 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:12:29 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Marinha vai investigar se houve falha na comunicação para o início das buscas por vítimas de naufrágio no RS",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
-      "hora": "Sun, 13 Dec 2026 00:01:48 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Turistas permanecem mais de 5 noites em Cabedelo e João Pessoa, aponta pesquisa",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/turistas-permanecem-mais-de-5-noites-em-cabedelo-e-joao-pessoa-aponta-pesquisa.ghtml",
-      "hora": "Sat, 12 Dec 2026 23:41:42 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mandados de prisão e de busca e apreensão são cumpridos na BA e em MG durante operação contra tráfico e lavagem de dinheiro",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/terceira-fase-operacao-midas.ghtml",
-      "hora": "Sat, 12 Dec 2026 23:41:37 -0000",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -248,43 +248,43 @@
       "resumo": null
     },
     {
-      "titulo": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
+      "titulo": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 12 Dec 2026 18:37:42 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 13 Dec 2026 18:58:04 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Quantos anos é preciso trabalhar para comprar uma casa no Brasil e em outros países? Compare na calculadora da BBC",
+      "titulo": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwdd15pl5np0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 12 Dec 2026 21:27:27 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Explosão de grandes proporções em fábrica deixa pelo menos 11 mortos e mais de 1,7 mil feridos na Sérvia",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 12 Dec 2026 21:55:25 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "\"Tentei reduzir 10 anos da minha 'idade biológica' em 10 semanas\" ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwm2mgr3mny0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 12 Dec 2026 21:20:21 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cxp80rydl174o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 13 Dec 2026 09:54:44 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O ladrão responsável pelo roubo de arte mais famoso da história da Europa: 'A divina Mona Lisa apareceu'",
+      "titulo": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmd91p74nllyo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 13 Dec 2026 00:38:39 GMT",
-      "tema": "cultura",
+      "link": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 13 Dec 2026 22:22:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que uma xícara de chá mal servida transformou a estatística e abriu caminho para a ciência de dados",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 00:11:23 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 13 Dec 2026 22:57:36 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
