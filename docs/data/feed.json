@@ -1,130 +1,106 @@
 {
-  "gerado_em": "2026-12-14T01:33:05.389Z",
+  "gerado_em": "2026-12-15T07:19:58.338Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 30.4,
-    "min": 19.5,
-    "chuva": 90
+    "max": 32.6,
+    "min": 23.1,
+    "chuva": 91
   },
   "noticias": [
     {
-      "titulo": "Terceirizado da PF ajudou criminosos a obter licenças para comprar fuzis no RJ, diz investigação",
+      "titulo": "Árvore de crochê gigante e vila feita de garrafas PET dão vida ao Natal em cidade no interior de MG",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/terceirizado-da-pf-ajudou-criminosos-a-obter-licencas-para-comprar-fuzis-no-rj-diz-investigacao.ghtml",
-      "hora": "Mon, 14 Dec 2026 01:19:13 -0000",
+      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/15/arvore-de-croche-gigante-e-vila-feita-de-garrafas-pet-dao-vida-ao-natal-em-cidade-no-interior-de-mg.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:01 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Golpe das bolsas de luxo: casal é investigado por captar até R$ 50 milhões com promessa de lucros de 300%",
+      "titulo": "Do veneno ao antídoto: veja como é feito o primeiro soro do mundo contra veneno de abelhas africanizadas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/golpe-das-bolsas-de-luxo.ghtml",
-      "hora": "Mon, 14 Dec 2026 01:05:56 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/do-veneno-ao-antidoto-veja-como-e-feito-o-primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Terremoto deixa 14 mortos na China, diz agência ",
+      "titulo": "São Sebastião espera mais de 500 mil turistas no réveillon, com shows e fogos em 13 praias; veja programação",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
-      "hora": "Mon, 14 Dec 2026 01:00:59 -0000",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/sao-sebastiao-espera-mais-de-500-mil-turistas-no-reveillon-com-shows-e-fogos-em-13-praias-veja-programacao.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a Interpol usa tecnologia para combater crimes e solucionar casos de desaparecimento",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/como-a-interpol-usa-tecnologia-para-combater-crimes-e-solucionar-casos-de-desaparecimento.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mulher esfaqueia marido nas costas e alega legítima defesa ao ser presa em MG",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/mulher-esfaqueia-marido-nas-costas-e-alega-legitima-defesa-ao-ser-presa-em-mg.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Acidente mata homem e parte carro ao meio em Goiás; fotos",
+      "titulo": "Pescador decide abandonar o mar após sobreviver a naufrágio no RS: 'Não quero mais'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/transito/noticia/2026/12/13/acidente-mata-homem-e-parte-carro-ao-meio-em-goias-fotos.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:57:26 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:43:18 -0000",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/pescador-decide-abandonar-o-mar-apos-sobreviver-a-naufragio-no-rs.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Tati Machado e marido falam sobre chegada de Rafael após perda do primeiro filho: 'O sonho acontecendo'",
+      "titulo": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:37:51 -0000",
-      "tema": "sp",
+      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/15/de-sting-a-avatar-relembre-como-o-cacique-raoni-marcou-a-cultura-pop.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "entretenimento",
       "resumo": null
     },
     {
-      "titulo": "\nEnfraquecido, Trump abre cúpula do G20 em busca de holofotes\n",
+      "titulo": "Como a capacidade cognitiva vem melhorando ao longo das gerações",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:36:30 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Enxurrada arrasta carro e família \nfica presa em correnteza no meio da BR-163; veja vídeo ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/enxurrada-arrasta-carro-e-familia-fica-presa-em-correnteza-na-br-163-veja-video.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:30:33 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Vídeo inédito flagra fio elétrico se romper e atingir mulher com descarga de quase 14 mil volts; ela sobreviveu",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/video-fio-eletrico-mulher-descarga-14-mil-volts.ghtml",
-      "hora": "Mon, 14 Dec 2026 00:06:36 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:55:57 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Imagens inéditas mostram os últimos momentos do bicheiro Vinícius Drumond antes de ser executado no Rio",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/imagens-ineditas-mostram-os-ultimos-momentos-do-bicheiro-vinicius-drumond-antes-de-ser-executado-no-rio.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:45:32 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Isso é Fantástico — Tati Machado e a emoção de ser mãe, um ano e meio depois de perder o Rael",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/13/isso-e-fantastico-tati-machado-e-a-emocao-de-ser-mae-um-ano-e-meio-depois-de-perder-o-rael.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:42:13 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Motociclista perde o controle da direção e atropela sete pessoas da mesma família na Orla de Aracaju",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/acidente-orla-aracaju.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:40:50 -0000",
+      "link": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/15/como-a-capacidade-cognitiva-vem-melhorando-ao-longo-das-geracoes.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Três homens são presos após invadirem mosteiro e renderem 20 monges por 2 horas na Gávea",
+      "titulo": "'Viajei e voltei grávida': Mônica Martelli relata surpresa ao descobrir gravidez natural aos 40 anos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:25:17 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/viajei-e-voltei-gravida-monica-martelli-relata-surpresa-ao-descobrir-gravidez-natural-aos-40-anos.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
+      "titulo": "Quem é o 'Doutor Cria', pesquisador da periferia que viralizou de óculos Juliet e atraiu 14 mil pessoas para defesa de tese",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
-      "hora": "Sun, 13 Dec 2026 23:16:28 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/quem-e-o-doutor-cria-pesquisador-da-periferia-que-viralizou-de-oculos-juliet-e-atraiu-14-mil-pessoas-para-defesa-de-tese.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Menina de 3 anos achada sozinha perto de rodovia no interior de SP: o que se sabe e o que falta esclarecer",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/menina-de-3-anos-achada-sozinha-perto-de-rodovia-no-interior-de-sp-o-que-se-sabe-e-o-que-falta-esclarecer.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Calor extremo no Piauí: conheça Oeiras, cidade que teve mais de 60 dias com temperaturas acima de 40°C em 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-piaui-oeiras.ghtml",
+      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -248,34 +224,74 @@
       "resumo": null
     },
     {
-      "titulo": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
+      "titulo": "Como cacique Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 13 Dec 2026 18:58:04 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 18:44:53 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
+      "titulo": "Lula decreta luto oficial de 3 dias por morte do 'amigo' cacique Raoni: as reações no Brasil e no mundo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cxp80rydl174o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 13 Dec 2026 09:54:44 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 20:19:18 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Raoni Metuktire: uma vida em defesa da floresta",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/c804w6095rn5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 21:53:38 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+      "titulo": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 13 Dec 2026 22:22:04 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/ck1wrx2ngyqno?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 16:08:26 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq8j4dnwgwgro?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 19:38:43 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Por que uma xícara de chá mal servida transformou a estatística e abriu caminho para a ciência de dados",
+      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga falhas e mistérios da tragédia 10 anos depois",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmz6qgxxe2ngo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 00:11:23 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 16:16:12 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 09:35:27 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Como células de outros seres humanos vivem dentro de você — e moldam a sua saúde",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6742kwl7gwpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 19:45:12 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Estou apagando aos poucos as 250 tatuagens feitas durante relacionamento abusivo com meu ex'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c68x02nnn0j0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 13:36:23 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -288,27 +304,11 @@
       "resumo": null
     },
     {
-      "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
+      "titulo": "Qual era a real aparência de Jesus, segundo historiadores",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 18:05:40 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 13:55:07 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 20:04:23 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Duna: Parte 3': último filme da trilogia é sucesso de bilheteria 'sombrio' e 'superficial', diz crítico da BBC",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjyjkzkvwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 17:40:59 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -341,30 +341,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c6y80dg41401o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 11 Dec 2026 11:41:00 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que muda para você",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6e3d7nj09xvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 17:12:54 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 09 Dec 2026 18:19:02 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 11:37:34 GMT",
-      "tema": "mundo",
       "resumo": null
     }
   ]
