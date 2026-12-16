@@ -1,130 +1,114 @@
 {
-  "gerado_em": "2026-12-16T04:38:54.410Z",
+  "gerado_em": "2026-12-16T19:46:24.544Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 27.4,
-    "min": 20.6,
+    "max": 28.8,
+    "min": 20.2,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Previsão do tempo hoje para Ibititá (BA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+      "titulo": "Justiça condena empresa a recuperar área degradada por obra irregular de porto em Santarém",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibitita-ba-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:29 -0000",
+      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/16/justica-condena-empresa-a-recuperar-area-degradada-por-obra-irregular-de-porto-em-santarem.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:39:14 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Ipirá (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "titulo": "Homem é condenado por tentar matar ex-mulher grávida em novo julgamento em RO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipira-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:27 -0000",
+      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/16/homem-e-condenado-por-tentar-matar-ex-mulher-gravida-em-novo-julgamento-em-ro.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:38:54 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O que é a substância tóxica lançada em rio após acidente e que ameaça a Bacia do Rio Doce",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/16/o-que-e-a-substancia-toxica-lancada-em-rio-apos-acidente-e-que-ameaca-a-bacia-do-rio-doce.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:33:49 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Bahia concentra um terço das autorizações para pesquisa de terras raras no Brasil; veja cidades em destaque",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bahia-pesquisa-terras-raras.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:33:12 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/16/a-historia-do-casal-que-encontrou-seu-bebe-no-metro-e-inspirou-curta-que-pode-representar-o-brasil-no-oscar-2027.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:32:27 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "SP acumula em 72 horas chuva prevista para 20 dias e tem ao menos três alertas da Defesa Civil no mesmo dia; ruas ficam alagadas e córregos transbordam",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sp-acumula-em-72-horas-chuva-prevista-para-20-dias-e-tem-ao-menos-tres-alertas-da-defesa-civil-no-mesmo-dia-ruas-ficam-alagadas-e-corregos-transbordam.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:32:05 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "'Minha fé aumenta', chef Lorena Dayse compartilha relatos de mães após filha ser intubada com leucemia aguda",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/fe-chef-lorena-dayse-filha-leucemia-aguda.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:31:07 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Inhambupe (BA): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+      "titulo": "Vereadoras de Buenos Aires trocam agressões verbais e 'microfonadas' durante sessão na Câmara; VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-inhambupe-ba-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:25 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/16/vereadoras-de-buenos-aires-trocam-agressoes-verbais-e-microfonadas-durante-sessao-na-camara-video.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:30:24 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Iaçu (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "titulo": "Empresas anunciam saída de show com Shakira em Balneário Camboriú a duas semanas do Réveillon; entenda impasse",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-iacu-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:25 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/empresas-anunciam-saida-show-shakira-em-balneario-camboriu.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:27:50 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Ibiassucê (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "titulo": "Shows musicais, festival em homenagem a J. Borges e Confra da Sucata: confira agenda cultural do g1",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibiassuce-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:24 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/16/shows-musicais-festival-em-homenagem-a-j-borges-e-confra-da-sucata-confira-agenda-cultural-do-g1.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:27:20 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Ibicuí (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "titulo": "Câmara de Macapá aprova denúncia e cria comissão para investigar o vice-prefeito afastado Mário Neto",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicui-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:23 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/camara-de-macapa-aprova-denuncia-e-cria-comissao-para-investigar-vice-prefeito-afastado-mario-neto.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:27:00 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Ipiaú (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "titulo": "Associação busca vender 45 mil panetones para concluir obra de sede em Votorantim",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipiau-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:21 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/associacao-busca-vender-45-mil-panetones-para-concluir-obra-de-sede-em-votorantim.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:26:59 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Previsão do tempo hoje para Glória (BA): Sol com algumas nuvens ao longo do dia; noite de céu limpo",
+      "titulo": "Criança fica com o dedo preso em ralo durante o banho em MG",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-gloria-ba-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:20 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Ibirataia (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibirataia-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:19 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Ibicaraí (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicarai-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:11 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Encruzilhada (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-encruzilhada-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:08 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Ibirapitanga (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibirapitanga-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:06 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Ibicoara (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicoara-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:05 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Heliópolis (BA): Sol com algumas nuvens; não chove",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-heliopolis-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:05 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Previsão do tempo hoje para Gongogi (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-gongogi-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "hora": "Wed, 16 Dec 2026 04:34:04 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/crianca-fica-com-o-dedo-preso-em-ralo-durante-o-banho-em-mg.ghtml",
+      "hora": "Wed, 16 Dec 2026 19:24:44 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,11 +232,83 @@
       "resumo": null
     },
     {
-      "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
+      "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 17:03:04 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 19:10:41 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 19:44:40 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 18:29:14 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Fim da escala 6x1: o que muda com a maior transformação da jornada em 40 anos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 08:43:09 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A violenta abordagem de trânsito a idosa que levou à renúncia de toda a polícia em cidade dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm62pyxynkpeo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 14:31:55 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmde18pj724jo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 09:25:54 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Como o homem acusado de me estuprar pode afirmar que consenti com o sexo se eu tinha 14 anos?'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 17:41:16 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula 'antagonista' adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 11:56:27 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 11:18:01 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 22:02:42 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -272,62 +328,6 @@
       "resumo": null
     },
     {
-      "titulo": "'Algo provavelmente irá acontecer' em Cuba: alerta de Trump pode indicar uma invasão americana?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 17:32:48 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos, como diz fundador da Anthropic?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 22:02:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6n0l97949ljo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 09:25:36 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Sargento afastada da Marinha por ser trans é reintegrada após 14 anos: 'Ser militar me salvou, mas paguei um preço alto demais'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwdr174g53gro?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 18:08:28 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Com Brasil de fora, Oscar divulga pré-indicados em 12 categorias; veja lista ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwjd7m215rvxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 20:08:50 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/crgj392y16zpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 12:03:35 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Preciso me mudar para um lugar mais barato': os professores afetados pelos cortes de Milei",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckedq47n3998o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 17:47:26 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6wy9wjxdew7o?at_medium=RSS&at_campaign=rss",
@@ -344,27 +344,11 @@
       "resumo": null
     },
     {
-      "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 09:35:27 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga mistérios da tragédia",
+      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga tragédia",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
       "hora": "Mon, 14 Dec 2026 16:16:12 GMT",
       "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 10:04:38 GMT",
-      "tema": "brasil",
       "resumo": null
     }
   ]
