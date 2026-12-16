@@ -1,106 +1,130 @@
 {
-  "gerado_em": "2026-12-15T07:19:58.338Z",
+  "gerado_em": "2026-12-16T04:38:54.410Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 32.6,
-    "min": 23.1,
-    "chuva": 91
+    "max": 27.4,
+    "min": 20.6,
+    "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Árvore de crochê gigante e vila feita de garrafas PET dão vida ao Natal em cidade no interior de MG",
+      "titulo": "Previsão do tempo hoje para Ibititá (BA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/15/arvore-de-croche-gigante-e-vila-feita-de-garrafas-pet-dao-vida-ao-natal-em-cidade-no-interior-de-mg.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:01 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Do veneno ao antídoto: veja como é feito o primeiro soro do mundo contra veneno de abelhas africanizadas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/do-veneno-ao-antidoto-veja-como-e-feito-o-primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "São Sebastião espera mais de 500 mil turistas no réveillon, com shows e fogos em 13 praias; veja programação",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/sao-sebastiao-espera-mais-de-500-mil-turistas-no-reveillon-com-shows-e-fogos-em-13-praias-veja-programacao.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a Interpol usa tecnologia para combater crimes e solucionar casos de desaparecimento",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/como-a-interpol-usa-tecnologia-para-combater-crimes-e-solucionar-casos-de-desaparecimento.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mulher esfaqueia marido nas costas e alega legítima defesa ao ser presa em MG",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/mulher-esfaqueia-marido-nas-costas-e-alega-legitima-defesa-ao-ser-presa-em-mg.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Pescador decide abandonar o mar após sobreviver a naufrágio no RS: 'Não quero mais'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/pescador-decide-abandonar-o-mar-apos-sobreviver-a-naufragio-no-rs.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibitita-ba-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:29 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
+      "titulo": "Previsão do tempo hoje para Ipirá (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/15/de-sting-a-avatar-relembre-como-o-cacique-raoni-marcou-a-cultura-pop.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "entretenimento",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipira-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:27 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Como a capacidade cognitiva vem melhorando ao longo das gerações",
+      "titulo": "Previsão do tempo hoje para Inhambupe (BA): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/15/como-a-capacidade-cognitiva-vem-melhorando-ao-longo-das-geracoes.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-inhambupe-ba-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:25 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "'Viajei e voltei grávida': Mônica Martelli relata surpresa ao descobrir gravidez natural aos 40 anos",
+      "titulo": "Previsão do tempo hoje para Iaçu (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/viajei-e-voltei-gravida-monica-martelli-relata-surpresa-ao-descobrir-gravidez-natural-aos-40-anos.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-iacu-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:25 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Quem é o 'Doutor Cria', pesquisador da periferia que viralizou de óculos Juliet e atraiu 14 mil pessoas para defesa de tese",
+      "titulo": "Previsão do tempo hoje para Ibiassucê (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/15/quem-e-o-doutor-cria-pesquisador-da-periferia-que-viralizou-de-oculos-juliet-e-atraiu-14-mil-pessoas-para-defesa-de-tese.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibiassuce-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:24 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Menina de 3 anos achada sozinha perto de rodovia no interior de SP: o que se sabe e o que falta esclarecer",
+      "titulo": "Previsão do tempo hoje para Ibicuí (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/menina-de-3-anos-achada-sozinha-perto-de-rodovia-no-interior-de-sp-o-que-se-sabe-e-o-que-falta-esclarecer.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicui-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:23 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Calor extremo no Piauí: conheça Oeiras, cidade que teve mais de 60 dias com temperaturas acima de 40°C em 2026",
+      "titulo": "Previsão do tempo hoje para Ipiaú (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-piaui-oeiras.ghtml",
-      "hora": "Tue, 15 Dec 2026 07:00:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipiau-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:21 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Glória (BA): Sol com algumas nuvens ao longo do dia; noite de céu limpo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-gloria-ba-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:20 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Ibirataia (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibirataia-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:19 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Ibicaraí (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicarai-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:11 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Encruzilhada (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-encruzilhada-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:08 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Ibirapitanga (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibirapitanga-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:06 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Ibicoara (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ibicoara-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:05 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Heliópolis (BA): Sol com algumas nuvens; não chove",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-heliopolis-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:05 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Previsão do tempo hoje para Gongogi (BA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-gongogi-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "hora": "Wed, 16 Dec 2026 04:34:04 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -224,51 +248,99 @@
       "resumo": null
     },
     {
+      "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 17:03:04 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 02:43:14 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 03:43:03 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Algo provavelmente irá acontecer' em Cuba: alerta de Trump pode indicar uma invasão americana?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 17:32:48 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos, como diz fundador da Anthropic?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 22:02:42 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6n0l97949ljo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 09:25:36 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Sargento afastada da Marinha por ser trans é reintegrada após 14 anos: 'Ser militar me salvou, mas paguei um preço alto demais'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwdr174g53gro?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 18:08:28 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Com Brasil de fora, Oscar divulga pré-indicados em 12 categorias; veja lista ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwjd7m215rvxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 20:08:50 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/crgj392y16zpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 12:03:35 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Preciso me mudar para um lugar mais barato': os professores afetados pelos cortes de Milei",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckedq47n3998o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 17:47:26 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6wy9wjxdew7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 15 Dec 2026 16:49:28 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Como cacique Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
       "hora": "Mon, 14 Dec 2026 18:44:53 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula decreta luto oficial de 3 dias por morte do 'amigo' cacique Raoni: as reações no Brasil e no mundo",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 20:19:18 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Raoni Metuktire: uma vida em defesa da floresta",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/c804w6095rn5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 21:53:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck1wrx2ngyqno?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 16:08:26 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq8j4dnwgwgro?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 19:38:43 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga falhas e mistérios da tragédia 10 anos depois",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 16:16:12 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -280,35 +352,11 @@
       "resumo": null
     },
     {
-      "titulo": "Como células de outros seres humanos vivem dentro de você — e moldam a sua saúde",
+      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga mistérios da tragédia",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6742kwl7gwpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 19:45:12 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "'Estou apagando aos poucos as 250 tatuagens feitas durante relacionamento abusivo com meu ex'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c68x02nnn0j0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 13:36:23 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 13 Dec 2026 22:57:36 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Qual era a real aparência de Jesus, segundo historiadores",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 13:55:07 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 14 Dec 2026 16:16:12 GMT",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -316,30 +364,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 11 Dec 2026 10:04:38 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 10:53:38 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 10 Dec 2026 12:09:35 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Reportagens da BBC News Brasil estão entre indicadas a prêmio internacional da BBC",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6y80dg41401o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 11 Dec 2026 11:41:00 GMT",
       "tema": "brasil",
       "resumo": null
     }
