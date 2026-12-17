@@ -1,129 +1,129 @@
 {
-  "gerado_em": "2026-12-17T01:42:12.795Z",
+  "gerado_em": "2026-12-17T16:17:09.172Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 26.6,
-    "min": 20.3,
+    "max": 25.2,
+    "min": 19.3,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Fuzil e mais 7 armas, além de 1,6 mil projéteis, são apreendidos em casa de CAC após medida protetiva em SC",
+      "titulo": "Drone usado em pesquisa de primatas flagra pumas no nordeste da Argentina",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/fuzil-armas-projeteis-apreendidos-casa-cac-medida-protetiva-joinville.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:28:29 -0000",
+      "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/17/drone-usado-em-pesquisa-de-primatas-flagra-pumas-no-nordeste-da-argentina.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:09:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Senado aprova projeto de lei que cria regras econômicas para aumentar a concorrência do mercado digital",
+      "titulo": "TSE: Mendonça pede vista e suspende julgamento da candidatura de Deltan Dallagnol ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/senado-aprova-projeto-de-lei-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:28:27 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:08:48 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem é a empresária no Triângulo Mineiro anunciada por Cleitinho como secretária de Agricultura",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/17/quem-e-a-empresaria-no-triangulo-mineiro-anunciada-por-cleitinho-como-secretaria-de-agricultura.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:07:23 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Resumão diário do JN: temporal provoca caos em SP, deixa carros submersos e causa mais de mil quilômetros de congestionamento; Senado aprova projeto que cria regras econômicas para aumentar a concorrência do mercado digital",
+      "titulo": "Água com 'cor de terra' e dias seguidos sem abastecimento: falhas levam Caerd à Justiça em RO ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/resumao-diario-do-jn-temporal-provoca-caos-em-sp-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento-senado-aprova-projeto-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:20:56 -0000",
+      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/17/falhas-levam-caerd-a-justica-em-ro.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:06:40 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Assista ao Gazeta Meio Dia ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:06:01 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: RJ1 de quinta, 17 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-quinta-17-de-dezembro-de-2026.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:05:01 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição de quinta-feira, 17 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/edicao/2026/12/17/videos-jornal-anhanguera-1-edicao-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:04:55 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Assista ao Gazeta Meio Dia - edição regional",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:04:24 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Otimização de leitos ociosos, regulação do SUS, telemedicina: veja as prioridades do novo secretário de Saúde de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/17/otimizacao-de-leitos-ociosos-regulacao-do-sus-telemedicina-veja-as-prioridades-do-novo-secretario-de-saude-de-sp.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:03:41 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Assembleia aprova orçamento de R$ 21,3 bilhões para o Tocantins em 2027",
+      "titulo": "Vinhos brancos ricos e tintos intensos: o que esperar da safra 2026 na Borgonha",
       "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/assembleia-aprova-orcamento-de-r-213-bilhoes-para-o-tocantins-em-2027.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:17:45 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mulheres dedicam quase o dobro do tempo dos homens às tarefas domésticas, aponta IBGE",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/mulheres-dedicam-quase-o-dobro-do-tempo-dos-homens-as-tarefas-domesticas-aponta-ibge.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:11:15 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Projeto mapeia 100 hectares em Coari para implantação de sistemas agroflorestais no Amazonas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/16/projeto-mapeia-100-hectares-em-coari-para-implantacao-de-sistemas-agroflorestais-no-amazonas.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:07:58 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Lei das big techs: Portabilidade permite levar dados entre redes",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/lei-das-big-techs-torna-possivel-trocar-de-plataforma-levando-as-informacoes-acumuladas.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:02:07 -0000",
+      "link": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/17/vinhos-brancos-ricos-e-tintos-intensos-o-que-esperar-da-safra-2026-na-borgonha.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:03:04 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Lotáfacil 3856: cinco apostas de MT acertam 14 números e ganham até R$ 2,8 mil",
+      "titulo": "Rio registra mais de 2 milhões de multas por invasão de pistas do BRT em 5 anos, diz prefeitura",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/lotafacil-3856-cinco-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-28-mil.ghtml",
-      "hora": "Thu, 17 Dec 2026 01:00:58 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Alesp aprova orçamento de R$ 411,2 bilhões para SP em 2027, aumento de 7,5% em relação a 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/alesp-aprova-orcamento-de-r-4112-bilhoes-para-sp-em-2027-aumento-de-75percent-em-relacao-a-2026.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:58:31 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Tribunal de Justiça da Bahia promove seis juízes ao cargo de desembargador; saiba quem são",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/tribunal-de-justica-da-bahia-promove-seis-magistrados-ao-cargo-de-desembargador.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:56:53 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/rio-registra-mais-de-2-milhoes-de-multas-por-invasao-de-pistas-do-brt-em-5-anos.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:01:53 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
+      "titulo": "Assista aos telejornais da TV Subaé",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:51:13 -0000",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:01:26 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Começa a valer, em todo o país, a nova escala de trabalho 5x2",
+      "titulo": "Paraibano é o primeiro aprovado no ITA por cotas indígenas: 'A educação abre muitas portas'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/comeca-a-valer-em-todo-o-pais-a-nova-escala-de-trabalho-5x2.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:49:58 -0000",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/17/paraibano-e-o-primeiro-aprovado-no-ita-por-cotas-indigenas-a-educacao-abre-muitas-portas.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:01:18 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
+      "titulo": "Assista aos telejornais da TV Bahia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/ao-vivo/chuva-em-sao-paulo-na-quarta-feira-16-de-dezembro.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:47:46 -0000",
+      "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:00:49 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "+Milionária hoje: resultado do concurso 416 e números sorteados",
+      "titulo": "Filha da chef Lorena Dayse: veja como e onde doar sangue para a adolescente internada com leucemia aguda",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/milionaria/noticia/2026/12/16/milionaria-hoje-resultado-do-concurso-416-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:46:25 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dia de Sorte hoje: resultado do concurso 1374 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/16/dia-de-sorte-hoje-resultado-do-concurso-1374-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 17 Dec 2026 00:46:15 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/filha-chef-lorena-dayse-como-e-onde-doar-sangue.ghtml",
+      "hora": "Thu, 17 Dec 2026 16:00:48 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -248,6 +248,54 @@
       "resumo": null
     },
     {
+      "titulo": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 10:15:27 GMT",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 08:50:33 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 11:14:36 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas' ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm8688jngdwzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 11:57:01 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 20:27:36 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A filha de Kim Jong-un será a próxima líder da Coreia do Norte?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 10:18:21 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
@@ -256,15 +304,7 @@
       "resumo": null
     },
     {
-      "titulo": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 20:27:36 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
+      "titulo": "O casal que achou bebê no metrô e inspirou curta que pode representar Brasil no Oscar",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 18:29:14 GMT",
@@ -272,7 +312,7 @@
       "resumo": null
     },
     {
-      "titulo": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' da Marvel entrega aos fãs o que eles querem, diz crítica da BBC",
+      "titulo": "'Vingadores: Doutor Destino' é 'preguiçoso' mas faz o que fãs querem, diz crítica da BBC",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 20:57:45 GMT",
@@ -280,10 +320,10 @@
       "resumo": null
     },
     {
-      "titulo": "A violenta abordagem de trânsito a idosa que levou à renúncia de toda a polícia em cidade dos EUA",
+      "titulo": "'Como o acusado de me estuprar diz que consenti se eu tinha 14 anos?'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm62pyxynkpeo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 14:31:55 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 17:41:16 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -296,34 +336,10 @@
       "resumo": null
     },
     {
-      "titulo": "'Como o homem acusado de me estuprar pode afirmar que consenti com o sexo se eu tinha 14 anos?'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 17:41:16 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula 'antagonista' adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 11:56:27 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 11:18:01 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "De onde surgiu teoria de que Lula foi substituído por um clone",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/c32l551nkg40o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 21:49:46 GMT",
       "tema": "brasil",
       "resumo": null
     },
@@ -349,22 +365,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 03:43:03 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6wy9wjxdew7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 16:49:28 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como cacique Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 18:44:53 GMT",
-      "tema": "mundo",
       "resumo": null
     }
   ]
