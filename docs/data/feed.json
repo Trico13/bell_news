@@ -1,113 +1,129 @@
 {
-  "gerado_em": "2026-12-16T19:46:24.544Z",
+  "gerado_em": "2026-12-17T01:42:12.795Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 28.8,
-    "min": 20.2,
+    "max": 26.6,
+    "min": 20.3,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Justiça condena empresa a recuperar área degradada por obra irregular de porto em Santarém",
+      "titulo": "Fuzil e mais 7 armas, além de 1,6 mil projéteis, são apreendidos em casa de CAC após medida protetiva em SC",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/16/justica-condena-empresa-a-recuperar-area-degradada-por-obra-irregular-de-porto-em-santarem.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:39:14 -0000",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/fuzil-armas-projeteis-apreendidos-casa-cac-medida-protetiva-joinville.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:28:29 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Senado aprova projeto de lei que cria regras econômicas para aumentar a concorrência do mercado digital",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/senado-aprova-projeto-de-lei-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:28:27 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Homem é condenado por tentar matar ex-mulher grávida em novo julgamento em RO",
+      "titulo": "Resumão diário do JN: temporal provoca caos em SP, deixa carros submersos e causa mais de mil quilômetros de congestionamento; Senado aprova projeto que cria regras econômicas para aumentar a concorrência do mercado digital",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/16/homem-e-condenado-por-tentar-matar-ex-mulher-gravida-em-novo-julgamento-em-ro.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:38:54 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "O que é a substância tóxica lançada em rio após acidente e que ameaça a Bacia do Rio Doce",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/16/o-que-e-a-substancia-toxica-lancada-em-rio-apos-acidente-e-que-ameaca-a-bacia-do-rio-doce.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:33:49 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Bahia concentra um terço das autorizações para pesquisa de terras raras no Brasil; veja cidades em destaque",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bahia-pesquisa-terras-raras.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:33:12 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/16/a-historia-do-casal-que-encontrou-seu-bebe-no-metro-e-inspirou-curta-que-pode-representar-o-brasil-no-oscar-2027.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:32:27 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "SP acumula em 72 horas chuva prevista para 20 dias e tem ao menos três alertas da Defesa Civil no mesmo dia; ruas ficam alagadas e córregos transbordam",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sp-acumula-em-72-horas-chuva-prevista-para-20-dias-e-tem-ao-menos-tres-alertas-da-defesa-civil-no-mesmo-dia-ruas-ficam-alagadas-e-corregos-transbordam.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:32:05 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/resumao-diario-do-jn-temporal-provoca-caos-em-sp-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento-senado-aprova-projeto-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:20:56 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "'Minha fé aumenta', chef Lorena Dayse compartilha relatos de mães após filha ser intubada com leucemia aguda",
+      "titulo": "Assembleia aprova orçamento de R$ 21,3 bilhões para o Tocantins em 2027",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/fe-chef-lorena-dayse-filha-leucemia-aguda.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:31:07 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Vereadoras de Buenos Aires trocam agressões verbais e 'microfonadas' durante sessão na Câmara; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/16/vereadoras-de-buenos-aires-trocam-agressoes-verbais-e-microfonadas-durante-sessao-na-camara-video.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:30:24 -0000",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/assembleia-aprova-orcamento-de-r-213-bilhoes-para-o-tocantins-em-2027.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:17:45 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Empresas anunciam saída de show com Shakira em Balneário Camboriú a duas semanas do Réveillon; entenda impasse",
+      "titulo": "Mulheres dedicam quase o dobro do tempo dos homens às tarefas domésticas, aponta IBGE",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/empresas-anunciam-saida-show-shakira-em-balneario-camboriu.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:27:50 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/mulheres-dedicam-quase-o-dobro-do-tempo-dos-homens-as-tarefas-domesticas-aponta-ibge.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:11:15 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Shows musicais, festival em homenagem a J. Borges e Confra da Sucata: confira agenda cultural do g1",
+      "titulo": "Projeto mapeia 100 hectares em Coari para implantação de sistemas agroflorestais no Amazonas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/16/shows-musicais-festival-em-homenagem-a-j-borges-e-confra-da-sucata-confira-agenda-cultural-do-g1.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:27:20 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/16/projeto-mapeia-100-hectares-em-coari-para-implantacao-de-sistemas-agroflorestais-no-amazonas.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:07:58 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Câmara de Macapá aprova denúncia e cria comissão para investigar o vice-prefeito afastado Mário Neto",
+      "titulo": "Lei das big techs: Portabilidade permite levar dados entre redes",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/camara-de-macapa-aprova-denuncia-e-cria-comissao-para-investigar-vice-prefeito-afastado-mario-neto.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:27:00 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/lei-das-big-techs-torna-possivel-trocar-de-plataforma-levando-as-informacoes-acumuladas.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:02:07 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Lotáfacil 3856: cinco apostas de MT acertam 14 números e ganham até R$ 2,8 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/lotafacil-3856-cinco-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-28-mil.ghtml",
+      "hora": "Thu, 17 Dec 2026 01:00:58 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Alesp aprova orçamento de R$ 411,2 bilhões para SP em 2027, aumento de 7,5% em relação a 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/alesp-aprova-orcamento-de-r-4112-bilhoes-para-sp-em-2027-aumento-de-75percent-em-relacao-a-2026.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:58:31 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Tribunal de Justiça da Bahia promove seis juízes ao cargo de desembargador; saiba quem são",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/tribunal-de-justica-da-bahia-promove-seis-magistrados-ao-cargo-de-desembargador.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:56:53 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Resultados das Loterias Caixa",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:51:13 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Começa a valer, em todo o país, a nova escala de trabalho 5x2",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/comeca-a-valer-em-todo-o-pais-a-nova-escala-de-trabalho-5x2.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:49:58 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Associação busca vender 45 mil panetones para concluir obra de sede em Votorantim",
+      "titulo": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/associacao-busca-vender-45-mil-panetones-para-concluir-obra-de-sede-em-votorantim.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:26:59 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/sp/sao-paulo/ao-vivo/chuva-em-sao-paulo-na-quarta-feira-16-de-dezembro.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:47:46 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Criança fica com o dedo preso em ralo durante o banho em MG",
+      "titulo": "+Milionária hoje: resultado do concurso 416 e números sorteados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/crianca-fica-com-o-dedo-preso-em-ralo-durante-o-banho-em-mg.ghtml",
-      "hora": "Wed, 16 Dec 2026 19:24:44 -0000",
+      "link": "https://g1.globo.com/loterias/milionaria/noticia/2026/12/16/milionaria-hoje-resultado-do-concurso-416-e-numeros-sorteados.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:46:25 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Dia de Sorte hoje: resultado do concurso 1374 e números sorteados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/16/dia-de-sorte-hoje-resultado-do-concurso-1374-e-numeros-sorteados.ghtml",
+      "hora": "Thu, 17 Dec 2026 00:46:15 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -243,7 +259,7 @@
       "titulo": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 19:44:40 GMT",
+      "hora": "Wed, 16 Dec 2026 20:27:36 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -256,11 +272,11 @@
       "resumo": null
     },
     {
-      "titulo": "Fim da escala 6x1: o que muda com a maior transformação da jornada em 40 anos",
+      "titulo": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' da Marvel entrega aos fãs o que eles querem, diz crítica da BBC",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 08:43:09 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 20:57:45 GMT",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -304,11 +320,11 @@
       "resumo": null
     },
     {
-      "titulo": "'A singularidade começou': tecnologia já é mais inteligente que humanos?",
+      "titulo": "De onde surgiu teoria de que Lula foi substituído por um clone",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq33gxrp67k3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 15 Dec 2026 22:02:42 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/watch/c32l551nkg40o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 21:49:46 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -317,6 +333,14 @@
       "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 02:43:14 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Fim da escala 6x1: o que muda com a maior transformação da jornada em 40 anos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 16 Dec 2026 08:43:09 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -341,14 +365,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
       "hora": "Mon, 14 Dec 2026 18:44:53 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga tragédia",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 14 Dec 2026 16:16:12 GMT",
-      "tema": "cultura",
       "resumo": null
     }
   ]
