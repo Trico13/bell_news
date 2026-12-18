@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-17T16:17:09.172Z",
+  "gerado_em": "2026-12-18T00:11:54.163Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 25.2,
-    "min": 19.3,
+    "max": 24.9,
+    "min": 19.2,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Drone usado em pesquisa de primatas flagra pumas no nordeste da Argentina",
+      "titulo": "Prefeitura de Ilhéus anuncia cancelamento de festa de Réveillon: 'Dificuldades e recomendação do MP'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/17/drone-usado-em-pesquisa-de-primatas-flagra-pumas-no-nordeste-da-argentina.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:09:07 -0000",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/17/prefeitura-de-ilheus-anuncia-cancelamento-de-festa-de-reveillon.ghtml",
+      "hora": "Fri, 18 Dec 2026 00:07:31 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "TSE: Mendonça pede vista e suspende julgamento da candidatura de Deltan Dallagnol ",
+      "titulo": "Roberto Carlos adia show em São Paulo após ficar resfriado; veja nova data",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:08:48 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/17/roberto-carlos-adia-show-em-sao-paulo-apos-ficar-resfriado-veja-nova-data.ghtml",
+      "hora": "Fri, 18 Dec 2026 00:04:14 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Quem é a empresária no Triângulo Mineiro anunciada por Cleitinho como secretária de Agricultura",
+      "titulo": "Cheia do Rio Paraná força a retirada de moradores em Cidade do Leste, no Paraguai",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/17/quem-e-a-empresaria-no-triangulo-mineiro-anunciada-por-cleitinho-como-secretaria-de-agricultura.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:07:23 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/cheia-do-rio-parana-forca-a-retirada-de-moradores-em-cidade-do-leste-no-paraguai.ghtml",
+      "hora": "Fri, 18 Dec 2026 00:03:47 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Como os pagamentos com cartão estão transformando as vendas entre empresas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/empreendedorismo/especial-publicitario/cielo/noticia/2026/12/17/como-os-pagamentos-com-cartao-estao-transformando-as-vendas-entre-empresas.ghtml",
+      "hora": "Fri, 18 Dec 2026 00:01:38 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Faculdade particular de Petrolina oferece 1.060 vagas gratuitas em 26 cursos presenciais",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/17/faculdade-particular-de-petrolina-oferece-1060-vagas-gratuitas-em-26-cursos-presenciais.ghtml",
+      "hora": "Fri, 18 Dec 2026 00:01:08 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mato Grosso do Sul decreta situação de emergência em todo o estado por causa dos temporais",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/mato-grosso-do-sul-decreta-situacao-de-emergencia-em-todo-o-estado-por-causa-dos-temporais.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:58:29 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:55:06 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Água com 'cor de terra' e dias seguidos sem abastecimento: falhas levam Caerd à Justiça em RO ",
+      "titulo": "Resultados das Loterias Caixa",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/17/falhas-levam-caerd-a-justica-em-ro.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:06:40 -0000",
+      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:50:14 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Assista ao Gazeta Meio Dia ",
+      "titulo": "Após temporal em São Paulo, moradores relatam medo de mais chuva: 'Estou desesperada'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:06:01 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/apos-temporal-em-sao-paulo-moradores-relatam-medo-de-mais-chuva-estou-desesperada.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:49:33 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: RJ1 de quinta, 17 de dezembro de 2026",
+      "titulo": "Guarujá e Mongaguá reforçam atendimento do Samu nas praias durante o verão",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-quinta-17-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:05:01 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição de quinta-feira, 17 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/12/17/videos-jornal-anhanguera-1-edicao-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:04:55 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Assista ao Gazeta Meio Dia - edição regional",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:04:24 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Otimização de leitos ociosos, regulação do SUS, telemedicina: veja as prioridades do novo secretário de Saúde de SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/17/otimizacao-de-leitos-ociosos-regulacao-do-sus-telemedicina-veja-as-prioridades-do-novo-secretario-de-saude-de-sp.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:03:41 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/17/guaruja-e-mongagua-reforcam-atendimento-do-samu-nas-praias-durante-o-verao.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:46:20 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Vinhos brancos ricos e tintos intensos: o que esperar da safra 2026 na Borgonha",
+      "titulo": "Árvores derrubadas, ruas alagadas e mais: chuva forte provoca estragos em Goiás",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/17/vinhos-brancos-ricos-e-tintos-intensos-o-que-esperar-da-safra-2026-na-borgonha.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:03:04 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Rio registra mais de 2 milhões de multas por invasão de pistas do BRT em 5 anos, diz prefeitura",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/rio-registra-mais-de-2-milhoes-de-multas-por-invasao-de-pistas-do-brt-em-5-anos.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:01:53 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Assista aos telejornais da TV Subaé",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:01:26 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Paraibano é o primeiro aprovado no ITA por cotas indígenas: 'A educação abre muitas portas'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/17/paraibano-e-o-primeiro-aprovado-no-ita-por-cotas-indigenas-a-educacao-abre-muitas-portas.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:01:18 -0000",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/17/arvores-derrubadas-ruas-alagadas-e-mais-chuva-forte-provoca-estragos-em-goias.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:42:45 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Assista aos telejornais da TV Bahia",
+      "titulo": "Projeto prevê construção de resort no Country Club de Poços de Caldas e gera protestos na Câmara",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:00:49 -0000",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/17/projeto-preve-construcao-de-resort-no-country-club-de-pocos-de-caldas-e-gera-protestos-na-camara.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:42:20 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Prefeitura divulga grupos culturais selecionados para o Fuzuê 2027, em Salvador",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/17/atracoes-fuzue-2027-em-salvador.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:37:28 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/17/justica-argentina-flexibiliza-visitas-e-retira-tornozeleira-eletronica-da-ex-presidente-kirchner.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:36:01 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Filha da chef Lorena Dayse: veja como e onde doar sangue para a adolescente internada com leucemia aguda",
+      "titulo": "Nascimentos crescem em Minas após seis anos de queda; BH lidera registros",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/17/filha-chef-lorena-dayse-como-e-onde-doar-sangue.ghtml",
-      "hora": "Thu, 17 Dec 2026 16:00:48 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/nascimentos-crescem-em-minas-apos-seis-anos-de-queda-bh-lidera-registros.ghtml",
+      "hora": "Thu, 17 Dec 2026 23:35:57 -0000",
+      "tema": "sp",
       "resumo": null
     },
     {
@@ -248,27 +248,35 @@
       "resumo": null
     },
     {
+      "titulo": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 23:37:09 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 00:05:27 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 16:42:16 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
       "titulo": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 17 Dec 2026 10:15:27 GMT",
       "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 08:50:33 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 11:14:36 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -280,10 +288,10 @@
       "resumo": null
     },
     {
-      "titulo": "Chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
+      "titulo": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 20:27:36 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 21:57:20 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -296,35 +304,27 @@
       "resumo": null
     },
     {
-      "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+      "titulo": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 19:10:41 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm702ppn1yejo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 20:15:53 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O casal que achou bebê no metrô e inspirou curta que pode representar Brasil no Oscar",
+      "titulo": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 18:29:14 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 08:50:33 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso  ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 20:43:26 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "'Vingadores: Doutor Destino' é 'preguiçoso' mas faz o que fãs querem, diz crítica da BBC",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 20:57:45 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Como o acusado de me estuprar diz que consenti se eu tinha 14 anos?'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 17:41:16 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
@@ -363,7 +363,7 @@
       "titulo": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 03:43:03 GMT",
+      "hora": "Thu, 17 Dec 2026 18:48:01 GMT",
       "tema": "brasil",
       "resumo": null
     }
