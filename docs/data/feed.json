@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-18T00:11:54.163Z",
+  "gerado_em": "2026-12-18T16:03:10.915Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 24.9,
-    "min": 19.2,
-    "chuva": 100
+    "max": 29.5,
+    "min": 17.7,
+    "chuva": 99
   },
   "noticias": [
     {
-      "titulo": "Prefeitura de Ilhéus anuncia cancelamento de festa de Réveillon: 'Dificuldades e recomendação do MP'",
+      "titulo": "Carreta é abandonada em rodovia e perde toda a carga de óleo vegetal em Botucatu",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/17/prefeitura-de-ilheus-anuncia-cancelamento-de-festa-de-reveillon.ghtml",
-      "hora": "Fri, 18 Dec 2026 00:07:31 -0000",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/18/carreta-e-abandonada-em-rodovia-e-perde-toda-a-carga-de-oleo-vegetal-em-botucatu.ghtml",
+      "hora": "Fri, 18 Dec 2026 16:00:06 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Vai comprar um apartamento na planta? Veja o que avaliar antes de fechar negócio",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/vece-urbanismo-vece-urbanismo-apaixonada-por-desenvolver-lugares-que-transformam-vidas/noticia/2026/12/18/vai-comprar-um-apartamento-na-planta-veja-o-que-avaliar-antes-de-fechar-negocio.ghtml",
+      "hora": "Fri, 18 Dec 2026 16:00:00 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "TJ investiga se mulher é mãe de paraibano adotado por família italiana",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/18/tj-investiga-se-mulher-e-mae-de-paraibano-adotado-por-familia-italiana.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:59:52 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Assista ao EPTV1",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:57:53 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Filha do humorista Renato Albani nasce após cesárea de emergência em Balneário Camboriú",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/filha-humorista-renato-albani-nasce-cesarea-emergencia-balneario-camboriu.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:54:59 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Roberto Carlos adia show em São Paulo após ficar resfriado; veja nova data",
+      "titulo": "Linha Sul do Metrô do Recife fica três horas sem funcionar por causa de curto-circuito em subestações de energia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/17/roberto-carlos-adia-show-em-sao-paulo-apos-ficar-resfriado-veja-nova-data.ghtml",
-      "hora": "Fri, 18 Dec 2026 00:04:14 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cheia do Rio Paraná força a retirada de moradores em Cidade do Leste, no Paraguai",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/cheia-do-rio-parana-forca-a-retirada-de-moradores-em-cidade-do-leste-no-paraguai.ghtml",
-      "hora": "Fri, 18 Dec 2026 00:03:47 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Como os pagamentos com cartão estão transformando as vendas entre empresas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/empreendedorismo/especial-publicitario/cielo/noticia/2026/12/17/como-os-pagamentos-com-cartao-estao-transformando-as-vendas-entre-empresas.ghtml",
-      "hora": "Fri, 18 Dec 2026 00:01:38 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Faculdade particular de Petrolina oferece 1.060 vagas gratuitas em 26 cursos presenciais",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/17/faculdade-particular-de-petrolina-oferece-1060-vagas-gratuitas-em-26-cursos-presenciais.ghtml",
-      "hora": "Fri, 18 Dec 2026 00:01:08 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mato Grosso do Sul decreta situação de emergência em todo o estado por causa dos temporais",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/mato-grosso-do-sul-decreta-situacao-de-emergencia-em-todo-o-estado-por-causa-dos-temporais.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:58:29 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:55:06 -0000",
+      "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/18/linha-sul-do-metro-do-recife-curto-circuito.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:54:52 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
+      "titulo": "Quina: aposta de Mairinque leva R$ 19 milhões",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:50:14 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/quina-aposta-de-mairinque-leva-r-19-milhoes.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:54:46 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Após temporal em São Paulo, moradores relatam medo de mais chuva: 'Estou desesperada'",
+      "titulo": "Sem energia há três dias, moradores relatam perda de alimentos em Bom Jesus do Itabapoana",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/17/apos-temporal-em-sao-paulo-moradores-relatam-medo-de-mais-chuva-estou-desesperada.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:49:33 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Guarujá e Mongaguá reforçam atendimento do Samu nas praias durante o verão",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/17/guaruja-e-mongagua-reforcam-atendimento-do-samu-nas-praias-durante-o-verao.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:46:20 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Árvores derrubadas, ruas alagadas e mais: chuva forte provoca estragos em Goiás",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/17/arvores-derrubadas-ruas-alagadas-e-mais-chuva-forte-provoca-estragos-em-goias.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:42:45 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Projeto prevê construção de resort no Country Club de Poços de Caldas e gera protestos na Câmara",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/17/projeto-preve-construcao-de-resort-no-country-club-de-pocos-de-caldas-e-gera-protestos-na-camara.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:42:20 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Prefeitura divulga grupos culturais selecionados para o Fuzuê 2027, em Salvador",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/17/atracoes-fuzue-2027-em-salvador.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:37:28 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/17/justica-argentina-flexibiliza-visitas-e-retira-tornozeleira-eletronica-da-ex-presidente-kirchner.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:36:01 -0000",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/18/sem-energia-ha-tres-dias-moradores-relatam-perda-de-alimentos-em-bom-jesus-do-itabapoana.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:54:20 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Nascimentos crescem em Minas após seis anos de queda; BH lidera registros",
+      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/nascimentos-crescem-em-minas-apos-seis-anos-de-queda-bh-lidera-registros.ghtml",
-      "hora": "Thu, 17 Dec 2026 23:35:57 -0000",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/acidente-entre-moto-e-carreta-deixa-duas-pessoas-feridas-na-dutra-em-taubate.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:53:39 -0000",
       "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Assista aos telejornais da TV Liberal",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:53:10 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Golpe da locação de carros: dupla é presa suspeita de integrar esquema de fraude contra locadoras de veículos em Manaus",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/18/golpe-da-locacao-de-carros-dupla-e-presa-investigada-por-fraude-e-revenda-de-veiculos-em-manaus.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:52:18 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mineradora tem vazamento de cianeto e funcionários são levados a hospital após risco de contaminação, diz delegado",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/18/mineradora-tem-vazamento-de-cianeto-e-funcionarios-sao-levados-a-hospital-apos-risco-de-contaminacao-diz-delegado.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:51:19 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: BDP de sexta-feira, 18 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/edicao/2026/12/18/videos-bdp-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:49:10 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Geddel Vieira Lima deixa de ser investigado em caso de fuga de presos na Bahia; entenda",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/18/geddel-caso-de-fuga-de-presos-na-bahia.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:48:06 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Prefeitura regulariza 'gato' de energia em imóvel da Vigilância Epidemiológica de Jaboticabal, SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/18/prefeitura-regulariza-gato-de-energia-em-imovel-da-vigilancia-epidemiologica-de-jaboticabal-sp.ghtml",
+      "hora": "Fri, 18 Dec 2026 15:46:42 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,7 +248,47 @@
       "resumo": null
     },
     {
-      "titulo": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+      "titulo": "Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 08:26:39 GMT",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 11:25:23 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 12:03:05 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ckx2qzw4eg7zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 12:19:52 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm5y110zqzzxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 14:48:33 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A corrida por vacina de mpox com surto e novas mortes: 'Não é desespero, mas preocupação'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 17 Dec 2026 23:37:09 GMT",
@@ -256,19 +296,11 @@
       "resumo": null
     },
     {
-      "titulo": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "titulo": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 00:05:27 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 18 Dec 2026 11:54:53 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 16:42:16 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -280,27 +312,11 @@
       "resumo": null
     },
     {
-      "titulo": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas' ",
+      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm8688jngdwzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 11:57:01 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 21:57:20 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A filha de Kim Jong-un será a próxima líder da Coreia do Norte?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 10:18:21 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 17 Dec 2026 16:42:16 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -317,14 +333,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 17 Dec 2026 08:50:33 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso  ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 20:43:26 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -357,14 +365,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 16 Dec 2026 08:43:09 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 18:48:01 GMT",
-      "tema": "brasil",
       "resumo": null
     }
   ]
