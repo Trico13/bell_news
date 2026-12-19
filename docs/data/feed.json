@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-19T00:06:16.365Z",
+  "gerado_em": "2026-12-19T15:21:16.192Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 28.6,
-    "min": 17.7,
-    "chuva": 98
+    "max": 28.8,
+    "min": 21.1,
+    "chuva": 96
   },
   "noticias": [
     {
-      "titulo": "Fachin encerra ano do Judiciário com apelo contra guerra de liminares que marcou o STF nos últimos tempos",
+      "titulo": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/18/fachin-encerra-ano-do-judiciario-com-apelo-contra-guerra-de-liminares-que-marcou-o-stf-nos-ultimos-tempos.ghtml",
-      "hora": "Sat, 19 Dec 2026 00:01:19 -0000",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/19/df-recebe-novas-vacinas-contra-mpox-em-meio-ao-aumento-de-casos-da-doenca.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:13:32 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Enxurrada arrasta carros durante forte chuva em Jaú",
+      "titulo": "Lobo-marinho-subantártico resgatado com hipotermia volta ao mar após 120 dias de reabilitação; VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/18/enxurrada-arrasta-carros-durante-forte-chuva-em-jau.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:53:26 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/19/lobo-marinho-subantartico-resgatado-com-hipotermia-volta-ao-mar-apos-120-dias-de-reabilitacao-video.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:12:15 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem morre durante ocorrência da Polícia Militar no interior do TO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/19/homem-morre-durante-ocorrencia-da-policia-militar-no-interior-do-to.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:11:31 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Advogado vira réu por suspeita de agressão a ex-noiva grávida no DF ",
+      "titulo": "Assista ao JAP1 deste sábado (19)",
       "fonte": "G1",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/advogado-vira-reu-por-suspeita-de-agressao-a-ex-noiva-gravida-no-df.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:52:01 -0000",
+      "link": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:10:42 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/19/governo-frances-mobiliza-70-mil-policiais-para-proibir-protestos-contra-aumento-do-custo-de-vida.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:08:25 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+      "titulo": "'Não é um dia de festa', diz vice ao assumir lugar de prefeito preso por assediar funcionária de hotel em SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:51:04 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Motorista é morto a facadas após discussão por ordem de descarga de caminhões na Bahia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/18/homem-e-morto-a-facadas-na-bahia.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:50:58 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Resultados das Loterias Caixa",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:50:23 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: AB2 de sexta-feira, 18 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/caruaru-regiao/playlist/videos-ab2-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:49:57 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Quanto vou pagar de IPVA 2027? Ceará divulga valores de cada modelo de veículo; confira",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/18/ipva-2027-ceara-divulga-valores-de-cada-modelo-de-veiculo-confira.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:47:48 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Arthur Henrique pretende revisar todas as obras de Roraima nos primeiros 100 dias de governo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/12/18/arthur-henrique-pretende-revisar-todas-as-obras-de-roraima-nos-primeiros-100-dias-de-governo.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:46:30 -0000",
+      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/19/nao-e-um-dia-de-festa-diz-vice-ao-assumir-lugar-de-prefeito-preso-por-assediar-funcionaria-de-hotel-em-sp.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:05:30 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: MG2 de sexta-feira, 18 de dezembro de 2026",
+      "titulo": "Entregador de 34 anos é morto a tiros em ramal no Segundo Distrito de Rio Branco",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:44:33 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sexta-feira, 18 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/12/18/videos-jornal-anhanguera-2-edicao-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:41:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: DF2 de sexta-feira, 18 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/df/distrito-federal/videos-df2/playlist/videos-df2-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:36:05 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Médico entrega diploma para mãe que formou em medicina aos 61 anos no Acre",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/18/video-medico-entrega-diploma-para-mae-que-formou-em-medicina-aos-61-anos-no-acre.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:35:43 -0000",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/19/entregador-de-34-anos-e-morto-a-tiros-em-ramal-no-segundo-distrito-de-rio-branco.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:04:53 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Câmara rejeita proposta de acordo para anular nova Lei de Zoneamento de São Luís",
+      "titulo": "Motociclista morre após colidir com vaca na MA-122, na Região Tocantina",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/18/camara-rejeita-proposta-de-acordo-para-anular-nova-lei-de-zoneamento-de-sao-luis.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:31:16 -0000",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/19/motociclista-morre-apos-colidir-com-vaca-na-ma-122-na-regiao-tocantina.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:02:26 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Entre vaias e aplausos, Michelle, Bia Kicis e aliados exibem foto de Bolsonaro em diplomação no DF",
+      "titulo": "Assista ao Link Vanguarda ao vivo no g1",
       "fonte": "G1",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/entre-vaias-e-aplausos-michelle-bia-kicis-e-aliados-exibem-foto-de-bolsonaro-em-diplomacao-no-df.ghtml",
-      "hora": "Fri, 18 Dec 2026 23:29:22 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:00:55 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Curso de medicina de faculdade no interior de SP tem nota mínima no Enamed pelo 2º ano consecutivo ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/19/nota-enamed-2026-com-avaliacao-de-faculdades-do-noroeste-de-sp.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:00:24 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Acidente entre carros deixa dois feridos na RJ-137, em Barra do Piraí ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/acidente-entre-carros-deixa-dois-feridos-na-rj-137-em-barra-do-pirai.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:00:07 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Veja quem era cantora Fabi Oliveira, ex-The Voice que morreu após cirurgia, em Goiás ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/19/veja-quem-era-cantora-fabi-oliveira-ex-the-voice-que-morreu-apos-cirurgia-em-goias.ghtml",
+      "hora": "Sat, 19 Dec 2026 15:00:01 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Apreensão de 15 aves em cativeiro termina com multa de R$ 9,7 mil no interior de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/apreensao-de-15-aves-em-cativeiro-termina-com-multa-de-r-97-mil-no-interior-de-sp.ghtml",
+      "hora": "Sat, 19 Dec 2026 14:56:18 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Governador Tarcísio de Freitas visita Alto Tietê e anuncia auxílio para famílias afetadas pelas chuvas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/governador-tarcisio-de-freitas-visita-alto-tiete-e-anuncia-auxilio-para-familias-afetadas-pelas-chuvas.ghtml",
+      "hora": "Sat, 19 Dec 2026 14:56:17 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+      "hora": "Sat, 19 Dec 2026 14:55:32 -0000",
+      "tema": "sp",
       "resumo": null
     },
     {
@@ -248,6 +248,30 @@
       "resumo": null
     },
     {
+      "titulo": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 19 Dec 2026 10:40:03 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "De um eclipse solar deslumbrante ao colapso de um robô atleta caído: 15 das imagens mais marcantes de 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq7722z722pzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 19 Dec 2026 14:09:41 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm79227x9018o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 19 Dec 2026 11:55:57 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
@@ -272,19 +296,11 @@
       "resumo": null
     },
     {
-      "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "titulo": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 18 Dec 2026 11:25:23 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que o krill antártico é uma das criaturas mais importantes do planeta — e muitos nem ouviram falar dele",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmwy4dek540lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 18:39:14 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -309,22 +325,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 18 Dec 2026 19:56:16 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckx2qzw4eg7zo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 12:19:52 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 11:54:53 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
