@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-19T23:43:23.016Z",
+  "gerado_em": "2026-12-20T15:32:37.796Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 29.7,
-    "min": 21.1,
-    "chuva": 100
+    "max": 28,
+    "min": 20.4,
+    "chuva": 86
   },
   "noticias": [
     {
-      "titulo": "Conhecida como cidade da pesca, Luzilândia reúne história, fé e tradição natalina no Piauí",
+      "titulo": "VÍDEOS: Jornal do Acre 2ª edição deste sábado, 19 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/piaui-de-riquezas/noticia/2026/12/19/luzilandia-piaui.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:34:18 -0000",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-deste-sabado-19-de-dezembro-de-2026.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:22:44 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Igreja cita regras internas ao se manifestar sobre troca de música de religião de matriz africana em formatura no RS",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/igreja-manifestar-musica-religiao-matriz-africana-formatura-rs.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:21:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
+      "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho e Audo Faleiro no Itamaraty",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:33:02 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: NE2 de sábado, 19 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:25:45 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 19 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/12/19/videos-jornal-anhanguera-2-edicao-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:18:21 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: JL2 de sábado, 19 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/19/videos-jl2-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:16:21 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Maranhão recebe 500 doses da vacina contra a mpox; veja quem pode se imunizar",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/19/maranhao-recebe-vacina-contra-mpox-veja-quem-pode-se-imunizar.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:11:08 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:07:28 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: MG2 de sábado, 19 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:06:08 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem de 34 anos morre após ser ferido com arma branca em Petrolina",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/19/homem-de-34-anos-morre-apos-ser-ferido-com-arma-branca-em-petrolina.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:04:51 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Câmera flagra homem espalhando lixo na madrugada em rua de Macapá; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/19/camera-flagra-homem-espalhando-lixo-na-madrugada-em-rua-de-macapa-video.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:01:37 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: EPTV 2 Sul de Minas de sábado, 19 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/19/videos-eptv-2-sul-de-minas-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:01:06 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: GR2 de sábado, 19 de dezembro ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:00:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada por correnteza no litoral de SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/19/turista-de-mg-morre-e-pai-e-socorrido-em-estado-grave-apos-familia-ser-arrastada-por-correnteza-no-litoral-de-sp.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:00:37 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem é preso suspeito de manter esposa e criança de 3 anos em cárcere privado no Paraná",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/homem-e-preso-suspeito-de-manter-esposa-e-crianca-de-3-anos-em-carcere-privado-no-parana.ghtml",
-      "hora": "Sat, 19 Dec 2026 23:00:14 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:19:24 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Família é rendida durante roubo a casa e obrigada a transferir cerca de R$ 80 mil via Pix em MT",
+      "titulo": "Homem é preso suspeito de agredir companheira e ameaçar o próprio pai na Zona Leste de Manaus",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/19/familia-e-rendida-durante-roubo-a-casa-e-obrigada-a-transferir-cerca-de-r-80-mil-via-pix-em-mt.ghtml",
-      "hora": "Sat, 19 Dec 2026 22:59:26 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/20/homem-e-preso-suspeito-de-agredir-companheira-e-ameacar-o-proprio-pai-na-zona-leste-de-manaus.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:16:59 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Corpo de brasileiro que morreu engasgado durante confraternização no Chile é sepultado no interior de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/corpo-de-brasileiro-que-morreu-engasgado-durante-confraternizacao-no-chile-e-sepultado-no-interior-de-sp.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:15:44 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Lucas Paquetá e Duda Fournier anunciam gravidez do terceiro filho",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/lucas-paqueta-e-duda-fournier-anunciam-gravidez-do-terceiro-filho.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:14:40 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Incêndio em indústria de reciclagem mobiliza Bombeiros pelo segundo dia, em João Pessoa",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/20/incendio-em-industria-de-reciclagem-mobiliza-bombeiros-pelo-segundo-dia-em-joao-pessoa.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:07:09 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Jovem de 26 anos morre e duas pessoas ficam feridas após tiros em baile funk no interior de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/20/jovem-de-26-anos-morre-e-duas-pessoas-ficam-feridas-apos-tiros-em-baile-funk-no-interior-de-sp.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:03:27 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Motorista perde o controle de carro e capota na SP-300 em Jundiaí; uma pessoa morreu",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-perde-o-controle-de-carro-e-capota-na-sp-300-em-jundiai.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:01:21 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mulheres na segurança: setor ainda masculino já percebe o valor da diversidade",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/segvap-segvap-seguranca-e-servicos/noticia/2026/12/20/mulheres-na-seguranca-setor-ainda-masculino-ja-percebe-o-valor-da-diversidade.ghtml",
+      "hora": "Sun, 20 Dec 2026 15:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem é baleado por dupla em moto na zona Oeste de Boa Vista",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/20/homem-fica-ferido-apos-ser-baleado-em-boa-vista.ghtml",
+      "hora": "Sun, 20 Dec 2026 14:55:17 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Motorista morre e carro fica destruído após capotamento na BR-470 em SC",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/20/motorista-morre-carro-destruido-capotamento-br-470-ilhota.ghtml",
+      "hora": "Sun, 20 Dec 2026 14:54:29 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Boêmios do Laguinho vence festival no Amapá com enredo sobre destino e escolhas ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/20/boemios-do-laguinho-vence-festival-no-amapa-com-enredo-sobre-destino-e-escolhas.ghtml",
+      "hora": "Sun, 20 Dec 2026 14:51:59 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Ataque a tiros em casa deixa homem morto e três feridos em MT",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/ataque-a-tiros-em-casa-deixa-homem-morto-e-tres-feridos-em-mt.ghtml",
+      "hora": "Sun, 20 Dec 2026 14:49:11 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+      "hora": "Sun, 20 Dec 2026 14:48:38 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -248,6 +248,38 @@
       "resumo": null
     },
     {
+      "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 09:35:37 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As decisões que salvaram os sobreviventes do acidente aéreo nos Andes em 1972: 'Precisávamos sobreviver como grupo, não como indivíduos'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6q8ll3l52qlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 15:02:06 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 12:59:01 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 10:51:02 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cr4gnn1p5lp4o?at_medium=RSS&at_campaign=rss",
@@ -256,26 +288,10 @@
       "resumo": null
     },
     {
-      "titulo": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
+      "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 16:52:29 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c5y4j4p423r7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 16:13:15 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como enfrentar o primeiro Natal sem alguém querido",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8752vv3k12do?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 18:41:10 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 00:03:10 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -296,18 +312,18 @@
       "resumo": null
     },
     {
-      "titulo": "De um eclipse solar deslumbrante ao colapso de um robô atleta caído: 15 das imagens mais marcantes de 2026",
+      "titulo": "Como enfrentar o primeiro Natal sem alguém querido",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq7722z722pzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 14:09:41 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c8752vv3k12do?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 19 Dec 2026 18:41:10 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+      "titulo": "De um eclipse solar deslumbrante ao colapso de um robô atleta caído: 15 das imagens mais marcantes de 2026",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm79227x9018o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 11:55:57 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cq7722z722pzo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 19 Dec 2026 14:09:41 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -317,14 +333,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 18 Dec 2026 19:41:21 GMT",
       "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "'Espere eu crescer que te mostro': menina que defendeu igualdade de gênero na TV nos anos 70 se torna advogada condecorada",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c3wy0y4nyyvro?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 19:35:58 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
@@ -348,14 +356,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 17 Dec 2026 23:37:09 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 08:50:33 GMT",
       "tema": "mundo",
       "resumo": null
     },
