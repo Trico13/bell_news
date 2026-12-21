@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-20T15:32:37.796Z",
+  "gerado_em": "2026-12-21T00:11:33.189Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 28,
+    "max": 29.8,
     "min": 20.4,
-    "chuva": 86
+    "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "VÍDEOS: Jornal do Acre 2ª edição deste sábado, 19 de dezembro de 2026",
+      "titulo": "Viatura da Guarda Municipal de Palmas bate durante perseguição e fica com a frente destruída",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-deste-sabado-19-de-dezembro-de-2026.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:22:44 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Igreja cita regras internas ao se manifestar sobre troca de música de religião de matriz africana em formatura no RS",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/igreja-manifestar-musica-religiao-matriz-africana-formatura-rs.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:21:27 -0000",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/20/viatura-da-guarda-municipal-de-palmas-bate-durante-perseguicao-e-fica-com-a-frente-destruida.ghtml",
+      "hora": "Mon, 21 Dec 2026 00:05:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho e Audo Faleiro no Itamaraty",
+      "titulo": "Após bebê de 1 ano cruzar o país para cirurgia, médico explica como retirou pipoca do pulmão",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:19:24 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/20/apos-cruzar-o-pais-para-fazer-cirurgia-menino-que-engasgou-com-pipoca-no-acre-deixa-uti-em-santa-catarina.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:57:06 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Homem é preso suspeito de agredir companheira e ameaçar o próprio pai na Zona Leste de Manaus",
+      "titulo": "Jovem de 23 anos morre após van dirigida pela avó bater contra muro de casa em Cariacica; veja VÍDEO",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/20/homem-e-preso-suspeito-de-agredir-companheira-e-ameacar-o-proprio-pai-na-zona-leste-de-manaus.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:16:59 -0000",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/20/jovem-de-23-anos-morre-apos-van-dirigida-pela-avo-bater-contra-muro-de-casa-em-cariacica-veja-video.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:55:59 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Corpo de brasileiro que morreu engasgado durante confraternização no Chile é sepultado no interior de SP",
+      "titulo": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/corpo-de-brasileiro-que-morreu-engasgado-durante-confraternizacao-no-chile-e-sepultado-no-interior-de-sp.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:15:44 -0000",
+      "link": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/20/isso-e-fantastico-aumentam-os-casos-de-mpox-no-brasil-quais-sao-os-sintomas-e-como-se-proteger.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:50:02 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Problemas recorrentes nos trens de SP levam a intervenção contra concessionária",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/20/problemas-recorrentes-nos-trens-de-sp-levam-a-intervencao-contra-concessionaria.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:48:28 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Grupo é preso com arma e dólares falsos em apart-hotel no Rio após golpes bancários em Rio das Ostras",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/20/grupo-e-preso-com-arma-e-dolares-falsos-em-apart-hotel-no-rio-apos-golpes-bancarios-em-rio-das-ostras.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:43:34 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Lucas Paquetá e Duda Fournier anunciam gravidez do terceiro filho",
+      "titulo": "Lojistas da 25 de Março tentam se reerguer após incêndio que levou mais de 90 horas para ser apagado",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/lucas-paqueta-e-duda-fournier-anunciam-gravidez-do-terceiro-filho.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:14:40 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/20/lojistas-da-25-de-marco-tentam-se-reerguer-apos-incendio-que-levou-mais-de-90-horas-para-ser-apagado.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:39:23 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Polícia prende suspeito de violência doméstica e resgata crianças de casa com princípio de incêndio no TO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/20/policia-prende-suspeito-de-violencia-domestica-e-resgata-criancas-de-casa-com-principio-de-incendio-no-to.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:38:01 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Incêndio em indústria de reciclagem mobiliza Bombeiros pelo segundo dia, em João Pessoa",
+      "titulo": "Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/20/incendio-em-industria-de-reciclagem-mobiliza-bombeiros-pelo-segundo-dia-em-joao-pessoa.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:07:09 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/educacao/noticia/2026/12/20/como-o-estudante-sul-coreano-que-virou-referencia-em-provas-e-foi-alvo-de-suspeitas-de-fraude-com-ia-acabou-encontrado-morto.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:27:57 -0000",
+      "tema": "entretenimento",
       "resumo": null
     },
     {
-      "titulo": "Jovem de 26 anos morre e duas pessoas ficam feridas após tiros em baile funk no interior de SP",
+      "titulo": "Com água até o peito, professor salva pertences de casa inundada em MS: 'Só a esperança de recomeçar'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/20/jovem-de-26-anos-morre-e-duas-pessoas-ficam-feridas-apos-tiros-em-baile-funk-no-interior-de-sp.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:03:27 -0000",
+      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/20/com-agua-ate-o-peito-professor-salva-pertences-de-casa-inundada-em-ms-so-a-esperanca-de-recomecar.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:16:46 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Motorista perde o controle de carro e capota na SP-300 em Jundiaí; uma pessoa morreu",
+      "titulo": "PM realiza operações com drones e motocicletas para reforçar segurança na Baixada Santista",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-perde-o-controle-de-carro-e-capota-na-sp-300-em-jundiai.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:01:21 -0000",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/20/pm-realiza-operacoes-com-drones-e-motocicletas-para-reforcar-seguranca-na-baixada-santista.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:16:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Mulheres na segurança: setor ainda masculino já percebe o valor da diversidade",
+      "titulo": "Rio tem chuva no início da noite após domingo de calor de 36,3°C",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/segvap-segvap-seguranca-e-servicos/noticia/2026/12/20/mulheres-na-seguranca-setor-ainda-masculino-ja-percebe-o-valor-da-diversidade.ghtml",
-      "hora": "Sun, 20 Dec 2026 15:00:00 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/rio-tem-chuva-apos-domingo-de-calor.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:14:54 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Homem é baleado por dupla em moto na zona Oeste de Boa Vista",
+      "titulo": "Homem é baleado após desentendimento durante torneio de futebol em Coari",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/20/homem-fica-ferido-apos-ser-baleado-em-boa-vista.ghtml",
-      "hora": "Sun, 20 Dec 2026 14:55:17 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/20/homem-e-baleado-apos-desentendimento-durante-torneio-de-futebol-em-coari.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:14:28 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Motorista morre e carro fica destruído após capotamento na BR-470 em SC",
+      "titulo": "Bebê e outras três pessoas morrem em colisão frontal entre carro e ônibus na BR-222, no MA",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/20/motorista-morre-carro-destruido-capotamento-br-470-ilhota.ghtml",
-      "hora": "Sun, 20 Dec 2026 14:54:29 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Boêmios do Laguinho vence festival no Amapá com enredo sobre destino e escolhas ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/20/boemios-do-laguinho-vence-festival-no-amapa-com-enredo-sobre-destino-e-escolhas.ghtml",
-      "hora": "Sun, 20 Dec 2026 14:51:59 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Ataque a tiros em casa deixa homem morto e três feridos em MT",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/ataque-a-tiros-em-casa-deixa-homem-morto-e-tres-feridos-em-mt.ghtml",
-      "hora": "Sun, 20 Dec 2026 14:49:11 -0000",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/20/acidente-entre-carro-e-onibus-na-br-222-no-maranhao.ghtml",
+      "hora": "Sun, 20 Dec 2026 23:04:14 -0000",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
-      "hora": "Sun, 20 Dec 2026 14:48:38 -0000",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -248,10 +240,58 @@
       "resumo": null
     },
     {
+      "titulo": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cme8772re8jdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 18:19:03 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
       "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss",
       "hora": "Sun, 20 Dec 2026 09:35:37 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 15:50:46 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "A morte do estudante sul-coreano, que virou referência em provas, após suspeitas de fraude com IA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv5yy85gw8p1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 21:08:12 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que Jesus 'deu certo' e tantos outros aclamados messias de seu tempo ficaram pelo caminho",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ceql2w58rxlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 19:06:35 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c680828eye8zo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 20:13:49 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 10:51:02 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -272,35 +312,11 @@
       "resumo": null
     },
     {
-      "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+      "titulo": "'Cinderela da vida real': a menina pobre do País de Gales que se tornou princesa nórdica",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 20 Dec 2026 10:51:02 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cwvg2gmdy3pdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 20 Dec 2026 16:31:19 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr4gnn1p5lp4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 17:34:10 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 20 Dec 2026 00:03:10 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que 'O Senhor dos Anéis: A Sociedade do Anel' é uma obra-prima do terror",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckr5g56714qgo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 19:45:25 GMT",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -309,22 +325,6 @@
       "link": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 19 Dec 2026 10:40:03 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como enfrentar o primeiro Natal sem alguém querido",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8752vv3k12do?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 18:41:10 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "De um eclipse solar deslumbrante ao colapso de um robô atleta caído: 15 das imagens mais marcantes de 2026",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq7722z722pzo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 19 Dec 2026 14:09:41 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
@@ -340,14 +340,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 18 Dec 2026 12:03:05 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 16:42:16 GMT",
       "tema": "brasil",
       "resumo": null
     },
