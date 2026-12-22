@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-22T02:32:44.955Z",
+  "gerado_em": "2026-12-22T17:23:26.430Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 32.2,
-    "min": 20.4,
-    "chuva": 98
+    "max": 33.1,
+    "min": 21.6,
+    "chuva": 88
   },
   "noticias": [
     {
-      "titulo": "Ex-gerente de vendas de empresa de ferro e aço é condenado por desviar R$ 72,8 mil em Boa Vista",
+      "titulo": "SGA Sistemas: tecnologia desenvolvida em Jequié que transforma empresas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/21/ex-gerente-de-vendas-de-empresa-de-ferro-e-aco-e-condenado-por-desviar-r-728-mil-em-boa-vista.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:57:29 -0000",
+      "link": "https://g1.globo.com/ba/bahia/especial-publicitario/sga-sistemas/noticia/2026/12/22/sga-sistemas-tecnologia-desenvolvida-em-jequie-que-transforma-empresas.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:20:20 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "IF Baiano abre inscrições para mestrado gratuito em Ciências Ambientais no interior da Bahia",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/22/vagas-interior-da-bahia.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:18:26 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Área Azul é gratuita e comércio funciona até as 22h na semana do Natal em Montes Claros",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/22/area-azul-e-gratuita-e-comercio-funciona-ate-as-22h-na-semana-do-natal-em-montes-claros.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:18:03 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Compartimento de carreta se solta, espalha sucata e interdita faixas no Anel Rodoviário de BH",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/compartimento-de-carreta-se-solta-espalha-sucata-e-interdita-faixas-no-anel-rodoviario-de-bh.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:17:18 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "2º Natal Luz reúne mais de 200 pessoas em uma noite de magia e confraternização ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/itapetininga-regiao/especial-publicitario/prefeitura-de-nova-campina-nova-campina-em-destaque/noticia/2026/12/22/2o-natal-luz-reune-mais-de-200-pessoas-em-uma-noite-de-magia-e-confraternizacao.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:15:01 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Delegado afastado por caso de violência doméstica tenta reverter decisão na Justiça",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/22/delegado-afastado-por-caso-de-violencia-domestica-tenta-reverter-decisao-na-justica.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:12:29 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Buscas por crianças desaparecidas após naufrágio no Rio Solimões são encerradas no Amazonas",
+      "titulo": "Onda de calor pode elevar temperaturas a mais de 40°C no Triângulo Mineiro na semana do Natal",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/buscas-por-criancas-desaparecidas-apos-naufragio-no-rio-solimoes-sao-encerradas-no-amazonas.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:42:33 -0000",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/22/onda-de-calor-pode-elevar-temperaturas-a-mais-de-40c-no-triangulo-mineiro-na-semana-do-natal.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:10:55 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Flagrante com 119 kg de drogas em shopping de Salvador desencadeou investigação de operação com 22 presos ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/investigacao-operacao-com-presos-operacao-macula.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:09:21 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:09:01 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem furta seis litros de whisky em supermercado para pagar dívida de drogas em Governador Valadares",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/22/homem-furta-seis-litros-de-whisky-em-supermercado-para-pagar-divida-de-drogas-em-governador-valadares.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:07:25 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Inmet emite alerta de baixa umidade para 85 municípios do RN nesta quarta-feira",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/22/inmet-emite-alerta-de-baixa-umidade-para-85-municipios-do-rn-nesta-quarta-feira.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:05:51 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Natal deve ter calor de até 35°C na Baixada Santista; veja a previsão",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/natal-deve-ter-calor-de-ate-35c-na-baixada-santista-veja-a-previsao.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:05:16 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Mendonça autoriza que PF investigue relação de Vorcaro e Hugo Motta, presidente da Câmara",
+      "titulo": "‘Vida Loka é quem estuda’: poeta Sergio Vaz é homenageado com arte de 2.700 m² em paredão na Zona Sul de SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/mendonca-autoriza-que-pf-investigue-relacao-de-vorcaro-e-hugo-motta-presidente-da-camara.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:42:26 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Motorista é detido após capotar carro em ribanceira, importunar bombeira e ameaçar atirar em socorrista em SC",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/21/motorista-detido-capotar-carro-ribanceira-importunar-bombeira-ameacar-socorrista.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:37:30 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Conheça comidas típicas do Natal na Europa",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/conheca-comidas-tipicas-do-natal-na-europa.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:34:43 -0000",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/vida-loka-e-quem-estuda-poeta-sergio-vaz-e-homenageado-com-arte-de-2700-m-em-paredao-na-zona-sul-de-sp.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:05:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Gestos de solidariedade transformam a vida de quem recebe e também de quem ajuda",
+      "titulo": "Enredo e Samba: Beija-Flor vai homenagear a última pajé marajoara ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/gestos-de-solidariedade-transformam-a-vida-de-quem-recebe-e-tambem-de-quem-ajuda.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:26:32 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Após fogo atingir comunidade, moradores seguem em alerta e ponte fica comprometida em Parintins",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/apos-fogo-atingir-comunidade-moradores-seguem-em-alerta-e-ponte-fica-comprometida-em-parintins.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:20:37 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Frankie Valli, vocalista do The Four Seasons, morre aos 92 anos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/frankie-valli-vocalista-do-the-four-seasons-morre-aos-92-anos.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:19:18 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/22/enredo-e-samba-beija-flor-vai-homenagear-a-ultima-paje-marajoara.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:04:55 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Motorista embriagado invade ciclofaixa, atropela e mata vendedor ambulante em Guarujá, no litoral paulista",
+      "titulo": "VÍDEO: Jiboia é capturada em rancho e devolvida à natureza em Botucatu ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/motorista-embriagado-invade-ciclofaixa-atropela-e-mata-vendedor-ambulante-em-guaruja-no-litoral-paulista.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:11:00 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Em Mato Grosso do Sul, 45 cidades estão em emergência por causa das enchentes",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/em-mato-grosso-do-sul-45-cidades-estao-em-emergencia-por-causa-das-enchentes.ghtml",
-      "hora": "Tue, 22 Dec 2026 01:03:24 -0000",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/22/video-jiboia-e-capturada-em-rancho-e-devolvida-a-natureza-em-botucatu.ghtml",
+      "hora": "Tue, 22 Dec 2026 17:02:59 -0000",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Festival Virada Salvador terá Zona Azul de R$ 20 e mudanças no trânsito da Boca do Rio; confira esquema",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/esquema-transito-e-estacionamento-festival-virada-salvador.ghtml",
-      "hora": "Tue, 22 Dec 2026 00:58:08 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Circo Portugal terá programação especial neste final de ano ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/circo-portugal-tera-programacao-especial-neste-final-de-ano.ghtml",
-      "hora": "Tue, 22 Dec 2026 00:53:56 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça suspende concurso com 58 vagas em prefeitura e câmara de MT após questionar contratação de empresa",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/21/justica-suspende-concurso-com-58-vagas-em-prefeitura-e-camara-de-mt-apos-questionar-contratacao-de-empresa.ghtml",
-      "hora": "Tue, 22 Dec 2026 00:48:53 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Grupo do PCC suspeito de atentados a tiros e assassinato de adolescente em Boa Vista é preso",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/21/grupo-do-pcc-suspeito-de-atentados-a-tiros-e-assassinato-de-adolescente-em-boa-vista-e-preso.ghtml",
-      "hora": "Tue, 22 Dec 2026 00:47:07 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Moradores do Rio sofrem com a falta de luz dois dias depois da tempestade que atingiu a cidade",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/moradores-do-rio-sofrem-com-a-falta-de-luz-dois-dias-depois-da-tempestade-que-atingiu-a-cidade.ghtml",
-      "hora": "Tue, 22 Dec 2026 00:46:51 -0000",
-      "tema": "cultura",
       "resumo": null
     },
     {
@@ -248,67 +248,83 @@
       "resumo": null
     },
     {
-      "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+      "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 15:46:38 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 15:12:21 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como está a vida na Arábia Saudita sob ataque dos houthis",
+      "titulo": "Entenda a investigação contra Flávio Bolsonaro e o advogado Willer Tomaz",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 22:21:45 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 16:22:32 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O que aconteceu com meninas que pediam igualdade em 1971: 'Melhores trabalhos da BBC são feitos por homens'",
+      "titulo": "A infame história dos zoológicos humanos na Europa",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/c6kgg2rmyrzro?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 21:32:35 GMT",
+      "link": "https://www.bbc.com/portuguese/watch/cqrkkdn31rzxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 16:22:10 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "A família escocesa que usa a mesma árvore de Natal há 116 anos",
+      "titulo": "'Por que escolhi passar o Natal sozinha'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck1eepxjl80jo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 20:26:31 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 15:59:42 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como 23 judeus expulsos de Recife fundaram a comunidade judaica de Nova York",
+      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckjrrdxg0j74o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 18:00:58 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Carpinejar: Estamos mais casados com o celular do que com o outro",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 16:06:29 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "'Mergulhou nas profundezas da depravação': Britânico que dopava e abusava da esposa é condenado à prisão perpétua",
+      "titulo": "Dona de creche é informada que seu guaxinim de estimação matou criança",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqr77rk3dyzro?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 17:18:03 GMT",
+      "link": "https://www.bbc.com/portuguese/watch/ckq66477r0v6o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 16:04:56 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Livro de Jó: como texto bíblico escrito há 2,5 mil anos combate ideia de teologia da prosperidade",
+      "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck3rrdezx3w8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 19:31:54 GMT",
-      "tema": "cultura",
+      "link": "https://www.bbc.com/portuguese/articles/cwvgglegvx02o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 13:58:31 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como a matemática pode nos ajudar a embrulhar presentes melhor",
+      "titulo": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c64ggljzz3j7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 22:13:24 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c69w90ryyjw7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 11:49:16 GMT",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmd66qyndl83o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 14:00:48 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -317,14 +333,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cr742el3xw87o?at_medium=RSS&at_campaign=rss",
       "hora": "Mon, 21 Dec 2026 09:12:41 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 16:21:40 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
@@ -357,14 +365,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 17 Dec 2026 23:37:09 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 16 Dec 2026 11:18:01 GMT",
-      "tema": "brasil",
       "resumo": null
     }
   ]
