@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-23T01:01:58.758Z",
+  "gerado_em": "2026-12-23T17:00:50.796Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 34,
-    "min": 21.6,
-    "chuva": 71
+    "max": 34.4,
+    "min": 21,
+    "chuva": 94
   },
   "noticias": [
     {
-      "titulo": "Papa Leão XIV escolhe o cardeal Sérgio da Rocha como novo arcebispo metropolitano de São Paulo",
+      "titulo": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/papa-leao-xiv-escolhe-o-cardeal-sergio-da-rocha-novo-arcebispo-metropolitano-de-sao-paulo.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:55:04 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Rede de supermercados abre 73 vagas temporárias para o período de fim de ano na Bahia ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/22/vagas-rede-de-supermercados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:55:04 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/resumao-diario-do-jn-pf-investiga-flavio-bolsonaro-e-willer-tomaz-por-lavagem-de-dinheiro-em-plataformas-de-apostas-brasil-e-eua-fecham-acordo-para-retomar-negociacoes-sobre-economia-e-crime-organizado.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:51:43 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Dois homens morrem em confronto com a polícia, em Quixeré",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/dois-homens-morrem-em-confronto-pm-quixere.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:49:43 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Restaurantes do Povo terão cardápios especiais nas vésperas de Natal e Ano-Novo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/restaurantes-do-povo-terao-cardapios-especiais-nas-vesperas-de-natal-e-ano-novo.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:47:02 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Fux critica Gilmar Mendes em votação que tenta colocar fim a guerra de liminares no STF",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/fux-critica-gilmar-mendes-em-votacao-que-tenta-colocar-fim-a-guerra-de-liminares-no-stf.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:44:15 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Ida de Mosquini para o governo pode levar Márcio Freitas à Câmara dos Deputados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/22/ida-de-mosquini-para-o-governo-pode-levar-marcio-freitas-a-camara-dos-deputados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:41:22 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:53:44 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Mortes no 2º Distrito de Rio Branco estão ligadas a rixa entre facções, reconhece diretor da Sejusp",
+      "titulo": "Investigação revela esquema de venda de armas legalizadas para abastecer facções criminosas no ES e no RJ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/22/mortes-no-2o-distrito-de-rio-branco-estao-ligadas-a-rixas-entre-faccoes-reconhece-diretor-da-sejusp.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:30:00 -0000",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/investigacao-revela-esquema-de-venda-de-armas-legalizadas-para-abastecer-faccoes-criminosas-no-es-e-no-rj.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:51:32 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Seis integrantes da equipe médica de Maradona são condenados pela morte do ex-jogador de futebol",
+      "titulo": "Onda de calor: Inmet emite aviso de grande perigo para áreas de 12 estados e do DF; veja lista",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/seis-integrantes-da-equipe-medica-de-maradona-sao-condenados-pela-morte-do-ex-jogador-de-futebol.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:27:42 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/23/onda-de-calor-inmet-emite-aviso-de-grande-perigo-para-areas-de-12-estados-e-do-df-veja-lista.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:51:30 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
+      "titulo": "Dosimetria: Moraes já recalculou pena de 280 condenados por atos golpistas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:26:52 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Timemania hoje: resultado do concurso 2484 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/timemania/noticia/2026/12/22/timemania-hoje-resultado-do-concurso-2484-e-numeros-sorteados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:25:57 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/23/dosimetria-moraes-ja-recalculou-pena-de-280-condenados-por-atos-golpistas.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:50:42 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Lotofácil hoje: resultado do concurso 3861 e números sorteados",
+      "titulo": "'Eu ouvia música em preto e branco':\nprofessor que não escutava sons agudos encontra na música profissão e forma de se comunicar",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/22/lotofacil-hoje-resultado-do-concurso-3861-e-numeros-sorteados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:25:55 -0000",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/23/eu-ouvia-musica-em-preto-e-branco-professor-que-nao-escutava-sons-agudos-encontra-na-musica-profissao-e-forma-de-se-comunicar.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:48:37 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "PM tem prisão decretada pela Justiça após confessar ataque a tiros que matou advogado em Itabuna ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/23/pm-tem-prisao-decretada-em-itabuna.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:47:01 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEO: Drone da polícia filma perseguição a suspeito de tentativa de homicídio no Paraná",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/23/video-drone-da-policia-filma-perseguicao-a-suspeito-de-tentativa-de-homicidio-no-parana.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:46:46 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "AO VIVO: Assista ao JAC1 com Murilo Lima",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:38:54 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Dia de Sorte hoje: resultado do concurso 1379 e números sorteados",
+      "titulo": "VÍDEOS: Bom Dia Acre desta quarta-feira, 23 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/22/dia-de-sorte-hoje-resultado-do-concurso-1379-e-numeros-sorteados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:25:48 -0000",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-bom-dia-acre-desta-quarta-feira-23-de-dezembro-de-2026.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:37:40 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Quina hoje: resultado do concurso 7193 e números sorteados",
+      "titulo": "Rio sanciona lei que cria taxa para turistas; entenda quem paga, valores e isenções",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/quina/noticia/2026/12/22/quina-hoje-resultado-do-concurso-7193-e-numeros-sorteados.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:25:37 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-sanciona-lei-que-cria-taxa-para-turistas.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:34:47 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Vice-prefeito suspeito de agredir companheira tem prisão preventiva revogada pela Justiça no PI",
+      "titulo": "Sabrina Sato e Nicolas Prattes: relembre a trajetória do casal até o nascimento do 1º filho",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/22/vice-prefeito-prisao-revogada.ghtml",
-      "hora": "Wed, 23 Dec 2026 00:25:08 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/pop-arte/noticia/2026/12/23/sabrina-sato-e-nicolas-prattes-relembre-a-trajetoria-do-casal-ate-o-nascimento-do-1o-filho.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:33:02 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Operações contra crimes virtuais no AP apreenderam mais de R$ 13 milhões em 2026; polícia mira estrutura financeira de quadrilhas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/23/operacoes-contra-crimes-virtuais-no-ap-apreenderam-mais-de-r-13-milhoes-em-2026-policia-mira-estrutura-financeira-de-quadrilhas.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:31:28 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Novas manchas de óleo são encontradas na Via Costeira, em Natal",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/23/novas-manchas-oleo-encontradas-via-costeira-natal.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:31:02 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Pagamento de 2 mil servidores da Seduc-PI é devolvido pelo banco",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/pagamento-servidores-seduc-devolvido-banco.ghtml",
+      "hora": "Wed, 23 Dec 2026 16:30:29 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -248,11 +240,51 @@
       "resumo": null
     },
     {
-      "titulo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+      "titulo": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 23:52:20 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 08:30:11 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "A trágica história por trás de uma das mais famosas canções de Natal",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg2zzn5231o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 11:32:15 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Como surgiu a crença na virgindade de Maria, mãe de Jesus?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c94ggr2ep5l7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 14:09:11 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck200643g6y7o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 10:43:01 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "'A onça virou instrumento de ascensão social no Pantanal', diz diretor de filme da Netflix narrado por Fernanda Torres",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqdeenzgrk8wo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 09:07:01 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm8669yzngp5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 02:32:18 GMT",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -264,19 +296,19 @@
       "resumo": null
     },
     {
-      "titulo": "Os elos do senador com Willer Tomaz, alvos de operação sobre lavagem de dinheiro",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 00:12:54 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Quem foram Joaquim e Ana, os avós de Jesus e pais de Maria?",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cq1mm9e7g8eyo?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 22 Dec 2026 20:17:30 GMT",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 23:52:20 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -288,42 +320,18 @@
       "resumo": null
     },
     {
-      "titulo": "Entenda a investigação contra Flávio e advogado Willer Tomaz",
+      "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 00:12:54 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 23 Dec 2026 00:13:18 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que o Canadá está pedindo à população que guarde dinheiro em espécie? ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr5yyjlj5d0po?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 17:27:27 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Escolhi passar o Natal sozinha para me concentrar em mim mesma'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 15:59:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A infame história dos zoológicos humanos na Europa",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cqrkkdn31rzxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 16:22:10 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -336,27 +344,11 @@
       "resumo": null
     },
     {
-      "titulo": "Carpinejar: 'Nos acostumamos a priorizar falar com alguém no celular do que com quem está na nossa frente'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 16:06:29 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 18 Dec 2026 19:41:21 GMT",
       "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 12:03:05 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
