@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-24T01:10:15.294Z",
+  "gerado_em": "2026-12-24T17:01:27.705Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 34.7,
-    "min": 21,
-    "chuva": 94
+    "max": 35.9,
+    "min": 22.6,
+    "chuva": 59
   },
   "noticias": [
     {
-      "titulo": "Clint Eastwood, ator e diretor americano, morre aos 96 anos",
+      "titulo": "Enredo e Samba: Imperatriz Leopoldinense aposta no maracatu e no mistério de uma calunga ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/clint-eastwood-ator-e-diretor-americano-morre-aos-96-anos.ghtml",
-      "hora": "Thu, 24 Dec 2026 01:01:39 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/24/enredo-e-samba-imperatriz-leopoldinense-aposta-no-maracatu-e-no-misterio-de-uma-calunga.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:55:31 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "Mulher é espancada e morta durante desentendimento com homem em Fortaleza; suspeito é preso ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/mulher-e-espancada-e-morta-durante-desentendimento.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:51:08 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Com queda da malária e dengue, Amazonas amplia vacinação e enfrenta seca e sarampo na fronteira em 2026",
+      "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/23/com-queda-da-malaria-e-dengue-amazonas-amplia-vacinacao-e-enfrenta-seca-e-sarampo-na-fronteira-em-2026.ghtml",
-      "hora": "Thu, 24 Dec 2026 01:00:41 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Moradores de vários bairros de Itaperuna enfrentam falta d'água há três meses",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/23/moradores-de-varios-bairros-de-itaperuna-enfrentam-falta-dagua-ha-tres-meses.ghtml",
-      "hora": "Thu, 24 Dec 2026 01:00:01 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta quarta-feira, 23 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-quarta-feira-23-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:58:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Secretário de saúde é afastado após ser flagrado durante confusão em praça no Acre",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/23/video-secretario-de-saude-e-afastado-apos-ser-flagrado-durante-confusao-em-praca-no-acre.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:53:14 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "+Milionária hoje: resultado do concurso 418 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/milionaria/noticia/2026/12/23/milionaria-hoje-resultado-do-concurso-418-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:51:06 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dia de Sorte hoje: resultado do concurso 1380 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/23/dia-de-sorte-hoje-resultado-do-concurso-1380-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:51:06 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Super Sete hoje: resultado do concurso 938 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/super-sete/noticia/2026/12/23/super-sete-hoje-resultado-do-concurso-938-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:50:57 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lotomania hoje: resultado do concurso 3015 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/23/lotomania-hoje-resultado-do-concurso-3015-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:50:57 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lotofácil hoje: resultado do concurso 3862 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/23/lotofacil-hoje-resultado-do-concurso-3862-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:50:53 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dupla Sena hoje: resultado do concurso 3048 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dupla-sena/noticia/2026/12/23/dupla-sena-hoje-resultado-do-concurso-3048-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:50:43 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Quina hoje: resultado do concurso 7194 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/quina/noticia/2026/12/23/quina-hoje-resultado-do-concurso-7194-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:50:42 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Pesquisa mostra que 4 em cada 10 consumidores adiam compras como estratégia para conseguir preços melhores",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/pesquisa-mostra-que-4-em-cada-10-consumidores-adiam-compras-como-estrategia-para-conseguir-precos-melhores.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:47:52 -0000",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/justica-decreta-prisao-de-responsavel-por-obra-irregular-ao-lado-de-imovel-que-desabou-e-matou-tres-pessoas-em-franco-da-rocha.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:50:33 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Resumão diário do JN: Quinze estados começam a enfrentar onda de calor; Mato Grosso do Sul confirma duas mortes após forte chuva; morre o ator e diretor Clint Eastwood ",
+      "titulo": "Tribo de Jah, 'O Pagode Taí' e Ribeira Boêmia: veja agenda cultural do fim de semana em Natal",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/resumao-diario-do-jn-quinze-estados-comecam-a-enfrentar-onda-de-calor-mato-grosso-do-sul-confirma-duas-mortes-apos-forte-chuva-morre-o-ator-e-diretor-clint-eastwood.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:47:35 -0000",
-      "tema": "sp",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/o-que-fazer-em-natal-e-regiao/noticia/2026/12/24/tribo-de-jah-o-pagode-tai-e-ribeira-boemia-veja-agenda-cultural-do-fim-de-semana-em-natal.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:49:51 -0000",
+      "tema": "entretenimento",
       "resumo": null
     },
     {
-      "titulo": "Resultados das Loterias Caixa",
+      "titulo": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Thu, 24 Dec 2026 00:46:16 -0000",
+      "link": "https://g1.globo.com/ciencia/noticia/2026/12/24/o-que-pode-ter-sido-a-estrela-de-natal-e-o-que-a-ciencia-diz-a-respeito.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:48:39 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:45:19 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Ataque a tiros em barbearia deixa três feridos em João Pessoa; VÍDEO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/24/ataque-a-tiros-em-barbearia-deixa-tres-feridos-em-joao-pessoa-video.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:45:11 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Incêndio no Hospital Macrorregional de Coroatá obriga transferência de pacientes no MA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/24/incendio-hospital-coroata-transferencia-pacientes-ma.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:40:36 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "AO VIVO: Assista ao JAC 1 com Eldérico Silva",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac-1-com-elderico-silva.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:32:40 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mulher é presa no Galeão com 75 cápsulas de cocaína no corpo ao tentar embarcar para Paris",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/mulher-e-presa-no-galeao.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:25:48 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Projeto Árvore Solidária arrecada mais de 500 kg de alimentos e 200 brinquedos em Divinópolis",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/24/projeto-arvore-solidaria-arrecada-mais-de-500-kg-de-alimentos-e-200-brinquedos-em-divinopolis.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:23:55 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEO: Tempestade destrói silos, danifica tratores e arranca telhado na zona rural de Dom Pedrito, no Sul do RS",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/vento-temporal-tempestade-danos-rs.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:23:34 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Motorista morre após carro capotar em curva na LMG-798, em Uberaba",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/24/motorista-morre-apos-carro-capotar-em-curva-na-lmg-798-em-uberaba.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:20:38 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Rabanada com laranja, cardamomo e mel: confira receitas diferentes para inovar no Natal",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/12/24/rabanada-com-laranja-cardamomo-e-mel-confira-receitas-diferentes-para-inovar-na-ceia-de-natal.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:20:05 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Cidade do Piauí que registrou 42,9 °C teve umidade do ar de apenas 13%, segundo Inmet",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/24/cidade-piaui-umidade.ghtml",
+      "hora": "Thu, 24 Dec 2026 16:19:35 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -248,7 +248,87 @@
       "resumo": null
     },
     {
-      "titulo": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
+      "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 09:49:03 GMT",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqrkk4m4dnr2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 16:38:29 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 15:44:23 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqy4j38w2rljo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 15:25:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c83vvlk52353o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 13:40:17 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Não vamos refazer os filmes', diz ator da nova série de 'Harry Potter'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cw800l3zv52yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 16:55:06 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 11:18:31 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Última e maior superlua desde 2019 ilumina o céu ao redor do mundo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c61mmlp1kevxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 10:44:45 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem são os cristãos que não comemoram o Natal?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqj99jkgr8ego?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 10:15:19 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr3wwpnxzn1vo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 18:11:34 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula anuncia leva de ministros petistas: quem são os nomes que vão compor novo mandato do presidente",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 23 Dec 2026 19:10:53 GMT",
@@ -264,22 +344,6 @@
       "resumo": null
     },
     {
-      "titulo": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 19:35:46 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "O que Brasil pode aprender com técnica chinesa ancestral que substitui o ar-condicionado",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cvzeege7l6exo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 18:54:32 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o?at_medium=RSS&at_campaign=rss",
@@ -288,43 +352,11 @@
       "resumo": null
     },
     {
-      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+      "titulo": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr3wwpnxzn1vo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 18:11:34 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O estudante que matou menina, foi absolvido por insanidade e agora é processado pela mãe dela",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckpqrr5xxnleo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 17:57:00 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A trágica história por trás de uma das mais famosas canções de Natal",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6vg2zzn5231o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 11:32:15 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Como surgiu a crença na virgindade de Maria, mãe de Jesus?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c94ggr2ep5l7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 14:09:11 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck200643g6y7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 10:43:01 GMT",
-      "tema": "cultura",
+      "link": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 23 Dec 2026 19:35:46 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -332,38 +364,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 23 Dec 2026 00:12:54 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 00:13:18 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr742el3xw87o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 21 Dec 2026 09:12:41 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 18 Dec 2026 19:41:21 GMT",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "A corrida por vacina de mpox com surto e novas mortes: 'Não é desespero, mas preocupação'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 17 Dec 2026 23:37:09 GMT",
       "tema": "mundo",
       "resumo": null
     }
