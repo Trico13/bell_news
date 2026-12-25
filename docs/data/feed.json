@@ -1,130 +1,130 @@
 {
-  "gerado_em": "2026-12-24T17:01:27.705Z",
+  "gerado_em": "2026-12-25T01:04:27.005Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 35.9,
+    "max": 37.1,
     "min": 22.6,
-    "chuva": 59
+    "chuva": 41
   },
   "noticias": [
     {
-      "titulo": "Enredo e Samba: Imperatriz Leopoldinense aposta no maracatu e no mistério de uma calunga ",
+      "titulo": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/24/enredo-e-samba-imperatriz-leopoldinense-aposta-no-maracatu-e-no-misterio-de-uma-calunga.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:55:31 -0000",
-      "tema": "entretenimento",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:55:34 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Mulher é espancada e morta durante desentendimento com homem em Fortaleza; suspeito é preso ",
+      "titulo": "Calor em São Paulo bate recorde pelo terceiro dia e desafia motoboys",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/mulher-e-espancada-e-morta-durante-desentendimento.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:51:08 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/justica-decreta-prisao-de-responsavel-por-obra-irregular-ao-lado-de-imovel-que-desabou-e-matou-tres-pessoas-em-franco-da-rocha.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:50:33 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/calor-em-sao-paulo-bate-recorde-pelo-terceiro-dia-e-desafia-motoboys.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:48:30 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Tribo de Jah, 'O Pagode Taí' e Ribeira Boêmia: veja agenda cultural do fim de semana em Natal",
+      "titulo": "Natal reúne histórias de esperança e solidariedade em hospitais e nas ruas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rn/rio-grande-do-norte/o-que-fazer-em-natal-e-regiao/noticia/2026/12/24/tribo-de-jah-o-pagode-tai-e-ribeira-boemia-veja-agenda-cultural-do-fim-de-semana-em-natal.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:49:51 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ciencia/noticia/2026/12/24/o-que-pode-ter-sido-a-estrela-de-natal-e-o-que-a-ciencia-diz-a-respeito.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:48:39 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-reune-historias-de-esperanca-e-solidariedade-em-hospitais-e-nas-ruas.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:43:04 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+      "titulo": "Projeto aprovado no Congresso pode reduzir em dois terços o número de vagas para jovens aprendizes",
       "fonte": "G1",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:45:19 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/projeto-aprovado-no-congresso-pode-reduzir-em-dois-tercos-o-numero-de-vagas-para-jovens-aprendizes.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:37:16 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:27:10 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:23:59 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 24 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-24-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:23:58 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Ataque a tiros em barbearia deixa três feridos em João Pessoa; VÍDEO",
+      "titulo": "Justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/24/ataque-a-tiros-em-barbearia-deixa-tres-feridos-em-joao-pessoa-video.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:45:11 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/justica-decreta-prisao-de-suspeito-apos-deslizamento-matar-tres-pessoas-em-sp.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:19:09 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Mãe e filha morrem em acidente em rodovia no interior do TO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/24/mae-e-filha-morrem-em-acidente-na-to-164-no-interior-do-tocantins.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:14:56 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Incêndio no Hospital Macrorregional de Coroatá obriga transferência de pacientes no MA",
+      "titulo": "Sensores e drones monitoram riscos de enchentes e deslizamentos no RS",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/24/incendio-hospital-coroata-transferencia-pacientes-ma.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:40:36 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/sensores-e-drones-monitoram-riscos-de-enchentes-e-deslizamentos-no-rs.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:06:24 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "AO VIVO: Assista ao JAC 1 com Eldérico Silva",
+      "titulo": "Chuvas em Mato Grosso do Sul deixam quase mil pessoas fora de casa e bloqueiam rodovias",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac-1-com-elderico-silva.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:32:40 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/chuvas-em-mato-grosso-do-sul-deixam-quase-mil-pessoas-fora-de-casa-e-bloqueiam-rodovias.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:01:04 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Barco bate em tora de madeira durante viagem para Codajás e assusta passageiros no Amazonas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/barco-bate-em-tora-de-madeira-durante-viagem-para-codajas-e-assusta-passageiros-no-amazonas.ghtml",
+      "hora": "Fri, 25 Dec 2026 00:00:26 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Mulher é presa no Galeão com 75 cápsulas de cocaína no corpo ao tentar embarcar para Paris",
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta quinta-feira, 24 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/mulher-e-presa-no-galeao.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:25:48 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Projeto Árvore Solidária arrecada mais de 500 kg de alimentos e 200 brinquedos em Divinópolis",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/24/projeto-arvore-solidaria-arrecada-mais-de-500-kg-de-alimentos-e-200-brinquedos-em-divinopolis.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:23:55 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: Tempestade destrói silos, danifica tratores e arranca telhado na zona rural de Dom Pedrito, no Sul do RS",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/vento-temporal-tempestade-danos-rs.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:23:34 -0000",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-quinta-feira-24-de-dezembro-de-2026.ghtml",
+      "hora": "Thu, 24 Dec 2026 23:57:33 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Motorista morre após carro capotar em curva na LMG-798, em Uberaba",
+      "titulo": "Fumaça de queimadas encobre Santarém, no Pará, e deixa qualidade do ar em nível péssimo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/24/motorista-morre-apos-carro-capotar-em-curva-na-lmg-798-em-uberaba.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:20:38 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/fumaca-de-queimadas-encobre-santarem-no-para-e-deixa-qualidade-do-ar-em-nivel-pessimo.ghtml",
+      "hora": "Thu, 24 Dec 2026 23:52:05 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Rabanada com laranja, cardamomo e mel: confira receitas diferentes para inovar no Natal",
+      "titulo": "Carro cai de viaduto e deixa vítima ferida na rodovia Campinas-Mogi, em Mogi Mirim",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/12/24/rabanada-com-laranja-cardamomo-e-mel-confira-receitas-diferentes-para-inovar-na-ceia-de-natal.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:20:05 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cidade do Piauí que registrou 42,9 °C teve umidade do ar de apenas 13%, segundo Inmet",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/24/cidade-piaui-umidade.ghtml",
-      "hora": "Thu, 24 Dec 2026 16:19:35 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/24/carro-cai-viaduto-deixa-vitima-ferida-rodovia-campinas-mogi.ghtml",
+      "hora": "Thu, 24 Dec 2026 23:39:21 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,11 +248,27 @@
       "resumo": null
     },
     {
+      "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 18:21:11 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 24 Dec 2026 09:49:03 GMT",
       "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões ",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 24 Dec 2026 17:05:54 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -288,14 +304,6 @@
       "resumo": null
     },
     {
-      "titulo": "'Não vamos refazer os filmes', diz ator da nova série de 'Harry Potter'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cw800l3zv52yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 16:55:06 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
       "titulo": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo?at_medium=RSS&at_campaign=rss",
@@ -316,14 +324,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqj99jkgr8ego?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 24 Dec 2026 10:15:19 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr3wwpnxzn1vo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 18:11:34 GMT",
       "tema": "mundo",
       "resumo": null
     },
