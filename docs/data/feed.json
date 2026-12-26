@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-26T00:54:14.318Z",
+  "gerado_em": "2026-12-26T16:01:29.901Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 36.9,
-    "min": 23.1,
-    "chuva": 94
+    "max": 36.6,
+    "min": 23.7,
+    "chuva": 20
   },
   "noticias": [
     {
-      "titulo": "No verão, calor e maior exposição à radiação solar interferem na rotina de profissionais que trabalham ao ar livre ",
+      "titulo": "VÍDEOS: JL1 de sábado, 26 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-verao-calor-e-maior-exposicao-a-radiacao-solar-interferem-na-rotina-de-profissionais-que-trabalham-ao-ar-livre.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:45:52 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Tempestade derruba muro e destrói parte de sala de casa em Campinas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/tempestade-derruba-muro-destroi-parte-sala-casa-campinas.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:37:38 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "No Pará, fumaça se espalha por cidades que ficam a 300 km dos focos das queimadas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-para-fumaca-se-espalha-por-cidades-que-ficam-a-300-km-dos-focos-das-queimadas.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:28:36 -0000",
+      "link": "https://g1.globo.com/pa/para/edicao/2026/12/26/videos-jl1-de-sabado-26-de-dezembro-de-2026.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:53:28 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta sexta-feira, 25 de dezembro de 2026",
+      "titulo": "Morre aos 96 anos Rogério Márcico, dublador do Barney de 'Os Flintstones' e ator de 'O Rei do Gado' e 'Chiquititas'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-sexta-feira-25-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:25:47 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/26/morre-aos-96-anos-rogerio-marcico-dublador-do-barney-de-os-flintstones-e-ator-de-o-rei-do-gado-e-chiquititas.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:53:13 -0000",
+      "tema": "entretenimento",
       "resumo": null
     },
     {
-      "titulo": "Incêndio atinge lar de idosos, deixa 13 mortos e outras vítimas feridas no Litoral Norte de SC ",
+      "titulo": "Operação na Terra Yanomami destrói motores, balsa e causa prejuízo de R$ 4,5 milhões ao garimpo ilegal em RR",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/incendio-lar-de-idosos-mortos-feridos-litoral-norte-sc.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:23:34 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Inundações comprometem o tratamento e a distribuição de água a moradores do MS",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/inundacoes-comprometem-o-tratamento-e-a-distribuicao-de-agua-a-moradores-do-mato-grosso-do-sul.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:17:29 -0000",
+      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/operacao-na-terra-yanomami-destroi-motores-balsa-e-causa-prejuizo-de-r-45-milhoes-ao-garimpo-ilegal-em-rr.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:52:31 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta sexta-feira, 25 de dezembro de 2026",
+      "titulo": "Incêndio atinge leito de oncologia do Hospital Macrorregional de Caxias; ninguém fica ferido",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-feira-25-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:15:58 -0000",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/26/incendio-hospital-macrorregional-caxias-ma.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:51:56 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Nuvem de poeira chama atenção durante chegada de temporal em Santa Bárbara d'Oeste",
+      "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/video-nuvem-de-poeira-chama-atencao-durante-chegada-de-temporal-em-santa-barbara-doeste.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:12:28 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:09:38 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "No Rio Grande do Sul, impactos dos temporais vão da produção agrícola ao Natal das famílias",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-rio-grande-do-sul-impactos-dos-temporais-vao-da-producao-agricola-ao-natal-das-familias.ghtml",
-      "hora": "Sat, 26 Dec 2026 00:04:05 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Com 16 metros, árvore de Natal de crochê de Cambuci impressiona e pode estar entre as maiores do país, segundo organização",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/25/com-16-metros-arvore-de-natal-de-croche-de-cambuci-impressiona-e-pode-estar-entre-as-maiores-do-pais-segundo-organizacao.ghtml",
-      "hora": "Fri, 25 Dec 2026 23:57:40 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/efeitos-da-onda-de-calor-aumentam-media-diaria-de-consumidores-que-ficaram-sem-luz-no-brasil-em-dezembro.ghtml",
-      "hora": "Fri, 25 Dec 2026 23:52:59 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:50:31 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "VÍDEO: Pacientes e servidores recebem ceia de Natal em hospital do Acre",
+      "titulo": "Projeto em Salto oferece acompanhamento e ensaio fotográfico gratuito para gestantes",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/25/video-pacientes-e-servidores-recebem-ceia-de-natal-em-hospital-do-acre.ghtml",
-      "hora": "Fri, 25 Dec 2026 23:46:08 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/projeto-em-salto-oferece-acompanhamento-e-ensaio-fotografico-gratuito-para-gestantes.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:49:50 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "\nO cerco internacional aos óculos inteligentes da Meta",
+      "titulo": "PM atira durante confusão com três mulheres na Rua Augusta; elas denunciam racismo e homofobia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
-      "hora": "Fri, 25 Dec 2026 23:42:21 -0000",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/pm-atira-durante-confusao-com-tres-mulheres-na-rua-augusta-elas-denunciam-racismo-e-homofobia.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:49:26 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Motorista dorme ao volante e bate carro contra mureta na Avenida Cristiano Machado, em BH",
+      "titulo": "Betim proíbe banho, pesca, festas e outras atividades na represa Vargem das Flores até 3 de janeiro",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/motorista-dorme-ao-volante-e-bate-carro-contra-mureta-na-avenida-cristiano-machado-em-bh.ghtml",
-      "hora": "Fri, 25 Dec 2026 23:34:50 -0000",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/betim-proibe-banho-pesca-e-festas-na-represa-vargem-das-flores-ate-3-de-janeiro.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:48:51 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Manchas de óleo voltam a aparecer na Via Costeira e são encontradas em praia de Nísia Floresta",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/26/manchas-de-oleo-voltam-a-aparecer-na-via-costeira-e-sao-encontradas-em-praia-de-nisia-floresta.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:44:23 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "'Confundiram com bebê reborn', diz mulher sobre desespero ao socorrer menina de 8 meses após acidente em rodovia de SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/26/confundiram-com-bebe-reborn-diz-mulher-sobre-desespero-ao-socorrer-menina-de-8-meses-apos-acidente-em-rodovia-de-sp.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:44:19 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Peixes nas ruas, pai e filho mortos no mar e caminhão desgovernado: as mais lidas da semana no g1 Sul de Minas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/26/top-3-as-mais-lidas-da-semana-no-g1-sul-de-minas.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:43:56 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mogi-Bertioga registra acidente entre duas motos e lentidão neste sábado",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/26/mogi-bertioga-registra-acidente-entre-duas-motos-e-lentidao-neste-sabado.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:43:52 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Israel bombardear Gaza após o Natal, e ataques matam 8, incluindo uma criança ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:43:01 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Após o Natal, cresce o volume de lixo acumulado nas ruas do Rio durante crise de coleta ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/rio-vive-crise-de-coleta-lixo.ghtml",
+      "hora": "Sat, 26 Dec 2026 15:42:59 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
@@ -248,6 +240,54 @@
       "resumo": null
     },
     {
+      "titulo": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 09:34:24 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 10:42:02 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6pww2pr0r7yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 14:53:43 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Mais sombrio e engraçado': O que dizem fãs e críticos de Harry Potter sobre nova série",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw4ggl9xj130o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 11:34:25 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Babuínos majestosos e uma elefanta em luto: as melhores fotos da natureza de 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv0llw6pdenxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 15:54:49 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cxnvv364gnjdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 12:41:13 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
       "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
@@ -264,14 +304,6 @@
       "resumo": null
     },
     {
-      "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 10:37:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
@@ -280,42 +312,10 @@
       "resumo": null
     },
     {
-      "titulo": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
+      "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1wwqqre5zwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 19:00:24 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "De lenda medieval a 'Harry Potter': a verdadeira história de Nicolas Flamel e da pedra filosofal",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm899xx08d03o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 16:41:21 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmvggpl1yd73o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 12:15:53 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A ligação histórica entre o El Niño e o Natal",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw8r78y4z331o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 13:52:31 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 18:21:11 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 25 Dec 2026 10:37:42 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -357,14 +357,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 23 Dec 2026 19:35:46 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 00:12:54 GMT",
-      "tema": "mundo",
       "resumo": null
     }
   ]
