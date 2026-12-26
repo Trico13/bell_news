@@ -1,129 +1,129 @@
 {
-  "gerado_em": "2026-12-25T17:03:32.709Z",
+  "gerado_em": "2026-12-26T00:54:14.318Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 37,
+    "max": 36.9,
     "min": 23.1,
-    "chuva": 79
+    "chuva": 94
   },
   "noticias": [
     {
-      "titulo": "Festas natalinas, Bell Marques, Mikael Santos e mais: veja o que fazer em SE neste fim de semana",
+      "titulo": "No verão, calor e maior exposição à radiação solar interferem na rotina de profissionais que trabalham ao ar livre ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/25/festas-natalinas-bell-marques-mikael-santos-e-mais-veja-o-que-fazer-em-se-neste-fim-de-semana.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:59:47 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-verao-calor-e-maior-exposicao-a-radiacao-solar-interferem-na-rotina-de-profissionais-que-trabalham-ao-ar-livre.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:45:52 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Colisão frontal entre moto e carreta deixa dois homens mortos na BR-251",
+      "titulo": "Tempestade derruba muro e destrói parte de sala de casa em Campinas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/25/colisao-frontal-entre-moto-e-carreta-deixa-dois-homens-mortos-na-br-251.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:52:05 -0000",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/tempestade-derruba-muro-destroi-parte-sala-casa-campinas.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:37:38 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "No Pará, fumaça se espalha por cidades que ficam a 300 km dos focos das queimadas",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-para-fumaca-se-espalha-por-cidades-que-ficam-a-300-km-dos-focos-das-queimadas.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:28:36 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta sexta-feira, 25 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:51:47 -0000",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-sexta-feira-25-de-dezembro-de-2026.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:25:47 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Incêndio atinge lar de idosos, deixa 13 mortos e outras vítimas feridas no Litoral Norte de SC ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/incendio-lar-de-idosos-mortos-feridos-litoral-norte-sc.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:23:34 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Inundações comprometem o tratamento e a distribuição de água a moradores do MS",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/inundacoes-comprometem-o-tratamento-e-a-distribuicao-de-agua-a-moradores-do-mato-grosso-do-sul.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:17:29 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição de sexta-feira, 25 de dezembro de 2026",
+      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta sexta-feira, 25 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/edicao/2026/12/25/videos-jornal-anhanguera-1-edicao-de-sexta-feira-25-de-dezembro-de-2026.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:51:20 -0000",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-feira-25-de-dezembro-de-2026.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:15:58 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Moradora de Taubaté vence campanha Natal Iluminado da TV Vanguarda",
+      "titulo": "VÍDEO: Nuvem de poeira chama atenção durante chegada de temporal em Santa Bárbara d'Oeste",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/25/moradora-de-taubate-vence-campanha-natal-iluminado-da-tv-vanguarda.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:48:10 -0000",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/video-nuvem-de-poeira-chama-atencao-durante-chegada-de-temporal-em-santa-barbara-doeste.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:12:28 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Com calorão e pousadas lotadas, praia de água doce em Rifaina vira refúgio de turistas no interior de SP",
+      "titulo": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/25/com-calorao-e-pousadas-lotadas-praia-de-agua-doce-em-rifaina-vira-refugio-de-turistas-no-interior-de-sp.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:45:53 -0000",
-      "tema": "entretenimento",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:09:38 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Explosão seguida de incêndio atinge padaria e deixa uma pessoa ferida em MG",
+      "titulo": "No Rio Grande do Sul, impactos dos temporais vão da produção agrícola ao Natal das famílias",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/25/explosao-padaria-em-botelhos-mg.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:41:17 -0000",
-      "tema": "mundo",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/no-rio-grande-do-sul-impactos-dos-temporais-vao-da-producao-agricola-ao-natal-das-familias.ghtml",
+      "hora": "Sat, 26 Dec 2026 00:04:05 -0000",
+      "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Amigo tentou afastar turista de confusão duas vezes antes que fosse espancado até a morte, diz polícia",
+      "titulo": "Com 16 metros, árvore de Natal de crochê de Cambuci impressiona e pode estar entre as maiores do país, segundo organização",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/amigo-tentou-afastar-turista-de-confusao-duas-vezes-antes-que-fosse-espancado-ate-a-morte-diz-policia.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:40:26 -0000",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/25/com-16-metros-arvore-de-natal-de-croche-de-cambuci-impressiona-e-pode-estar-entre-as-maiores-do-pais-segundo-organizacao.ghtml",
+      "hora": "Fri, 25 Dec 2026 23:57:40 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/efeitos-da-onda-de-calor-aumentam-media-diaria-de-consumidores-que-ficaram-sem-luz-no-brasil-em-dezembro.ghtml",
+      "hora": "Fri, 25 Dec 2026 23:52:59 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Em meio à onda de calor, moradores de Ribeirão das Neves enfrentam falta de água há uma semana",
+      "titulo": "VÍDEO: Pacientes e servidores recebem ceia de Natal em hospital do Acre",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/em-meio-a-onda-de-calor-moradores-de-ribeirao-das-neves-enfrentam-falta-de-agua.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:38:47 -0000",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/25/video-pacientes-e-servidores-recebem-ceia-de-natal-em-hospital-do-acre.ghtml",
+      "hora": "Fri, 25 Dec 2026 23:46:08 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Família que recebeu perus e pernil 'torrados' de panificadora tem dinheiro devolvido e faz 'churrasco de Natal' em Roraima",
+      "titulo": "\nO cerco internacional aos óculos inteligentes da Meta",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/25/familia-que-recebeu-perus-e-pernil-torrados-de-panificadora-tem-dinheiro-devolvido-e-faz-churrasco-de-natal-em-roraima.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:38:36 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
+      "hora": "Fri, 25 Dec 2026 23:42:21 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Televisão, vestido de noiva e dentadura: o que passageiros esquecem em rodoviária e aeroporto",
+      "titulo": "Motorista dorme ao volante e bate carro contra mureta na Avenida Cristiano Machado, em BH",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/televisao-vestido-de-noiva-e-dentadura-o-que-passageiros-esquecem-em-rodoviaria-e-aeroporto.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:36:27 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Polícia busca grupo suspeito de matar homem, bater carro e roubar veículos em fuga para mata em SC; VÍDEO",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/grupo-matar-homem-bater-carro-e-roubar-veiculos-fuga-mata-biguacu-video.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:35:48 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Cura espiritual': como canções ajudam a enfrentar o luto e superar perdas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/cura-espiritual-como-cancoes-ajudam-a-enfrentar-o-luto-e-superar-perdas.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:33:20 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Comprado por quase R$ 40 milhões, Expominas Juiz de Fora é transformado em Fiemg Expo Center para receber até 13 mil pessoas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/25/comprado-por-quase-r-40-milhoes-expominas-juiz-de-fora-e-transformado-em-fiemg-expo-center-para-receber-ate-13-mil-pessoas.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:32:52 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cachorro morre após atacar casal, em Goiânia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/25/cachorro-morre-apos-atacar-casal-em-goiania.ghtml",
-      "hora": "Fri, 25 Dec 2026 16:29:41 -0000",
+      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/motorista-dorme-ao-volante-e-bate-carro-contra-mureta-na-avenida-cristiano-machado-em-bh.ghtml",
+      "hora": "Fri, 25 Dec 2026 23:34:50 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -248,6 +248,22 @@
       "resumo": null
     },
     {
+      "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 25 Dec 2026 18:57:22 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 25 Dec 2026 22:09:48 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
@@ -261,6 +277,14 @@
       "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 25 Dec 2026 11:01:03 GMT",
       "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1wwqqre5zwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 25 Dec 2026 19:00:24 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -301,30 +325,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 24 Dec 2026 09:49:03 GMT",
       "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 17:05:54 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqrkk4m4dnr2o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 16:38:29 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 15:44:23 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
