@@ -1,121 +1,129 @@
 {
-  "gerado_em": "2026-12-26T16:01:29.901Z",
+  "gerado_em": "2026-12-27T00:22:35.587Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 36.6,
+    "max": 36.7,
     "min": 23.7,
-    "chuva": 20
+    "chuva": 14
   },
   "noticias": [
     {
-      "titulo": "VÍDEOS: JL1 de sábado, 26 de dezembro de 2026",
+      "titulo": "Família viajava para celebrar o Natal quando carro capotou e matou pai e filha na BR-070, diz mãe",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/26/videos-jl1-de-sabado-26-de-dezembro-de-2026.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:53:28 -0000",
+      "link": "https://g1.globo.com/go/goias/transito/noticia/2026/12/26/familia-viajava-para-celebrar-o-natal-quando-carro-capotou-e-matou-pai-e-filha-na-br-070-diz-mae.ghtml",
+      "hora": "Sun, 27 Dec 2026 00:17:47 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Morre aos 96 anos Rogério Márcico, dublador do Barney de 'Os Flintstones' e ator de 'O Rei do Gado' e 'Chiquititas'",
+      "titulo": "Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/26/morre-aos-96-anos-rogerio-marcico-dublador-do-barney-de-os-flintstones-e-ator-de-o-rei-do-gado-e-chiquititas.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:53:13 -0000",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
+      "hora": "Sun, 27 Dec 2026 00:13:13 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Ator e dublador Rogério Márcico morre aos 96 anos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/ator-e-dublador-rogerio-marcico-morre-aos-96-anos.ghtml",
+      "hora": "Sun, 27 Dec 2026 00:09:08 -0000",
       "tema": "entretenimento",
       "resumo": null
     },
     {
-      "titulo": "Operação na Terra Yanomami destrói motores, balsa e causa prejuízo de R$ 4,5 milhões ao garimpo ilegal em RR",
+      "titulo": "Presidente Lula anuncia Fátima Bezerra e Gilberto Kassab como ministros do próximo mandato",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/operacao-na-terra-yanomami-destroi-motores-balsa-e-causa-prejuizo-de-r-45-milhoes-ao-garimpo-ilegal-em-rr.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:52:31 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Incêndio atinge leito de oncologia do Hospital Macrorregional de Caxias; ninguém fica ferido",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/26/incendio-hospital-macrorregional-caxias-ma.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:51:56 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:50:31 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/presidente-lula-anuncia-fatima-bezerra-e-gilberto-kassab-como-ministros-do-proximo-mandato.ghtml",
+      "hora": "Sun, 27 Dec 2026 00:01:42 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Projeto em Salto oferece acompanhamento e ensaio fotográfico gratuito para gestantes",
+      "titulo": "Ação de vizinhos é determinante para evitar uma tragédia ainda maior em casa de repouso em SC; 7 idosos são resgatados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/projeto-em-salto-oferece-acompanhamento-e-ensaio-fotografico-gratuito-para-gestantes.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:49:50 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "PM atira durante confusão com três mulheres na Rua Augusta; elas denunciam racismo e homofobia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/pm-atira-durante-confusao-com-tres-mulheres-na-rua-augusta-elas-denunciam-racismo-e-homofobia.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:49:26 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Betim proíbe banho, pesca, festas e outras atividades na represa Vargem das Flores até 3 de janeiro",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/betim-proibe-banho-pesca-e-festas-na-represa-vargem-das-flores-ate-3-de-janeiro.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:48:51 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Manchas de óleo voltam a aparecer na Via Costeira e são encontradas em praia de Nísia Floresta",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/26/manchas-de-oleo-voltam-a-aparecer-na-via-costeira-e-sao-encontradas-em-praia-de-nisia-floresta.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:44:23 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Confundiram com bebê reborn', diz mulher sobre desespero ao socorrer menina de 8 meses após acidente em rodovia de SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/26/confundiram-com-bebe-reborn-diz-mulher-sobre-desespero-ao-socorrer-menina-de-8-meses-apos-acidente-em-rodovia-de-sp.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:44:19 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Peixes nas ruas, pai e filho mortos no mar e caminhão desgovernado: as mais lidas da semana no g1 Sul de Minas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/26/top-3-as-mais-lidas-da-semana-no-g1-sul-de-minas.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:43:56 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Mogi-Bertioga registra acidente entre duas motos e lentidão neste sábado",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/26/mogi-bertioga-registra-acidente-entre-duas-motos-e-lentidao-neste-sabado.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:43:52 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/acao-de-vizinhos-e-determinante-para-evitar-uma-tragedia-ainda-maior-em-casa-de-repouso-em-sc-7-idosos-sao-resgatados.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:56:38 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Israel bombardear Gaza após o Natal, e ataques matam 8, incluindo uma criança ",
+      "titulo": "Homem invade casa da ex-namorada de 16 anos e mantém adolescente e bebê de 9 meses reféns na Grande SP",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:43:01 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/homem-invade-casa-da-ex-namorada-de-16-anos-e-mantem-adolescente-e-bebe-de-9-meses-refens-na-grande-sp.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:51:06 -0000",
+      "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Após o Natal, cresce o volume de lixo acumulado nas ruas do Rio durante crise de coleta ",
+      "titulo": "Casa de repouso em SC: peritos usam scanner 3D em busca de pistas sobre as causas do incêndio que matou 14 pessoas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/rio-vive-crise-de-coleta-lixo.ghtml",
-      "hora": "Sat, 26 Dec 2026 15:42:59 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/casa-de-repouso-em-santa-catarina-peritos-usam-scanner-3d-em-busca-de-pistas-sobre-as-causas-do-incendio.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:41:09 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Onda de calor mantém temperaturas de até 42°C no estado de SP até quinta",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/onda-de-calor-mantem-temperaturas-de-ate-42c-no-estado-de-sp-ate-quinta.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:40:03 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição - TO de sábado, 26 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sabado-26-de-dezembro-de-2026.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:37:05 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Governador eleito do MA aponta interdição total de hospital em Coroatá após incêndio",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/26/governador-eleito-do-ma-aponta-interdicao-total-de-hospital-em-coroata-apos-incendio.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:36:48 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Preguiça é resgatada de dentro do fogo em incêndio florestal no AP; jacaré, cutia e jabutis morrem queimados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/26/preguica-e-resgatada-de-dentro-do-fogo-em-incendio-florestal-no-ap-jacare-cutia-e-jabutis-morrem-queimados.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:20:43 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Estado monitora falta de água em Monte Mor e Hortolândia e cobra medidas da Sabesp",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/estado-monitora-falta-de-agua-em-monte-mor-e-hortolandia-e-cobra-medidas-da-sabesp.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:19:47 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "PM diz que adolescente atirou contra sargento durante tentativa de assalto em Porto Velho; três suspeitos morreram",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/26/sargento-da-pm-morre-apos-tentativa-de-assalto-em-porto-velho.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:18:00 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Moradores reclamam de acúmulo de lixo em ruas de Taubaté após três dias de problemas na coleta",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/26/moradores-reclamam-de-acumulo-de-lixo-em-ruas-de-taubate-apos-tres-dias-de-problemas-na-coleta.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:10:59 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Um dos primeiros indígenas no Itamaraty, paraibano quer levar identidade à diplomacia",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/26/um-dos-primeiros-indigenas-no-itamaraty-paraibano-quer-levar-identidade-a-diplomacia.ghtml",
+      "hora": "Sat, 26 Dec 2026 23:10:15 -0000",
       "tema": "cultura",
       "resumo": null
     },
@@ -240,10 +248,26 @@
       "resumo": null
     },
     {
-      "titulo": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
+      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 09:34:24 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 18:04:10 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 23:12:06 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm742wqxjkz5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 21:54:24 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -256,18 +280,26 @@
       "resumo": null
     },
     {
-      "titulo": "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
+      "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6pww2pr0r7yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 14:53:43 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 21:01:29 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 09:34:24 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "'Mais sombrio e engraçado': O que dizem fãs e críticos de Harry Potter sobre nova série",
+      "titulo": "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw4ggl9xj130o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 11:34:25 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6pww2pr0r7yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 14:53:43 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -280,7 +312,7 @@
       "resumo": null
     },
     {
-      "titulo": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+      "titulo": "Influenciadora de 33 anos com milhões de seguidores é encontrada morta ",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cxnvv364gnjdo?at_medium=RSS&at_campaign=rss",
       "hora": "Sat, 26 Dec 2026 12:41:13 GMT",
@@ -296,30 +328,6 @@
       "resumo": null
     },
     {
-      "titulo": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 22:09:48 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 11:01:03 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 25 Dec 2026 10:37:42 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
@@ -328,10 +336,10 @@
       "resumo": null
     },
     {
-      "titulo": "Lula anuncia leva de ministros petistas: quem são os nomes que vão compor novo mandato do presidente",
+      "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 19:10:53 GMT",
+      "hora": "Sat, 26 Dec 2026 21:01:29 GMT",
       "tema": "brasil",
       "resumo": null
     },
