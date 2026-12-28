@@ -1,122 +1,130 @@
 {
-  "gerado_em": "2026-12-27T16:47:20.942Z",
+  "gerado_em": "2026-12-28T00:34:16.214Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 33.3,
-    "min": 23.6,
+    "max": 32.3,
+    "min": 22.7,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Menino de 5 anos morre após sofrer acidente enquanto andava a cavalo na BA",
+      "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/27/menino-morre-na-ba.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:40:21 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:17:17 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
+      "titulo": "Queimadas no Brasil aumentaram 12% em 2026; fogo já destruiu 24 mil hectares em reserva no Amapá",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/naufragio-deixa-6-mortos-e-3-desaparecidos-no-equador-pais-sofre-com-chuvas-extremas.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:38:21 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mogi-Bertioga registra 19 quilômetros de lentidão no retorno do feriado de Natal",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/27/mogi-bertioga-registra-19-quilometros-de-lentidao-no-retorno-do-feriado-de-natal.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:37:56 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Até o chão estava quente': vizinhos relatam corrente de ajuda para salvar idosos de incêndio em SC; 14 morreram",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vizinhos-relatam-corrente-ajuda-para-salvar-idosos-incendio-sc-14-morreram.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:33:05 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/queimadas-no-brasil-aumentam-12percent-em-2026-fogo-ja-destruiu-24-mil-hectares-em-reserva-no-amapa.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:05:06 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Corpo de jovem de 24 anos é encontrado no Rio Amazonas, em Santana",
+      "titulo": "Homem resgatado do telhado de casa durante enchente em MS temeu desabamento: 'Não vai dar tempo'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/27/corpo-de-jovem-e-encontrado-no-rio-amazonas-em-santana.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:30:37 -0000",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/homem-resgatado-do-telhado-de-casa-durante-enchente-em-ms-temeu-desabamento-nao-vai-dar-tempo.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:03:34 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Veja vídeos de manchas de óleo encontradas em praias do litoral do RN",
+      "titulo": "Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/27/veja-videos-de-manchas-de-oleo-em-praias-do-litoral-do-rn.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:30:11 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: JL2 de sábado, 26 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/27/videos-jl2-de-sabado-26-de-dezembro-de-2026.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:26:50 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Ex-açougueiro investe R$ 200 em churrasco americano e hoje fatura R$ 300 mil por mês",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/27/ex-acougueiro-investe-r-200-em-churrasco-americano-e-hoje-fatura-r-300-mil-por-mes.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:26:37 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:03:23 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Homem é preso por incendiar casa da ex por não aceitar fim da relação",
+      "titulo": "Incêndio atinge área de vegetação na região do Caledônia, em Nova Friburgo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/homem-e-preso-por-incendiar-casa-da-ex-por-nao-aceitar-fim-da-relacao.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:23:08 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Frank Ocean lança música inédita após seis anos sem novidades",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/27/frank-ocean-lanca-musica-inedita-apos-seis-anos-sem-novidades-ouca.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:21:49 -0000",
+      "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/27/incendio-atinge-area-de-vegetacao-na-regiao-do-caledonia-em-nova-friburgo-video.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:01:27 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição deste sábado, 26 de dezembro de 2026",
+      "titulo": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-deste-sabado-26-de-dezembro-de-2026.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:20:33 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
+      "hora": "Mon, 28 Dec 2026 00:00:55 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Jovem de 25 anos morre após acidente de motocicleta no interior do Piauí",
+      "titulo": "Milei diz que 'apoiar a libertação' de Cuba é uma 'obrigação moral'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/jovem-de-25-anos-morre-apos-acidente.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:19:12 -0000",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/milei-diz-que-apoiar-a-libertacao-de-cuba-e-uma-obrigacao-moral.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:52:52 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Vídeos do g1 e TV Bahia - domingo, 27 de dezembro de 2026",
+      "titulo": "Silvia Seabra, mãe do vocalista da Plebe Rude, morre em Brasília",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/edicao/2026/12/27/videos-do-g1-e-tv-bahia-domingo-27-de-dezembro-de-2026.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:18:49 -0000",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/27/silvia-seabra-mae-plebe-rude-brasilia.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:41:21 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Vizinho que salvou três idosos de incêndio em Santa Catarina fala sobre o resgate: 'Faria de novo'",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/vizinho-enfrenta-incendio-em-lar-de-idosos-e-salva-tres-pessoas-de-tragedia-em-santa-catarina-faria-de-novo.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:37:12 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Mulher é presa por transfobia contra travesti em vestiário de academia em Fortaleza; vídeo mostra bate-boca",
+      "titulo": "Falha na sinalização afeta circulação das linhas 11-Coral e 13-Jade da Trivia Trens neste domingo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/mulher-e-presa-por-transfobia-contra-travesti-em-vestiario-de-academia-em-fortaleza-video-mostra-bate-boca.ghtml",
-      "hora": "Sun, 27 Dec 2026 16:17:51 -0000",
-      "tema": "brasil",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/falha-na-sinalizacao-afeta-circulacao-das-linhas-11-coral-e-13-jade-da-trivia-trens-neste-domingo.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:32:45 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Apagão deixa Carauari mais de 24 horas sem energia e MP aciona Justiça para cobrar restabelecimento no AM",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/apagao-deixa-carauari-mais-de-24-horas-sem-energia-e-mp-aciona-justica-para-cobrar-restabelecimento-no-am.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:30:42 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Rodovias do litoral de SP têm congestionamento na volta do feriado de Natal",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/rodovias-do-litoral-de-sp-tem-congestionamento-na-volta-do-feriado-de-natal.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:29:48 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Caixas de som são apreendidas em praias de Macaé, onde uso é proibido por decreto",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/27/caixas-de-som-sao-apreendidas-em-praias-de-macae-onde-uso-e-proibido-por-decreto.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:16:32 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Música faz o coração acelerar? Jornalista acompanha batimentos ao ouvir diferentes estilos com monitor cardíaco",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/musica-faz-o-coracao-acelerar-jornalista-acompanha-batimentos-ao-ouvir-diferentes-estilos-com-monitor-cardiaco.ghtml",
+      "hora": "Sun, 27 Dec 2026 23:05:02 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Menina de 7 anos morre após caminhonete capotar em Garrafão do Norte, no Pará",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/27/menina-de-7-anos-morre-apos-caminhonete-capotar-no-nordeste-do-para.ghtml",
+      "hora": "Sun, 27 Dec 2026 22:57:06 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -240,42 +248,34 @@
       "resumo": null
     },
     {
-      "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
+      "titulo": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 10:29:09 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 23:18:50 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
+      "titulo": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqvg2rgp8g04o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 13:01:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 16:45:08 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 17:17:25 GMT",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
+      "titulo": "De 'A Leste do Éden' a 'DTF St. Louis': as 26 melhores séries de TV de 2026",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv988yer4y40o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 11:30:28 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmvggwp4npn9o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 23:21:24 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "titulo": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 18:04:10 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cq800v45dekno?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 18:32:20 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -296,26 +296,26 @@
       "resumo": null
     },
     {
-      "titulo": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
+      "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 23:12:06 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm742wqxjkz5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 21:54:24 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 10:29:09 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
+      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 09:34:24 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 18:04:10 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cv988yer4y40o?at_medium=RSS&at_campaign=rss",
+      "hora": "Sun, 27 Dec 2026 11:30:28 GMT",
       "tema": "mundo",
       "resumo": null
     },
