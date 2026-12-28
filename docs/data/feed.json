@@ -1,129 +1,129 @@
 {
-  "gerado_em": "2026-12-28T00:34:16.214Z",
+  "gerado_em": "2026-12-28T20:37:06.776Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 32.3,
-    "min": 22.7,
-    "chuva": 100
+    "max": 32.8,
+    "min": 21.7,
+    "chuva": 94
   },
   "noticias": [
     {
-      "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
+      "titulo": "Médica cubana que trabalha na Paraíba relata medo de perder familiares após ataque dos EUA ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:17:17 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Queimadas no Brasil aumentaram 12% em 2026; fogo já destruiu 24 mil hectares em reserva no Amapá",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/queimadas-no-brasil-aumentam-12percent-em-2026-fogo-ja-destruiu-24-mil-hectares-em-reserva-no-amapa.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:05:06 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem resgatado do telhado de casa durante enchente em MS temeu desabamento: 'Não vai dar tempo'",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/homem-resgatado-do-telhado-de-casa-durante-enchente-em-ms-temeu-desabamento-nao-vai-dar-tempo.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:03:34 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:03:23 -0000",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/28/medica-cubana-paraiba-relata-medo-de-perder-familiares-apos-ataque-eua.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:27:19 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Incêndio atinge área de vegetação na região do Caledônia, em Nova Friburgo",
+      "titulo": "Cidade de MT lidera ranking nacional de volume de chuva em 24 horas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/27/incendio-atinge-area-de-vegetacao-na-regiao-do-caledonia-em-nova-friburgo-video.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:01:27 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/28/cidade-de-mt-lidera-ranking-nacional-de-volume-de-chuva-em-24-horas.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:26:52 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
+      "titulo": "Motociclista morre após tentar desviar de quebra-molas e bater em poste em MG",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
-      "hora": "Mon, 28 Dec 2026 00:00:55 -0000",
+      "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/28/motociclista-morre-apos-tentar-desviar-de-quebra-molas-e-bater-em-poste-em-mg.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:25:12 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Milei diz que 'apoiar a libertação' de Cuba é uma 'obrigação moral'",
+      "titulo": "Ex-prefeito de Ribeirão Preto, Duarte Nogueira confirma convite de Kassab para integrar Ministério das Cidades no governo Lula",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/milei-diz-que-apoiar-a-libertacao-de-cuba-e-uma-obrigacao-moral.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:52:52 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Silvia Seabra, mãe do vocalista da Plebe Rude, morre em Brasília",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/27/silvia-seabra-mae-plebe-rude-brasilia.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:41:21 -0000",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/28/ex-prefeito-de-ribeirao-preto-duarte-nogueira-confirma-convite-de-kassab-para-integrar-ministerio-das-cidades-no-governo-lula.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:22:54 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Vizinho que salvou três idosos de incêndio em Santa Catarina fala sobre o resgate: 'Faria de novo'",
+      "titulo": "VÍDEOS: JL1 de segunda-feira, 28 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/fantastico/noticia/2026/12/27/vizinho-enfrenta-incendio-em-lar-de-idosos-e-salva-tres-pessoas-de-tragedia-em-santa-catarina-faria-de-novo.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:37:12 -0000",
+      "link": "https://g1.globo.com/pa/para/edicao/2026/12/28/videos-jl1-de-segunda-feira-28-de-dezembro-de-2026.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:22:27 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Falha na sinalização afeta circulação das linhas 11-Coral e 13-Jade da Trivia Trens neste domingo",
+      "titulo": "Corpo de jovem de 27 anos que desapareceu após ser arrastado por correnteza é encontrado em rio no Sul de Minas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/falha-na-sinalizacao-afeta-circulacao-das-linhas-11-coral-e-13-jade-da-trivia-trens-neste-domingo.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:32:45 -0000",
+      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/28/corpo-de-jovem-de-27-anos-que-desapareceu-apos-ser-arrastado-por-correnteza-e-encontrado-em-rio-no-sul-de-minas.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:20:40 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEO: bebê engasgado de 1 ano e meio é socorrido por policiais militares em Sorocaba",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/video-bebe-engasgado-de-1-ano-e-meio-e-socorrido-por-policiais-militares-em-sorocaba.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:20:12 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Alex Madureira é alvo de ação que investiga suposta fraude em cotas raciais para receber verba eleitoral",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/28/alex-madureira-e-alvo-de-acao-que-investiga-suposta-fraude-em-cotas-raciais-para-receber-verba-eleitoral.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:19:16 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Apagão deixa Carauari mais de 24 horas sem energia e MP aciona Justiça para cobrar restabelecimento no AM",
+      "titulo": "Ex-The Voice morre após sobreviver a acidente, descer de van e ser atropelado no RS",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/apagao-deixa-carauari-mais-de-24-horas-sem-energia-e-mp-aciona-justica-para-cobrar-restabelecimento-no-am.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:30:42 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Rodovias do litoral de SP têm congestionamento na volta do feriado de Natal",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/rodovias-do-litoral-de-sp-tem-congestionamento-na-volta-do-feriado-de-natal.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:29:48 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Caixas de som são apreendidas em praias de Macaé, onde uso é proibido por decreto",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/27/caixas-de-som-sao-apreendidas-em-praias-de-macae-onde-uso-e-proibido-por-decreto.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:16:32 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Música faz o coração acelerar? Jornalista acompanha batimentos ao ouvir diferentes estilos com monitor cardíaco",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/musica-faz-o-coracao-acelerar-jornalista-acompanha-batimentos-ao-ouvir-diferentes-estilos-com-monitor-cardiaco.ghtml",
-      "hora": "Sun, 27 Dec 2026 23:05:02 -0000",
+      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/28/ex-the-voice-vando-lipert-morre-rs.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:17:06 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Menina de 7 anos morre após caminhonete capotar em Garrafão do Norte, no Pará",
+      "titulo": "O que alegou a juíza para mandar soltar mulher presa por transfobia em banheiro de academia em Fortaleza",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/27/menina-de-7-anos-morre-apos-caminhonete-capotar-no-nordeste-do-para.ghtml",
-      "hora": "Sun, 27 Dec 2026 22:57:06 -0000",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/28/mulher-solta-transfobia-banheiro-academia-fortaleza.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:14:54 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/brasileiros-em-cuba-tentam-antecipar-volta-ao-pais-apos-ataque-dos-eua-diz-agencia-de-turismo.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:12:48 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Natal e Ano-Novo: os ritos de passagem como arquitetura da transformação humana",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/instituto-alpha-lumen-apoio-ao-talento/noticia/2026/12/28/natal-e-ano-novo-os-ritos-de-passagem-como-arquitetura-da-transformacao-humana.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:12:47 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "EPTV 2 Piracicaba ao vivo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:12:28 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Menino viraliza nas redes sociais ao tocar 'Brasileirinho' no cavaquinho no litoral de SP; VÍDEO",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/menino-viraliza-nas-redes-sociais-ao-tocar-brasileirinho-no-cavaquinho-no-litoral-de-sp-video.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:12:21 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "EPTV 2 Campinas ao vivo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
+      "hora": "Mon, 28 Dec 2026 20:12:02 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -248,6 +248,77 @@
       "resumo": null
     },
     {
+      "titulo": "'Podemos ir até o fim': Trump pressiona Cuba a dar 'respostas certas' após ataques dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 16:56:06 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "As imagens da destruição do bombardeio americano",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 17:32:32 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O que pode acontecer após 'ataque de precisão' dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cj3vvpyq2r0do?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 17:05:44 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 17:40:20 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Governo Lula e México defendem Cuba; Argentina e Colômbia ficam do lado dos EUA: a divisão na América Latina",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 12:50:42 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Trump dá ultimato a Havana para negociar após ataques: 'Depois vamos agir'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 17:46:44 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Ataque apenas agrava os problemas humanitários do povo cubano. É absurdo'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwz00l50lkdlo?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 14:11:54 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Mon, 28 Dec 2026 08:37:29 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
@@ -256,18 +327,18 @@
       "resumo": null
     },
     {
-      "titulo": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
+      "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 17:17:25 GMT",
-      "tema": "cultura",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 21:01:29 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "De 'A Leste do Éden' a 'DTF St. Louis': as 26 melhores séries de TV de 2026",
+      "titulo": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmvggwp4npn9o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 23:21:24 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 26 Dec 2026 10:42:02 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -280,46 +351,6 @@
       "resumo": null
     },
     {
-      "titulo": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 10:42:02 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 21:01:29 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 10:29:09 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 18:04:10 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cv988yer4y40o?at_medium=RSS&at_campaign=rss",
-      "hora": "Sun, 27 Dec 2026 11:30:28 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
@@ -328,34 +359,10 @@
       "resumo": null
     },
     {
-      "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Sat, 26 Dec 2026 21:01:29 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cr8680z96w7eo?at_medium=RSS&at_campaign=rss",
       "hora": "Wed, 23 Dec 2026 20:08:04 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 08:30:11 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 23 Dec 2026 19:35:46 GMT",
       "tema": "brasil",
       "resumo": null
     }
