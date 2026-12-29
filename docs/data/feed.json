@@ -1,130 +1,114 @@
 {
-  "gerado_em": "2026-12-29T03:28:36.129Z",
+  "gerado_em": "2026-12-29T17:42:48.028Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 36.4,
-    "min": 22.6,
-    "chuva": 45
+    "max": 36.9,
+    "min": 22.4,
+    "chuva": 80
   },
   "noticias": [
     {
-      "titulo": "Justiça proíbe fogos com estampido no Réveillon de Mosqueiro após morte de cão policial, em Belém",
+      "titulo": "Parque das Águas é declarado patrimônio de Cuiabá 10 anos após criação",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/29/justica-proibe-fogos-com-estampido-no-reveillon-de-mosqueiro-apos-morte-de-cao-policial-em-belem.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:08:08 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/parque-das-aguas-e-declarado-patrimonio-de-cuiaba-10-anos-apos-criacao.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:37:21 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Réveillon impulsiona economia, com oportunidades de trabalho na cidade",
+      "titulo": "Cabedelo, na Grande João Pessoa, divulga programação do Réveillon 2027; veja atrações",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/29/reveillon-impulsiona-economia-com-oportunidades-de-trabalho-na-cidade.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:05:00 -0000",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/cabedelo-na-grande-joao-pessoa-divulga-programacao-do-reveillon-2027-veja-atracoes.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:36:42 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Macaé tem quatro projetos de saúde reconhecidos pelo Ministério da Saúde",
+      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/29/macae-tem-quatro-projetos-de-saude-reconhecidos-pelo-ministerio-da-saude.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:04:00 -0000",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:36:17 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Relembre 10 casos curiosos que despertaram a atenção do Sul de Minas em 2026",
+      "titulo": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/29/relembre-10-casos-curiosos-que-despertaram-a-atencao-do-sul-de-minas-em-2026.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:01:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:36:00 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Retrospectiva 2026: a tragédia aérea na Serra de SC que levou à perda de Rick, da dupla com Renner, e que comoveu o Brasil",
+      "titulo": "Conselho de Segurança da ONU debate crise entre EUA e Cuba; México fala agora",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/29/retrospectiva-2026-a-tragedia-aerea-que-levou-a-perda-de-rick.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:01:00 -0000",
-      "tema": "cultura",
+      "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:33:22 -0000",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Calor em hospital municipal de SP faz pacientes passarem mal; funcionários relatam falta de ar-condicionado",
+      "titulo": "Polícia apreende quase 30 kg de skunk em rodovia de Porangaba; dois são presos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/calor-em-hospital-municipal-de-sp-faz-pacientes-passarem-mal-funcionarios-relatam-falta-de-ar-condicionado.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:01 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Rio tem quase 7,5 mil atendimentos relacionados ao calor em 10 dias; cidade segue no nível máximo de alerta",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/rio-tem-quase-75-mil-atendimentos-relacionados-ao-calor-em-10-dias.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "'Emoção muito grande': como músico que morreu atropelado no RS descreveu participação no The Voice em 2022",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/29/musico-morreu-atropelado-descreveu-participacao-the-voice-em-2022.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Um ano depois, apagão se repete em Copacabana; no 10º andar, idosa de 97 anos enfrenta calor sem ventilação no Leme",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/um-ano-depois-falta-de-energia-se-repete-em-copacabana-no-10o-andar-idosa-de-97-anos-enfrenta-calor-sem-ventilacao-no-leme.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
+      "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/policia-apreende-quase-30-kg-de-skunk-em-rodovia-de-porangaba-dois-sao-presos.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:31:34 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba",
+      "titulo": "Após sonhar por 17 anos, cuiabana se casou na igreja São Gonçalo três meses antes de torre desabar em Cuiabá",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ilegal-e-irresponsavel-trump-fora-da-lei-imprensa-internacional-repercute-ataque-a-cuba.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/apos-sonhar-por-17-anos-cuiabana-se-casou-na-igreja-sao-goncalo-tres-meses-antes-de-torre-desabar-em-cuiaba.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:27:46 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Três mulheres são presas por tráfico após monitoramento por câmeras em Itanhomi",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/29/tres-mulheres-sao-presas-por-trafico-apos-monitoramento-por-cameras-em-itanhomi.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:24:10 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Onda de calor ganha força em SP nesta terça, e Sul tem risco de temporais; veja a previsão",
+      "titulo": "Homem desaparece após acidente de barco em Mato Grosso do Sul e corpo é encontrado em rio do Paraná",
       "fonte": "G1",
-      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/29/onda-de-calor-ganha-forca-em-sp-nesta-terca-e-sul-tem-risco-de-temporais-veja-a-previsao.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
+      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/29/corpo-de-homem-acidente-de-barco-mato-grosso-do-sul-rio-parana.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:22:25 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Piauí recebe 400 doses da vacina contra mpox; estado soma 45 casos confirmados",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-vacina-casos-mpox.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:21:14 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "EUA atacam Cuba: relembre todos os ataques e as ameaças do 2º governo de Trump",
+      "titulo": "VÍDEO: peixes 'saltam' contra a correnteza na Piracema do Rio Tietê",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-atacam-cuba-relembre-todos-os-ataques-e-as-ameacas-do-2o-governo-de-trump.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/peixes-sao-flagrados-saltando-contra-a-correnteza-na-piracema-do-rio-tiete.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:18:35 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Gilmar Mendes manda Tribunal de Contas do DF explicar gratificações pagas após decisões do STF sobre penduricalhos",
+      "titulo": "Novos crus do Piemonte, da vinícola Michele Chiarlo, chegam ao Brasil",
       "fonte": "G1",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/gilmar-mendes-manda-tribunal-de-contas-do-df-explicar-gratificacoes-pagas-apos-decisoes-do-stf-sobre-penduricalhos.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
+      "link": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/29/novos-crus-do-piemonte-da-vinicola-michele-chiarlo-chegam-ao-brasil.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:17:51 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Zeca Veloso canta Chico Buarque com sentimento em single com o piano de Cristovão Bastos e produção de Kassin",
+      "titulo": "Morre segunda vítima de explosão durante retirada de ninho de marimbondos no TO, diz SES",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/zeca-veloso-canta-chico-buarque-com-sentimento-em-single-com-o-piano-de-cristovao-bastos-e-producao-de-kassin.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Insano, toboágua de 41 metros de altura onde homem se desprendeu durante descida, já registrou acidente que terminou na Justiça",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/insano-toboagua-acidente-justica.ghtml",
-      "hora": "Tue, 29 Dec 2026 03:00:00 -0000",
-      "tema": "sp",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/29/morre-segunda-vitima-de-explosao-durante-retirada-de-ninho-de-marimbondos-no-to-diz-ses.ghtml",
+      "hora": "Tue, 29 Dec 2026 17:15:35 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -248,26 +232,58 @@
       "resumo": null
     },
     {
-      "titulo": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
+      "titulo": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 00:27:46 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 16:31:16 GMT",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Brasil, México e Canadá pedem que EUA respeitem soberania de Cuba",
+      "titulo": "Três possíveis respostas de Cuba ao ataque dos EUA",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cw8rrkypgxdjo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 17:20:32 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+      "titulo": "Qual é a capacidade militar de Cuba e o que especialistas dizem sobre a ameaça de drones citada por Trump",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 20:55:21 GMT",
-      "tema": "brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 14:28:00 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 10:26:41 GMT",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwe99gjpx0p3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 15:13:06 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -279,19 +295,11 @@
       "resumo": null
     },
     {
-      "titulo": "As imagens da destruição do bombardeio americano",
+      "titulo": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 17:32:32 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 08:56:32 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 23:12:17 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
@@ -300,30 +308,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 29 Dec 2026 00:36:14 GMT",
       "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "'São 68 anos da mesma ditadura':  cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/watch/cwz0034jd70go?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 00:20:58 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Governo Lula e México defendem Cuba; Argentina e Colômbia ficam do lado dos EUA: a divisão na América Latina",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 12:50:42 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 17:40:20 GMT",
-      "tema": "mundo",
       "resumo": null
     },
     {
