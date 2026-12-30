@@ -1,130 +1,122 @@
 {
-  "gerado_em": "2026-12-30T01:45:51.304Z",
+  "gerado_em": "2026-12-30T17:27:08.433Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 35.9,
-    "min": 22.4,
-    "chuva": 86
+    "max": 36.2,
+    "min": 23.7,
+    "chuva": 6
   },
   "noticias": [
     {
-      "titulo": "Ministério Público investiga dívida de R$ 1,9 milhão em contas de energia da Prefeitura de Uarini",
+      "titulo": "VÍDEO: Raios e relâmpagos iluminam céu de cidade no Sudoeste do Piauí",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/ministerio-publico-investiga-divida-de-r-19-milhao-em-contas-de-energia-da-prefeitura-de-uarini.ghtml",
-      "hora": "Wed, 30 Dec 2026 01:27:21 -0000",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/video-raios-e-relampagos-piaui.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:19:58 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
+      "titulo": "Babá pulou no mar para tentar salvar filho de goleiro do Santos após acidente com lancha, relatam testemunhas à polícia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/mae-filho-de-1-ano-e-baba-de-goleiro-do-santos-morrem-em-acidente-com-lancha-em-buzios.ghtml",
-      "hora": "Wed, 30 Dec 2026 01:24:45 -0000",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/30/baba-pulou-no-mar-para-tentar-salvar-filho-de-goleiro-do-santos-apos-acidente-com-lancha-relatam-testemunhas-a-policia.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:17:58 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Comasa reforça a importância da revisão preventiva antes de pegar a estrada ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/grupo-comauto-planeje-suas-conquistas-com-o-grupo-comauto/noticia/2026/12/30/comasa-reforca-a-importancia-da-revisao-preventiva-antes-de-pegar-a-estrada.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:14:50 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Imagens mostram o momento do bombardeio dos EUA a Cuba; governo prendeu opositores",
+      "titulo": "Feriado de Ano Novo: veja o que abre e fecha em Sergipe",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/imagens-mostram-o-momento-do-bombardeio-dos-eua-a-cuba.ghtml",
-      "hora": "Wed, 30 Dec 2026 01:04:31 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Quina 7198: duas apostas de MT acertam quatro números e ganham R$ 10,2 mil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/quina-7198-duas-apostas-de-mt-acertam-quatro-numeros-e-ganham-r-102-mil.ghtml",
-      "hora": "Wed, 30 Dec 2026 01:01:02 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/acidente-de-lancha-deixa-mortos-e-goleiro-do-santos-desaparecido-em-buzios-no-rj.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:59:51 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Arlindo Júnior ganha álbum acústico inédito com gravações originais de 2017",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/arlindo-junior-ganha-album-acustico-inedito-com-gravacoes-originais-de-2017.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:53:34 -0000",
+      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/30/feriado-de-ano-novo-veja-o-que-abre-e-fecha-em-sergipe.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:07:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Manchas de óleo atingem mais de 50 praias do Nordeste; Natal recolhe sete toneladas de resíduos",
+      "titulo": "Jogadora de futebol do AC que sofreu fratura no crânio em jogo faz cirurgia em RO: 'Longos dias de espera'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/manchas-oleo-praias-nordeste.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:51:49 -0000",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/30/jogadora-de-futebol-do-ac-que-sofreu-fratura-no-cranio-em-jogo-faz-cirurgia-em-ro-longos-dias-de-espera.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:07:03 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Lotáfacil 3866: nove apostas de MT acertam 14 números e ganham até R$ 3,4 mil",
+      "titulo": "Bairro Universitário recebe empreendimento vertical com infraestrutura completa",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/lotafacil-3866-nove-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-34-mil.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:50:54 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Resposta da Europa a ataque a Cuba põe em evidência transformação da relação com os EUA",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/resposta-europa-ataque-cuba-transformacao-relacao-eua.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:49:12 -0000",
+      "link": "https://g1.globo.com/pe/caruaru-regiao/especial-publicitario/viana-e-moura-realizando-o-sonho-da-casa-propria/noticia/2026/12/30/bairro-universitario-recebe-empreendimento-vertical-com-infraestrutura-completa.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:05:33 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Liberal 1ª Edição de terça-feira, 29 de dezembro de 2026",
+      "titulo": "Cratera se abre e provoca interdição no trânsito em Barra do Piraí ",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/29/videos-jornal-liberal-1-edicao-de-terca-feira-29-de-dezembro-de-2026.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:42:59 -0000",
+      "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/30/cratera-se-abre-e-provoca-interdicao-no-transito-em-barra-do-pirai.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:03:26 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: NE1 de quarta-feira, 30 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pe/pernambuco/videos-ne1/playlist/videos-ne1-de-quarta-feira-30-de-dezembro-de-2026.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:03:26 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Contas do Governo Federal fecham novembro com déficit de R$9 bilhões",
+      "titulo": "Mega da Virada 2026: acompanhe ao vivo o sorteio no g1",
       "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/contas-do-governo-federal-fecham-novembro-com-deficit-de-r9-bilhoes.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:41:20 -0000",
+      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:01:01 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Daniel Vorcaro continua internado e passa por biópsia em hospital em Brasília",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/30/daniel-vorcaro-continua-internado-e-passa-por-biopsia-em-hospital-em-brasilia.ghtml",
+      "hora": "Wed, 30 Dec 2026 17:00:11 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+      "titulo": "Ano Novo 2027: veja a virada pelo mundo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:36:29 -0000",
+      "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+      "hora": "Wed, 30 Dec 2026 16:59:39 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Justiça manda Light restabelecer energia em até 12 horas ou fornecer geradores no Rio",
+      "titulo": "Saiba quem é a grávida que precisa de resgate no Pico Paraná: mulher abandonou amigo na mesma montanha há um ano",
       "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/justica-manda-light-restabelecer-energia-em-ate-12-horas-ou-fornecer-geradores-no-rio.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:35:51 -0000",
+      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/30/saiba-quem-e-a-gravida-que-precisou-de-resgate-no-pico-parana-mulher-abandonou-amigo-na-mesma-montanha-ha-um-ano.ghtml",
+      "hora": "Wed, 30 Dec 2026 16:58:46 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+      "hora": "Wed, 30 Dec 2026 16:58:40 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná",
+      "titulo": "Cerca de 32 mil fogos de artifício irregulares são apreendidos em cinco cidades da Bahia",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/29/temporal-derruba-postes-arvores-e-destroi-feira-gastronomica-de-cidade-do-parana.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:35:29 -0000",
+      "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/30/fogos-de-artificio-irregulares-sao-apreendidos-em-cinco-cidades-da-bahia.ghtml",
+      "hora": "Wed, 30 Dec 2026 16:57:31 -0000",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Resumão diário do JN: Conselho de Segurança da ONU se reúne para discutir ataque a Cuba; governos estaduais mostram despreparo para enfrentar clima extremo",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/resumao-diario-do-jn-conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba-governos-estaduais-mostram-despreparo-para-enfrentar-clima-extremo.ghtml",
-      "hora": "Wed, 30 Dec 2026 00:34:50 -0000",
-      "tema": "sp",
       "resumo": null
     },
     {
@@ -248,6 +240,54 @@
       "resumo": null
     },
     {
+      "titulo": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 08:43:22 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cxm227033npqo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 15:30:23 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 16:52:40 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 11:46:01 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 09:39:37 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O conglomerado secreto que domina a economia de Cuba",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 10:51:29 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
@@ -256,57 +296,10 @@
       "resumo": null
     },
     {
-      "titulo": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 16:31:16 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que Trump terá dificuldade para replicar em Cuba o que fez na Venezuela",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm866p474yvjo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 20:33:43 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva  ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cx7vvz11m2vdo?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 29 Dec 2026 18:12:07 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O ataque dos EUA contra Cuba em mapas e imagens",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq7778krpre1o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 20:36:30 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Qual é a capacidade militar de Cuba e o que especialistas dizem sobre a ameaça de drones citada por Trump",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 14:28:00 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -319,10 +312,9 @@
       "resumo": null
     },
     {
-      "titulo": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
+      "titulo": "Trump: negociações com Cuba estão em andamento, mas 'paciência' dos EUA 'não é ilimitada'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 08:56:32 GMT",
+      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
       "tema": "mundo",
       "resumo": null
     },
