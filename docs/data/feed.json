@@ -1,114 +1,130 @@
 {
-  "gerado_em": "2026-12-29T17:42:48.028Z",
+  "gerado_em": "2026-12-30T01:45:51.304Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 36.9,
+    "max": 35.9,
     "min": 22.4,
-    "chuva": 80
+    "chuva": 86
   },
   "noticias": [
     {
-      "titulo": "Parque das Águas é declarado patrimônio de Cuiabá 10 anos após criação",
+      "titulo": "Ministério Público investiga dívida de R$ 1,9 milhão em contas de energia da Prefeitura de Uarini",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/parque-das-aguas-e-declarado-patrimonio-de-cuiaba-10-anos-apos-criacao.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:37:21 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Cabedelo, na Grande João Pessoa, divulga programação do Réveillon 2027; veja atrações",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/cabedelo-na-grande-joao-pessoa-divulga-programacao-do-reveillon-2027-veja-atracoes.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:36:42 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:36:17 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/ministerio-publico-investiga-divida-de-r-19-milhao-em-contas-de-energia-da-prefeitura-de-uarini.ghtml",
+      "hora": "Wed, 30 Dec 2026 01:27:21 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+      "titulo": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:36:00 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/mae-filho-de-1-ano-e-baba-de-goleiro-do-santos-morrem-em-acidente-com-lancha-em-buzios.ghtml",
+      "hora": "Wed, 30 Dec 2026 01:24:45 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Imagens mostram o momento do bombardeio dos EUA a Cuba; governo prendeu opositores",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/imagens-mostram-o-momento-do-bombardeio-dos-eua-a-cuba.ghtml",
+      "hora": "Wed, 30 Dec 2026 01:04:31 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quina 7198: duas apostas de MT acertam quatro números e ganham R$ 10,2 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/quina-7198-duas-apostas-de-mt-acertam-quatro-numeros-e-ganham-r-102-mil.ghtml",
+      "hora": "Wed, 30 Dec 2026 01:01:02 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/acidente-de-lancha-deixa-mortos-e-goleiro-do-santos-desaparecido-em-buzios-no-rj.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:59:51 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Arlindo Júnior ganha álbum acústico inédito com gravações originais de 2017",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/arlindo-junior-ganha-album-acustico-inedito-com-gravacoes-originais-de-2017.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:53:34 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Manchas de óleo atingem mais de 50 praias do Nordeste; Natal recolhe sete toneladas de resíduos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/manchas-oleo-praias-nordeste.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:51:49 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Lotáfacil 3866: nove apostas de MT acertam 14 números e ganham até R$ 3,4 mil",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/lotafacil-3866-nove-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-34-mil.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:50:54 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Resposta da Europa a ataque a Cuba põe em evidência transformação da relação com os EUA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/resposta-europa-ataque-cuba-transformacao-relacao-eua.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:49:12 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Liberal 1ª Edição de terça-feira, 29 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/edicao/2026/12/29/videos-jornal-liberal-1-edicao-de-terca-feira-29-de-dezembro-de-2026.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:42:59 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Contas do Governo Federal fecham novembro com déficit de R$9 bilhões",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/contas-do-governo-federal-fecham-novembro-com-deficit-de-r9-bilhoes.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:41:20 -0000",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Conselho de Segurança da ONU debate crise entre EUA e Cuba; México fala agora",
+      "titulo": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
       "fonte": "G1",
       "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:33:22 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Polícia apreende quase 30 kg de skunk em rodovia de Porangaba; dois são presos",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/policia-apreende-quase-30-kg-de-skunk-em-rodovia-de-porangaba-dois-sao-presos.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:31:34 -0000",
+      "hora": "Wed, 30 Dec 2026 00:36:29 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Após sonhar por 17 anos, cuiabana se casou na igreja São Gonçalo três meses antes de torre desabar em Cuiabá",
+      "titulo": "Justiça manda Light restabelecer energia em até 12 horas ou fornecer geradores no Rio",
       "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/apos-sonhar-por-17-anos-cuiabana-se-casou-na-igreja-sao-goncalo-tres-meses-antes-de-torre-desabar-em-cuiaba.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:27:46 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Três mulheres são presas por tráfico após monitoramento por câmeras em Itanhomi",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/29/tres-mulheres-sao-presas-por-trafico-apos-monitoramento-por-cameras-em-itanhomi.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:24:10 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Homem desaparece após acidente de barco em Mato Grosso do Sul e corpo é encontrado em rio do Paraná",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/29/corpo-de-homem-acidente-de-barco-mato-grosso-do-sul-rio-parana.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:22:25 -0000",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/justica-manda-light-restabelecer-energia-em-ate-12-horas-ou-fornecer-geradores-no-rio.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:35:51 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Piauí recebe 400 doses da vacina contra mpox; estado soma 45 casos confirmados",
+      "titulo": "Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-vacina-casos-mpox.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:21:14 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEO: peixes 'saltam' contra a correnteza na Piracema do Rio Tietê",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/peixes-sao-flagrados-saltando-contra-a-correnteza-na-piracema-do-rio-tiete.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:18:35 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Novos crus do Piemonte, da vinícola Michele Chiarlo, chegam ao Brasil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/29/novos-crus-do-piemonte-da-vinicola-michele-chiarlo-chegam-ao-brasil.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:17:51 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Morre segunda vítima de explosão durante retirada de ninho de marimbondos no TO, diz SES",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/29/morre-segunda-vitima-de-explosao-durante-retirada-de-ninho-de-marimbondos-no-to-diz-ses.ghtml",
-      "hora": "Tue, 29 Dec 2026 17:15:35 -0000",
+      "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/29/temporal-derruba-postes-arvores-e-destroi-feira-gastronomica-de-cidade-do-parana.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:35:29 -0000",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Resumão diário do JN: Conselho de Segurança da ONU se reúne para discutir ataque a Cuba; governos estaduais mostram despreparo para enfrentar clima extremo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/resumao-diario-do-jn-conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba-governos-estaduais-mostram-despreparo-para-enfrentar-clima-extremo.ghtml",
+      "hora": "Wed, 30 Dec 2026 00:34:50 -0000",
+      "tema": "sp",
       "resumo": null
     },
     {
@@ -232,6 +248,14 @@
       "resumo": null
     },
     {
+      "titulo": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 20:02:54 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
@@ -240,17 +264,41 @@
       "resumo": null
     },
     {
-      "titulo": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU",
+      "titulo": "Por que Trump terá dificuldade para replicar em Cuba o que fez na Venezuela",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.com/portuguese/articles/cm866p474yvjo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 20:33:43 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Três possíveis respostas de Cuba ao ataque dos EUA",
+      "titulo": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva  ",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cw8rrkypgxdjo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 17:20:32 GMT",
+      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cx7vvz11m2vdo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 18:12:07 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O ataque dos EUA contra Cuba em mapas e imagens",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cq7778krpre1o?at_medium=RSS&at_campaign=rss",
+      "hora": "Tue, 29 Dec 2026 20:36:30 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -263,34 +311,10 @@
       "resumo": null
     },
     {
-      "titulo": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 10:26:41 GMT",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 22 Dec 2026 15:47:04 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cwe99gjpx0p3o?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 29 Dec 2026 15:13:06 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Trump conseguirá mudar regime de Cuba com bombardeios? ",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckqxx0rjz4z7o?at_medium=RSS&at_campaign=rss",
-      "hora": "Mon, 28 Dec 2026 23:19:13 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -300,14 +324,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
       "hora": "Tue, 29 Dec 2026 08:56:32 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Biógrafo' de Cuba, Fernando Morais aposta que Trump não deve achar nome na ilha pra negociar: 'Lá não é a Venezuela'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo?at_medium=RSS&at_campaign=rss",
-      "hora": "Tue, 29 Dec 2026 00:36:14 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
