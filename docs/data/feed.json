@@ -1,129 +1,129 @@
 {
-  "gerado_em": "2026-12-31T01:29:43.575Z",
+  "gerado_em": "2026-12-31T17:41:52.238Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 36.5,
-    "min": 23.7,
-    "chuva": 6
+    "max": 37.7,
+    "min": 24.2,
+    "chuva": 65
   },
   "noticias": [
     {
-      "titulo": "Dia de Sorte hoje: resultado do concurso 1385 e números sorteados",
+      "titulo": "'A vida é um sopro': por que temos a sensação de que o tempo voa?",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/30/dia-de-sorte-hoje-resultado-do-concurso-1385-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:15:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lotomania hoje: resultado do concurso 3017 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/30/lotomania-hoje-resultado-do-concurso-3017-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:15:29 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Dupla Sena hoje: resultado do concurso 3050 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/dupla-sena/noticia/2026/12/30/dupla-sena-hoje-resultado-do-concurso-3050-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:15:24 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "+Milionária hoje: resultado do concurso 420 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/milionaria/noticia/2026/12/30/milionaria-hoje-resultado-do-concurso-420-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:10:51 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Super Sete hoje: resultado do concurso 940 e números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/super-sete/noticia/2026/12/30/super-sete-hoje-resultado-do-concurso-940-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:10:48 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Lotáfacil 3867: seis apostas de MT acertam 14 números e ganham até R$ 3,3 mil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/30/lotafacil-3867-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-33-mil.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:08:58 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Novo governo Lula terá 41 ministérios, sendo 19 comandados pelo PT",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/novo-governo-lula-tera-41-ministerios-sendo-19-comandados-pelo-pt.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:05:24 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Bebê do AC que engasgou com milho de pipoca visita pontos turísticos de Florianópolis após alta",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/30/bebe-ac-engasgou-milho-pipoca-visita-pontos-turisticos-florianopolis.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:04:45 -0000",
+      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/31/a-vida-e-um-sopro-por-que-temos-a-sensacao-de-que-o-tempo-voa.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:37:54 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Quina hoje: resultado do concurso 7199 e números sorteados",
+      "titulo": "Boletim da Fiocruz aponta alta de casos graves de Covid-19 em Sergipe e outros nove estados",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/quina/noticia/2026/12/30/quina-hoje-resultado-do-concurso-7199-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:01:03 -0000",
+      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/31/covid-sergipe-boletim-fiocruz.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:37:44 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Jovem morre afogado durante viagem com amigos a lago em Goiás",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/go/goias/noticia/2026/12/31/jovem-morre-afogado-durante-viagem-com-amigos-a-lago-em-goias.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:25:40 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Lotofácil hoje: resultado do concurso 3867 e números sorteados",
+      "titulo": "Diretor denuncia desligamento manual de sistema de oxigênio de hospital em Rio Largo",
       "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/30/lotofacil-hoje-resultado-do-concurso-3867-e-numeros-sorteados.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:01:02 -0000",
+      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/diretor-denuncia-desligamento-manual-de-sistema-de-oxigenio-de-hospital-em-rio-largo.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:23:14 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: NE2 de quarta-feira, 30 de dezembro de 2026",
+      "titulo": "Morador de residencial de luxo aciona Justiça 3 vezes para passar Ano Novo com convidados na própria casa",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-quarta-feira-30-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 31 Dec 2026 01:00:30 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta quarta-feira, 30 de dezembro de 2026",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quarta-feira-30-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 31 Dec 2026 00:59:50 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Concurso da Saúde do TO: resultado definitivo da prova objetiva é adiado",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/concurso-da-saude-do-to-resultado-definitivo-da-prova-objetiva-e-adiado.ghtml",
-      "hora": "Thu, 31 Dec 2026 00:55:40 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mega da Virada de R$ 1 bilhão: veja os números mais sorteados e os estados que nunca tiveram ganhadores",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/mega-da-virada-de-r-1-bilhao-veja-os-numeros-mais-sorteados-e-os-estados-que-nunca-tiveram-ganhadores.ghtml",
-      "hora": "Thu, 31 Dec 2026 00:46:09 -0000",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morador-de-residencial-de-luxo-aciona-justica-para-para-passar-ano-novo-com-convidados-na-propria-casa.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:23:10 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "VÍDEOS: Jornal Liberal 2ª Edição de quarta-feira, 30 de dezembro de 2026",
+      "titulo": "Omar Aziz anuncia auditoria em dívida de R$ 14 bilhões, concursos e combate às queimadas antes da posse no Amazonas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/para/edicao/2026/12/30/videos-jornal-liberal-2-edicao-de-quarta-feira-30-de-dezembro-de-2026.ghtml",
-      "hora": "Thu, 31 Dec 2026 00:45:49 -0000",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/31/omar-aziz-anuncia-auditoria-em-divida-de-r-14-bilhoes-concursos-e-combate-as-queimadas-antes-da-posse-no-amazonas.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:21:46 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Prefeitura de Bauru anuncia troca de secretários municipais em cinco pastas para 2027 ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/31/prefeitura-de-bauru-anuncia-troca-de-secretarios-municipais-em-cinco-pastas-para-2027.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:21:30 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Estudantes de direito presas em flagrante por furto em shopping de SP são soltas após pagar fiança",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/estudantes-de-direito-presas-em-flagrante-por-furto-em-shopping-de-sp-sao-soltas-apos-pagar-fianca.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:19:43 -0000",
+      "tema": "sp",
+      "resumo": null
+    },
+    {
+      "titulo": "Fortaleza terá Casa de Vidro do BBB 27; saiba onde ficará estrutura",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/fortaleza-tera-casa-de-vidro-do-bbb-27.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:18:50 -0000",
+      "tema": "entretenimento",
+      "resumo": null
+    },
+    {
+      "titulo": "Governo do PI exonera servidores de cargos comissionados e de confiança; veja exceções",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/governo-do-piaui-servidores-comissionados-de-confianca.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:18:08 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Mais de 20 municípios já decretaram situação de emergência devido a estiagem no Maranhão",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/31/mais-de-20-municipios-ja-decretaram-situacao-de-emergencia-devido-a-estiagem-no-maranhao.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:17:11 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Justiça decreta prisão preventiva de cinco investigados no caso do segurança morto em invasão a casa em Monte Azul Paulista, SP",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/31/justica-decreta-prisao-preventiva-de-cinco-investigados-no-caso-do-seguranca-morto-em-invasao-a-casa-em-monte-azul-paulista-sp.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:10:24 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Provas teóricas da CNH poderão ser feitas em autoescolas da Bahia; entenda o que muda",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/provas-teoricas-da-cnh-poderao-ser-feitas-em-autoescolas-da-bahia.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:08:36 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Rio entra em Estágio 2 para operação especial de réveillon 2027; veja o que muda na cidade",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/operacao-especial-de-reveillon-2027-veja-o-que-muda-na-cidade.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:03:28 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Ônibus e caminhões são usados como barricadas na Zona Norte do Rio",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/veiculos-sao-usados-como-barricadas-na-zona-norte-do-rio.ghtml",
+      "hora": "Thu, 31 Dec 2026 17:02:50 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -248,39 +248,71 @@
       "resumo": null
     },
     {
-      "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+      "titulo": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 23:53:04 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 15:49:07 GMT",
       "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 12:02:18 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 15:01:38 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 16:44:57 GMT",
+      "tema": "mundo",
       "resumo": null
     },
     {
       "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 23:30:02 GMT",
+      "hora": "Thu, 31 Dec 2026 16:46:19 GMT",
       "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "titulo": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 22:07:56 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 18:08:30 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/crgqq9xz2zpeo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 10:31:49 GMT",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+      "titulo": "Como funcionam os fogos de artifício do Ano Novo",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 16:48:29 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 13:29:22 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 31 Dec 2026 01:10:16 GMT",
@@ -296,42 +328,18 @@
       "resumo": null
     },
     {
-      "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "titulo": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 11:46:01 GMT",
-      "tema": "mundo",
+      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 22:07:56 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
-      "titulo": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+      "titulo": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
       "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 18:16:26 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cxm227033npqo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 15:30:23 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "'Como seguir em frente depois de perder a vida que amávamos?': o recomeço de dublê após grave acidente nas filmagens de 'Resident Evil'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/ckq667rmlz91o?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 20:21:32 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 23:30:02 GMT",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 10:55:14 GMT",
       "tema": "brasil",
       "resumo": null
     },
@@ -357,14 +365,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cq800v45dekno?at_medium=RSS&at_campaign=rss",
       "hora": "Sun, 27 Dec 2026 18:32:20 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 24 Dec 2026 09:49:03 GMT",
-      "tema": "sp",
       "resumo": null
     }
   ]
