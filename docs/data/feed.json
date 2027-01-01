@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-31T17:41:52.238Z",
+  "gerado_em": "2027-01-01T01:47:16.025Z",
   "modo": "palavras-chave",
   "clima": {
     "max": 37.7,
@@ -8,122 +8,122 @@
   },
   "noticias": [
     {
-      "titulo": "'A vida é um sopro': por que temos a sensação de que o tempo voa?",
+      "titulo": "VÍDEOS: Jornal do Acre 2ª edição desta quinta-feira, 31 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/31/a-vida-e-um-sopro-por-que-temos-a-sensacao-de-que-o-tempo-voa.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:37:54 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Boletim da Fiocruz aponta alta de casos graves de Covid-19 em Sergipe e outros nove estados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/31/covid-sergipe-boletim-fiocruz.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:37:44 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Jovem morre afogado durante viagem com amigos a lago em Goiás",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/go/goias/noticia/2026/12/31/jovem-morre-afogado-durante-viagem-com-amigos-a-lago-em-goias.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:25:40 -0000",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-31-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:37:57 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Diretor denuncia desligamento manual de sistema de oxigênio de hospital em Rio Largo",
+      "titulo": "Viúva de Lito Sousa se emociona ao anunciar futuro do canal sobre aviação: 'O que ele construiu aqui não pode acabar'",
       "fonte": "G1",
-      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/diretor-denuncia-desligamento-manual-de-sistema-de-oxigenio-de-hospital-em-rio-largo.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:23:14 -0000",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/viuva-de-lito-sousa-se-emociona-ao-anunciar-futuro-do-canal-sobre-aviacao-o-que-ele-construiu-aqui-nao-pode-acabar.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:20:32 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Confira as 10 matérias mais lidas do g1 Acre em 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/noticia/2026/12/31/confira-as-10-materias-mais-lidas-do-g1-acre-em-2026.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:17:15 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Simone Mendes canta no Réveillon de Copa; SIGA",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/ao-vivo/reveillon-2027-no-rj.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:03:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Réveillon de Fortaleza 2027: shows embalam público à espera da virada do ano",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/reveillon-de-fortaleza-2027-shows-publico-espera-da-virada-do-ano.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:02:23 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h de sexta",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
+      "hora": "Fri, 01 Jan 2027 01:00:00 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Chuva invade antigo Pronto-Socorro e shopping e alaga casa em Cuiabá; veja vídeos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/31/chuva-invade-antigo-pronto-socorro-e-shopping-e-alaga-casa-em-cuiaba-veja-videos.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:54:24 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "'Réveillon da Amazônia': acompanhe ao vivo a chegada de 2027 em Manaus e outras quatro capitais",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-reveillon-da-amazonia-ao-vivo.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:52:51 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Morre António Damásio, neurocientista que revelou o papel das emoções nas decisões humanas, aos 82 anos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/31/morre-antonio-damasio-neurocientista-que-mostrou-o-papel-das-emocoes-nas-decisoes-humanas-aos-82-anos.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:48:15 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: NSC Notícias de quinta-feira, 31 de dezembro de 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/31/videos-nsc-noticias-de-quinta-feira-31-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:45:17 -0000",
       "tema": "mundo",
       "resumo": null
     },
     {
-      "titulo": "Morador de residencial de luxo aciona Justiça 3 vezes para passar Ano Novo com convidados na própria casa",
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de quinta-feira, 31 de dezembro de 2026",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morador-de-residencial-de-luxo-aciona-justica-para-para-passar-ano-novo-com-convidados-na-propria-casa.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:23:10 -0000",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-quinta-feira-31-de-dezembro-de-2026.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:43:21 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Ano Novo 2027: veja a virada pelo mundo",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:33:52 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Tornado e microexplosões são confirmados em cidade de SC onde postes e árvores foram derrubados pela força dos ventos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/31/tornado-microexplosoes-laguna.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:31:43 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Quenianos dominam as provas de elite na Corrida de São Silvestre em 2026",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/quenianos-dominam-as-provas-de-elite-na-corrida-de-sao-silvestre-em-2026.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:28:29 -0000",
       "tema": "sp",
       "resumo": null
     },
     {
-      "titulo": "Omar Aziz anuncia auditoria em dívida de R$ 14 bilhões, concursos e combate às queimadas antes da posse no Amazonas",
+      "titulo": "Homem que parou carro para ajudar esposa morre após caminhão atingir veículo em Palmas",
       "fonte": "G1",
-      "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/31/omar-aziz-anuncia-auditoria-em-divida-de-r-14-bilhoes-concursos-e-combate-as-queimadas-antes-da-posse-no-amazonas.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:21:46 -0000",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
-      "titulo": "Prefeitura de Bauru anuncia troca de secretários municipais em cinco pastas para 2027 ",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/31/prefeitura-de-bauru-anuncia-troca-de-secretarios-municipais-em-cinco-pastas-para-2027.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:21:30 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Estudantes de direito presas em flagrante por furto em shopping de SP são soltas após pagar fiança",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/estudantes-de-direito-presas-em-flagrante-por-furto-em-shopping-de-sp-sao-soltas-apos-pagar-fianca.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:19:43 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Fortaleza terá Casa de Vidro do BBB 27; saiba onde ficará estrutura",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/fortaleza-tera-casa-de-vidro-do-bbb-27.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:18:50 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "Governo do PI exonera servidores de cargos comissionados e de confiança; veja exceções",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/governo-do-piaui-servidores-comissionados-de-confianca.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:18:08 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mais de 20 municípios já decretaram situação de emergência devido a estiagem no Maranhão",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/31/mais-de-20-municipios-ja-decretaram-situacao-de-emergencia-devido-a-estiagem-no-maranhao.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:17:11 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Justiça decreta prisão preventiva de cinco investigados no caso do segurança morto em invasão a casa em Monte Azul Paulista, SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/31/justica-decreta-prisao-preventiva-de-cinco-investigados-no-caso-do-seguranca-morto-em-invasao-a-casa-em-monte-azul-paulista-sp.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:10:24 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Provas teóricas da CNH poderão ser feitas em autoescolas da Bahia; entenda o que muda",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/provas-teoricas-da-cnh-poderao-ser-feitas-em-autoescolas-da-bahia.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:08:36 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Rio entra em Estágio 2 para operação especial de réveillon 2027; veja o que muda na cidade",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/operacao-especial-de-reveillon-2027-veja-o-que-muda-na-cidade.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:03:28 -0000",
-      "tema": "cultura",
-      "resumo": null
-    },
-    {
-      "titulo": "Ônibus e caminhões são usados como barricadas na Zona Norte do Rio",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/veiculos-sao-usados-como-barricadas-na-zona-norte-do-rio.ghtml",
-      "hora": "Thu, 31 Dec 2026 17:02:50 -0000",
+      "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/31/homem-que-parou-o-carro-para-ajudar-a-esposa-morre-apos-caminhao-atingir-veiculo-em-palmas.ghtml",
+      "hora": "Fri, 01 Jan 2027 00:20:25 -0000",
       "tema": "mundo",
       "resumo": null
     },
@@ -280,19 +280,19 @@
       "resumo": null
     },
     {
-      "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 31 Dec 2026 16:46:19 GMT",
-      "tema": "brasil",
-      "resumo": null
-    },
-    {
       "titulo": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/crgqq9xz2zpeo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 31 Dec 2026 10:31:49 GMT",
       "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "hora": "Thu, 31 Dec 2026 16:46:19 GMT",
+      "tema": "brasil",
       "resumo": null
     },
     {
@@ -316,14 +316,6 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
       "hora": "Thu, 31 Dec 2026 01:10:16 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "O conglomerado secreto que domina a economia de Cuba",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-      "hora": "Wed, 30 Dec 2026 10:51:29 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -364,6 +356,14 @@
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cq800v45dekno?at_medium=RSS&at_campaign=rss",
       "hora": "Sun, 27 Dec 2026 18:32:20 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+      "hora": "Wed, 30 Dec 2026 11:46:01 GMT",
       "tema": "mundo",
       "resumo": null
     }
