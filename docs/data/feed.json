@@ -1,122 +1,130 @@
 {
-  "gerado_em": "2027-01-01T17:56:12.030Z",
+  "gerado_em": "2027-01-02T01:49:09.130Z",
   "modo": "palavras-chave",
   "clima": {
-    "max": 34.9,
-    "min": 22.6,
+    "max": 33.6,
+    "min": 22.9,
     "chuva": 100
   },
   "noticias": [
     {
-      "titulo": "Mega da Virada: aposta de Oriximiná acerta a quina e 245 jogos da região faturam a quadra",
+      "titulo": "Exposição coletiva 'Confluência' pode ser visitada até segunda no Palácio das Águias, em Cabo Frio",
       "fonte": "G1",
-      "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2027/01/01/mega-da-virada-aposta-de-oriximina-acerta-a-quina-e-245-jogos-da-regiao-faturam-a-quadra.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:49:00 -0000",
-      "tema": "entretenimento",
-      "resumo": null
-    },
-    {
-      "titulo": "Linha 7-Rubi volta a operar normalmente após quatro dias de restrições provocadas por deslizamento na Grande SP",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/linha-7-rubi-volta-a-operar-normalmente-apos-quatro-dias-de-restricoes-provocadas-por-deslizamento-na-grande-sp.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:44:32 -0000",
+      "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2027/01/01/exposicao-coletiva-confluencia-pode-ser-visitada-ate-segunda-no-palacio-das-aguias-em-cabo-frio.ghtml",
+      "hora": "Sat, 02 Jan 2027 01:26:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "22 apostas feitas em 12 cidades do ES acertam cinco números da Mega da Virada; veja de onde são os vencedores",
+      "titulo": "Milhões de brasileiros celebram a chegada de 2027 com shows e queima de fogos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2027/01/01/22-apostas-feitas-em-12-cidades-do-es-acertam-cinco-numeros-da-mega-da-virada-veja-de-onde-sao-os-vencedores.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:44:04 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Volume útil do Sistema Alto Tietê quase quadruplica em 2026 e chega a 80,32%",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2027/01/01/volume-util-do-sistema-alto-tiete-quase-quadruplica-em-2026-e-chega-a-8032percent.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:43:08 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mega da Virada: 35 apostas do RS acertam a quina entre jogos individuais e bolões; veja cidades e onde foram feitas",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2027/01/01/mega-da-virada-apostas-rs-quina-jogos-veja-cidades.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:40:32 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Assista ao EPTV1",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:39:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Mega da Virada 2026: confira os números sorteados",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:37:39 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "VÍDEOS: Jornal do Acre 1ª edição desta sexta-feira, 1 de janeiro de 2027",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-feira-1-de-janeiro-de-2027.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:33:52 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Natal reúne 210 mil pessoas em festas de Réveillon na Redinha e em Ponta Negra",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2027/01/01/natal-reune-210-mil-pessoas-em-festas-de-reveillon-na-redinha-e-em-ponta-negra.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:31:37 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/milhoes-de-brasileiros-celebram-a-chegada-de-2027-com-shows-e-queima-de-fogos.ghtml",
+      "hora": "Sat, 02 Jan 2027 01:11:53 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Mega da Virada: apostas de 11 cidades da região de Ribeirão Preto batem na trave e levam R$ 366 mil em prêmios",
+      "titulo": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2027/01/01/mega-da-virada-apostas-de-11-cidades-da-regiao-de-ribeirao-preto-batem-na-trave-e-levam-r-366-mil-em-premios.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:30:31 -0000",
-      "tema": "sp",
-      "resumo": null
-    },
-    {
-      "titulo": "Mega da Virada: apostas na região de Presidente Prudente somam mais de R$ 244 mil",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/mega-da-virada-apostas-na-regiao-de-presidente-prudente-somam-mais-de-r-244-mil.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:26:26 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Primeiro bebê de 2027 na rede estadual na Bahia nasce cinco minutos após a virada do ano; conheça Hillary",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/primeiro-bebe-de-2027-na-rede-estadual-na-bahia-nasce-cinco-minutos-apos-a-virada-do-ano-conheca-hillary.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:25:24 -0000",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Cidade do interior de SP presenteia primeiro bebê de 2027 com certificado e touquinha",
-      "fonte": "G1",
-      "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2027/01/01/cidade-do-interior-de-sp-presenteia-primeiro-bebe-de-2027-com-certificado-e-touquinha.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:19:50 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-em-copacabana-reune-26-milhoes-de-pessoas-com-shows-fogos-e-espetaculo-de-drones.ghtml",
+      "hora": "Sat, 02 Jan 2027 01:07:07 -0000",
       "tema": "cultura",
       "resumo": null
     },
     {
-      "titulo": "Preparador de goleiros do Santos lamenta morte de Diógenes: 'Era um lutador'",
+      "titulo": "Réveillon na Avenida Paulista tem 14 horas de shows e 16 minutos de queima de fogos",
       "fonte": "G1",
-      "link": "https://g1.globo.com/sp/santos-regiao/noticia/2027/01/01/preparador-de-goleiros-do-santos-lamenta-morte-de-diogenes.ghtml",
-      "hora": "Fri, 01 Jan 2027 17:18:12 -0000",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-na-avenida-paulista-tem-14-horas-de-shows-e-16-minutos-de-queima-de-fogos.ghtml",
+      "hora": "Sat, 02 Jan 2027 01:00:00 -0000",
       "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/papa-leao-xiv-apelo-paz-condena-culto-ao-poder.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:54:40 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sexta-feira, 1º de janeiro de 2027",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sexta-feira-1-de-janeiro-de-2027.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:54:33 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "VÍDEOS: Jornal do Acre 2ª edição desta sexta-feira, 1º de janeiro de 2027",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-1-de-janeiro-de-2027.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:54:32 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/licenca-paternidade-passa-de-cinco-para-dez-dias-a-partir-desta-sexta.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:50:54 -0000",
+      "tema": "brasil",
+      "resumo": null
+    },
+    {
+      "titulo": "Pai e filho de 15 anos morrem afogados em barragem, em Quixeramobim",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/pai-e-filho-de-15-anos-morrem-afogados-quixeramobim.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:50:06 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Oito pessoas são atingidas por fogos durante festa de Ano-Novo em Barra do Garças (MT), diz prefeitura",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2027/01/01/oito-pessoas-sao-atingidas-por-fogos-durante-festa-de-ano-novo-em-barra-do-garcas-mt-diz-prefeitura.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:45:05 -0000",
+      "tema": "cultura",
+      "resumo": null
+    },
+    {
+      "titulo": "Entra em vigor lei do Reino Unido que proíbe venda de cigarros a nascidos a partir de 2009",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/lei-reino-unido-proibe-venda-cigarros-nascidos-a-partir-de-2009.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:44:05 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Quem são Alice Viana e Renan Farias, novos secretários anunciados para o governo do Pará",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/pa/para/noticia/2027/01/01/quem-sao-alice-viana-e-renan-farias-novos-secretarios-anunciados-para-o-governo-do-para.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:40:52 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Goleiro Diógenes, morto em acidente de lancha em Búzios, é enterrado em Santos",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/goleiro-diogenes-morto-em-acidente-de-lancha-em-buzios-e-enterrado-em-santos.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:37:33 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Bombeiros e Marinha procuram três pescadores desaparecidos após naufrágio no RJ",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/bombeiros-e-marinha-procuram-pescadores-desaparecidos-rj.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:29:45 -0000",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Temporais deixam mais de 100 mil imóveis sem luz no Rio Grande do Sul",
+      "fonte": "G1",
+      "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/temporais-deixam-imoveis-sem-luz-no-rio-grande-do-sul.ghtml",
+      "hora": "Sat, 02 Jan 2027 00:20:55 -0000",
+      "tema": "mundo",
       "resumo": null
     },
     {
@@ -240,10 +248,42 @@
       "resumo": null
     },
     {
+      "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss",
+      "hora": "Sat, 02 Jan 2027 00:10:51 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
       "titulo": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 01 Jan 2027 17:41:58 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 01 Jan 2027 21:59:36 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "'Não quero bombas nem mortos, mas quero, sim, uma mudança': como os cubanos chegam a quase 70 anos de revolução, dias após o ataque dos EUA a Havana",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 01 Jan 2027 19:54:09 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmdee2gwljnyo?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 01 Jan 2027 18:32:41 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -256,18 +296,18 @@
       "resumo": null
     },
     {
-      "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 01 Jan 2027 12:15:25 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
       "titulo": "O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo —  e as lições para ter um 2027 melhor",
       "fonte": "BBC Brasil",
       "link": "https://www.bbc.com/portuguese/articles/cqdrrgmjnk82o?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 01 Jan 2027 11:54:13 GMT",
+      "tema": "mundo",
+      "resumo": null
+    },
+    {
+      "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+      "fonte": "BBC Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
+      "hora": "Fri, 01 Jan 2027 12:15:25 GMT",
       "tema": "mundo",
       "resumo": null
     },
@@ -285,38 +325,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
       "hora": "Fri, 01 Jan 2027 10:55:31 GMT",
       "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Em imagens: mundo celebra Ano Novo com festividades espetaculares",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/cmn00g1g9g2do?at_medium=RSS&at_campaign=rss",
-      "hora": "Fri, 01 Jan 2027 14:07:44 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 31 Dec 2026 15:01:38 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "Bebeu na festa de Ano Novo? O que comer para evitar a ressaca",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 31 Dec 2026 13:29:22 GMT",
-      "tema": "mundo",
-      "resumo": null
-    },
-    {
-      "titulo": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
-      "fonte": "BBC Brasil",
-      "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
-      "hora": "Thu, 31 Dec 2026 15:49:07 GMT",
-      "tema": "brasil",
       "resumo": null
     },
     {
